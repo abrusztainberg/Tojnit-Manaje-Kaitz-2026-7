@@ -1,405 +1,248 @@
 {
-  "fecha": "2026-12-16",
-  "actualizado": "2026-12-16T21:18:42.664019-03:00",
+  "fecha": "2026-12-17",
+  "actualizado": "2026-12-17T04:23:38.612774-03:00",
   "fuentes": {
     "lanacion": [
       {
-        "titulo": "El insólito blooper en la Copa de Portugal: un arquero le erró a la pelota y le marcaron un gol a los siete segundos",
-        "resumen": "El español Fran Vieites protagonizó una increíble equivocación en el duelo entre Marítimo y Lusitânia de Lourosa",
-        "url": "https://www.lanacion.com.ar/deportes/futbol/el-insolito-blooper-en-la-copa-de-portugal-un-arquero-le-erro-a-la-pelota-y-le-marcaron-un-gol-a-los-nid16122026/",
-        "fecha": "2026-12-16T21:13:09-03:00"
+        "titulo": "Por amplia mayoría, Diputados sancionó la nueva ley de biocombustibles",
+        "resumen": "El nuevo régimen amplía los cortes obligatorios de biodiésel y bioetanol; la disputa por el reparto del mercado entre las pymes y las grandes aceiteras dividió a los bloques en función de los intereses productivos de las provincias",
+        "url": "https://www.lanacion.com.ar/politica/por-amplia-mayoria-diputados-sanciono-la-nueva-ley-de-biocombustibles-nid17122026/",
+        "fecha": "2026-12-17T04:01:50-03:00"
       },
       {
-        "titulo": "El diputado libertario Agustín Romo reaccionó con insultos y descalificaciones a un reclamo de Leila Gianni",
-        "resumen": "La exmilitante de LLA le reprochó al legislador bonaerense haber interrumpido el contacto con ella y provocó un fuerte cruce en X",
-        "url": "https://www.lanacion.com.ar/politica/el-diputado-libertario-agustin-romo-reacciono-con-insultos-y-descalificaciones-a-un-reclamo-de-leila-nid16122026/",
-        "fecha": "2026-12-16T21:02:34-03:00"
+        "titulo": "Pilar Sordo propone aceptar la incomodidad para atravesar una crisis: “Mientras más rebelde seas, más se queda contigo”",
+        "resumen": "En una entrevista con LA NACION, la psicóloga chilena analizó la transformación de la conducta humana frente a las experiencias de vida y la importancia del discurso interno",
+        "url": "https://www.lanacion.com.ar/sociedad/pilar-sordo-propone-aceptar-la-incomodidad-para-atravesar-una-crisis-mientras-mas-rebelde-seas-mas-nid17122026/",
+        "fecha": "2026-12-17T04:00:00-03:00"
       },
       {
-        "titulo": "Sesión en Diputados, EN VIVO: la eliminación de las PASO, biocombustibles y la ley Malvinas de Milei",
+        "titulo": "Masterchef Celebrity: Edith Hermida insultó a dos compañeras y hartó a todos los participantes",
+        "resumen": "En una nueva gala de eliminación, un participante quedó fuera del programa",
+        "url": "https://www.lanacion.com.ar/espectaculos/television/masterchef-celebrity-edith-hermida-insulto-a-dos-companeras-y-harto-a-todos-los-participantes-nid17122026/",
+        "fecha": "2026-12-17T03:58:16-03:00"
+      },
+      {
+        "titulo": "Javier Milei y sus medidas, EN VIVO: los festejos del oficialismo luego de sus victorias legislativas en el Congreso",
+        "resumen": "El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios",
+        "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-los-festejos-del-oficialismo-luego-de-sus-victorias-legislativas-nid17122026/",
+        "fecha": "2026-12-17T03:52:42-03:00"
+      },
+      {
+        "titulo": "La ANMAT prohibió varios productos cosméticos de dos marcas por irregularidades",
+        "resumen": "El organismo detectó que los artículos se comercializaban sin inscripción sanitaria y que la firma responsable no contaba con habilitación para elaborarlos",
+        "url": "https://www.lanacion.com.ar/sociedad/la-anmat-prohibio-varios-productos-cosmeticos-de-dos-marcas-por-irregularidades-nid17122026/",
+        "fecha": "2026-12-17T03:33:35-03:00"
+      },
+      {
+        "titulo": "Bullrich celebró los triunfos legislativos del Gobierno en el Congreso: ¡Son ley!",
         "resumen": "El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios",
         "url": "https://www.lanacion.com.ar/politica/javier-milei-en-la-cumbre-del-g20-en-vivo-el-mandatario-sostuvo-que-la-argentina-no-necesita-tomar-nid16122026/",
-        "fecha": "2026-12-16T21:00:00-03:00"
+        "fecha": "2026-12-17T03:33:23-03:00"
       },
       {
-        "titulo": "Mario Alonso Puig reveló cómo influye el amor en nuestro bienestar y felicidad",
-        "resumen": "El cirujano y conferencista español reflexionó, en diálogo con LA NACION, sobre el bienestar, el amor y la importancia de aceptar las propias heridas",
-        "url": "https://www.lanacion.com.ar/sociedad/mario-alonso-puig-revelo-como-influye-el-amor-en-nuestro-bienestar-y-felicidad-nid16122026/",
-        "fecha": "2026-12-16T21:00:00-03:00"
+        "titulo": "Diputados aprobó la reforma que suspende las PASO y establece la Ficha Limpia para los candidatos rumbo a 2027",
+        "resumen": "El proyecto del Gobierno fue avalado por 139 votos a favor, 113 en contra y una abstención; la iniciativa contempla el casillero de lista completa en la boleta única de papel; flexibiliza las restricciones de campaña y reduce el financiamiento público electoral",
+        "url": "https://www.lanacion.com.ar/politica/diputados-el-gobierno-aprobo-en-general-la-reforma-que-suspende-las-paso-y-redefine-las-reglas-nid16122026/",
+        "fecha": "2026-12-17T03:22:28-03:00"
       },
       {
-        "titulo": "Yanina Latorre contó cuánto saben los hijos de Mauro Icardi y la China Suárez del embarazo",
-        "resumen": "La conductora contó al aire que habló con Wanda Nara y aclaró que las nenas no tienen conocimiento de la noticia, mientras la licenciada Matera le pidió a la empresaria que les cuente sobre la llegada del hermanito",
-        "url": "https://www.lanacion.com.ar/espectaculos/yanina-latorre-conto-cuanto-saben-los-hijos-de-mauro-icardi-y-la-china-suarez-del-embarazo-nid16122026/",
-        "fecha": "2026-12-16T20:53:34-03:00"
+        "titulo": "Hay alerta naranja y amarilla por tormentas, lluvias y nevadas para este jueves 17 de diciembre: las provincias afectadas",
+        "resumen": "El Servicio Meteorológico Nacional informó que se esperan fenómenos adversos en distintas provincias; en la Ciudad la máxima será de 34°C",
+        "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-lluvias-y-nevadas-para-este-jueves-17-de-diciembre-las-nid17122026/",
+        "fecha": "2026-12-17T03:15:16-03:00"
       },
       {
-        "titulo": "Día del Migrante: el Mercosur instituye el 18 de diciembre como fecha de interés regional",
-        "resumen": "Además, creó la Semana de las Personas Migrantes que se celebrará cada año del 12 al 18; distinción para una asociación civil argentina",
-        "url": "https://www.lanacion.com.ar/sociedad/dia-del-migrante-el-mercosur-instituye-el-18-de-diciembre-como-fecha-de-interes-regional-nid16122026/",
-        "fecha": "2026-12-16T20:49:37-03:00"
+        "titulo": "Se entregó el segundo sospechoso por el homicidio de Ramiro: también es menor de edad",
+        "resumen": "El adolescente, de 15 años, se entregó ante el cuerpo de fiscales creado para la investigación; un tercer sospechoso permanece prófugo",
+        "url": "https://www.lanacion.com.ar/seguridad/se-entrego-el-segundo-sospechoso-por-el-homicidio-de-ramiro-tambien-menor-de-edad-nid17122026/",
+        "fecha": "2026-12-17T03:14:23-03:00"
       },
       {
-        "titulo": "Daniel López Rosetti enumeró cuánto hay que caminar por semana para mejorar la salud mental",
-        "resumen": "El especialista detalló cómo la actividad programada impacta en la salud mental; sostiene que el ejercicio físico actúa como una herramienta terapéutica efectiva para pacientes con cuadros de tristeza",
-        "url": "https://www.lanacion.com.ar/sociedad/daniel-lopez-rosetti-enumero-cuanto-hay-que-caminar-por-semana-para-mejorar-la-salud-mental-nid15122026/",
-        "fecha": "2026-12-16T20:40:00-03:00"
+        "titulo": "Migrante latino explica cómo terminó cantando con dos agentes del ICE durante su detención en Florida, pero igual lo deportaron",
+        "resumen": "Nicaragüense detenido por el ICE explica el video de “La Chona”: qué documentos dice que mostró, cómo salió de EE.UU. y qué protege un permiso de trabajo.",
+        "url": "https://www.lanacion.com.ar/estados-unidos/migraciones/migrante-latino-explica-como-termino-cantando-con-dos-agentes-del-ice-durante-su-detencion-en-nid16122026/",
+        "fecha": "2026-12-17T03:13:00-03:00"
       },
       {
-        "titulo": "Cómo actúan los edulcorantes en el cuerpo y qué efectos pueden tener en la salud",
-        "resumen": "Jorge Tartaglione analizó en LN+ el impacto real de los endulzantes artificiales en el metabolismo, desmintió mitos sobre su toxicidad y explicó por qué no resultan efectivos para adelgazar",
-        "url": "https://www.lanacion.com.ar/sociedad/como-actuan-los-edulcorantes-en-el-cuerpo-y-que-efectos-pueden-tener-en-la-salud-nid15122026/",
-        "fecha": "2026-12-16T20:40:00-03:00"
+        "titulo": "Noticias del Uscis hoy: la advertencia del DHS sobre green cards y citas migratorias suspendidas en diciembre 2026",
+        "resumen": "El Uscis cierra el 24 de diciembre por orden de Trump: qué pasa con citas y entrevistas, y qué exige la nueva guía de cambio de dirección a residentes.",
+        "url": "https://www.lanacion.com.ar/estados-unidos/visas-y-tramites/noticias-del-uscis-hoy-la-advertencia-del-dhs-sobre-green-cards-y-citas-migratorias-suspendidas-o-nid15122026/",
+        "fecha": "2026-12-17T03:00:00-03:00"
       },
       {
-        "titulo": "Faustino Oro se destaca en el torneo magistral de ajedrez Szmetan-Giardelli",
-        "resumen": "El certamen evoca a los grandes maestros internacionales",
-        "url": "https://www.lanacion.com.ar/deportes/ajedrez/faustino-oro-se-destaca-en-el-torneo-magistral-de-ajedrez-szmetan-giardelli-nid16122026/",
-        "fecha": "2026-12-16T20:28:01-03:00"
+        "titulo": "Sordo y sin un ojo, al enfermar su tutora fue transitado por una pareja que debió tomar una decisión: “Hoy es miembro de una banda”",
+        "resumen": "Bocha es de raza Pitbull y había quedado desamparado, una joven pareja le abrió las puertas de su casa y de su corazón también",
+        "url": "https://www.lanacion.com.ar/lifestyle/sordo-y-sin-un-ojo-su-duena-enfermo-y-ellos-lo-transitaron-pero-la-mujer-desaparecio-y-ese-fue-el-nid30032022/",
+        "fecha": "2026-12-17T03:00:00-03:00"
       },
       {
-        "titulo": "El Niño: el verano comenzará con fuertes tormentas, de más de 100 milímetros, y temperaturas de hasta 40°C",
-        "resumen": "La Bolsa de Cereales de Buenos Aires anticipó importantes lluvias en distintas zonas de la región pampeana; hacia fin de año se espera el ingreso de un nuevo frente",
-        "url": "https://www.lanacion.com.ar/economia/campo/el-nino-el-verano-comenzara-con-fuertes-tormentas-de-mas-de-100-milimetros-y-temperaturas-de-hasta-nid16122026/",
-        "fecha": "2026-12-16T20:18:27-03:00"
+        "titulo": "Hubo una llamativa ausencia: la princesa Kate se lució como anfitriona de su cita navideña más esperada",
+        "resumen": "Rodeada de gran parte de los Windsor y su familia, celebró la sexta edición de su tradicional concierto de Navidad, en el que destacó la importancia de los vínculos y la empatía",
+        "url": "https://www.lanacion.com.ar/revista-hola/hubo-una-llamativa-ausencia-la-princesa-kate-se-lucio-como-anfitriona-de-su-cita-navidena-mas-nid17122026/",
+        "fecha": "2026-12-17T03:00:00-03:00"
       },
       {
-        "titulo": "Todas las películas y series que hay que ver para entender Avengers: Doomsday",
-        "resumen": "El estreno de la nueva apuesta de Marvel Studios exige una preparación estratégica; los directores Joe y Anthony Russo sugieren poner la atención en algunas producciones para comprender la magnitud del conflicto multiversal",
-        "url": "https://www.lanacion.com.ar/espectaculos/todas-las-peliculas-y-series-que-hay-que-ver-para-entender-avengers-doomsday-nid15122026/",
-        "fecha": "2026-12-16T20:17:23-03:00"
+        "titulo": "Con sólo 17 años. Pertenece a una familia de estrellas, tiene raíces hawaianas y su debut en el cine es muy prometedor",
+        "resumen": "Nakoa-Wolf Manakauapo Namakaeha es el menor de los herederos de Jason Momoa y Lisa Bonet",
+        "url": "https://www.lanacion.com.ar/revista-hola/con-solo-17-anos-pertenece-a-una-familia-de-estrellas-tiene-raices-hawaianas-y-su-debut-en-el-cine-nid17122026/",
+        "fecha": "2026-12-17T03:00:00-03:00"
       },
       {
-        "titulo": "Antonela Roccuzzo compartió un video “bien argento” en las redes y dio indicios de que ya está en el país",
-        "resumen": "La influencer y empresaria compartió un clásico porteño y revolucionó a sus seguidores; la gran pregunta es si ya está en Buenos Aires junto a Messi para presenciar el casamiento de Tini Stoessel y Rodrigo De Paul; los detalles en la nota",
-        "url": "https://www.lanacion.com.ar/espectaculos/antonela-roccuzzo-compartio-un-video-bien-argento-en-las-redes-y-dio-indicios-de-que-ya-esta-en-el-nid14122026/",
-        "fecha": "2026-12-16T20:16:36-03:00"
+        "titulo": "Rating: cuánto midió la gala de eliminación de Masterchef Celebrity",
+        "resumen": "El reality de cocina de Telefe fue seguido por más de 830.000 televidentes, sólo en AMBA, según la medidora Ibope",
+        "url": "https://www.lanacion.com.ar/espectaculos/television/rating-cuanto-midio-la-gala-de-eliminacion-de-masterchef-celebrity-nid17122026/",
+        "fecha": "2026-12-17T02:16:52-03:00"
       },
       {
-        "titulo": "Dejó crecer un bosque en el jardín de su casa en La Lucila y hoy ofrece visitas guiadas",
-        "resumen": "Ricardo Barbetti comenzó a cultivar especies nativas en su residencia en zona norte desde hace casi 50 años; el jardín fue declarado patrimonio local y recibe visitantes desde hace más de dos décadas; descubrí los detalles",
-        "url": "https://www.lanacion.com.ar/lifestyle/dejo-crecer-un-bosque-en-el-jardin-de-su-casa-en-la-lucila-y-hoy-ofrece-visitas-guiadas-nid16122026/",
-        "fecha": "2026-12-16T20:16:06-03:00"
+        "titulo": "Del botox estético a la medicina: para qué se usa la toxina botulínica y en qué casos se indica",
+        "resumen": "Jorge Tartaglione, médico, advirtió en LN+ sobre los riesgos de los procedimientos clandestinos y falsificados de la toxina botulínica; enumeró los casos en los que se recomienda utilizar",
+        "url": "https://www.lanacion.com.ar/sociedad/del-botox-estetico-a-la-medicina-para-que-se-usa-la-toxina-botulinica-y-en-que-casos-se-indica-nid17122026/",
+        "fecha": "2026-12-17T02:00:00-03:00"
       },
       {
-        "titulo": "Las fotos del cumpleaños de Sarah Burlando, la hija de Barby Franco",
-        "resumen": "La pequeña celebró su cumpleaños en el Palacio Sans Souci entre animadores, calesitas, un show de Panam y golosinas gigantes; descubrí los detalles",
-        "url": "https://www.lanacion.com.ar/espectaculos/las-fotos-del-cumpleanos-de-sarah-burlando-la-hija-de-barby-franco-nid16122026/",
-        "fecha": "2026-12-16T20:15:57-03:00"
+        "titulo": "Bernardo Stamateas aborda el dolor que dejan los patrones familiares: “Hay que permitirse el dolor y no luchar contra eso”",
+        "resumen": "En una entrevista exclusiva con Cristina Pérez para LN+, el especialista sostuvo que la sanación reside en interrumpir los mandatos recibidos",
+        "url": "https://www.lanacion.com.ar/sociedad/bernardo-stamateas-aborda-el-dolor-que-dejan-los-patrones-familiares-hay-que-permitirse-el-dolor-y-nid17122026/",
+        "fecha": "2026-12-17T02:00:00-03:00"
       },
       {
-        "titulo": "Maru Botana contó el secreto de su pan dulce casero para Navidad: cuánto cuesta y dónde se vende",
-        "resumen": "La pastelera habló con LA NACION y dio detalles del secreto de su receta para estas Fiestas; a cuánto se vende este clásico y dónde podés conseguirlo; descubrí los detalles",
-        "url": "https://www.lanacion.com.ar/sociedad/maru-botana-conto-el-secreto-de-su-pan-dulce-casero-para-navidad-cuanto-cuesta-y-donde-se-vende-nid16122026/",
-        "fecha": "2026-12-16T20:15:45-03:00"
+        "titulo": "Es posible alojarse en la casa de la serie ‘Orgullo y Prejuicio’",
+        "resumen": "La propiedad que representa a Longbourn en la nueva serie de Netflix ofrecerá dos estancias especiales en enero de 2027, con capacidad para hasta cinco personas",
+        "url": "https://www.lanacion.com.ar/propiedades/inmuebles-comerciales/es-posible-alojarse-en-la-casa-de-la-serie-orgullo-y-prejuicio-nid16122026/",
+        "fecha": "2026-12-17T01:26:55-03:00"
       },
       {
-        "titulo": "Internaron a Emiliano Pinsón y compartió un video desde el hospital para llevar calma: “Un susto”",
-        "resumen": "El periodista deportivo dio a conocer dónde se encuentra internado y qué diagnóstico le dieron los médicos mientras sufre el avance del Parkinson; descubrí los detalles",
-        "url": "https://www.lanacion.com.ar/deportes/internaron-a-emiliano-pinson-y-compartio-un-video-desde-el-hospital-para-llevar-calma-un-susto-nid16122026/",
-        "fecha": "2026-12-16T20:15:34-03:00"
+        "titulo": "El diputado Aldo Leiva rompió una bandera británica en el debate por la ley Malvinas: “Es para la criminal Thatcher”",
+        "resumen": "“Ese gesto es en defensa de nuestra soberanía”, vitoreó el legislador chaqueño de Unión por la Patria (UxP); el momento",
+        "url": "https://www.lanacion.com.ar/politica/el-diputado-aldo-leiva-rompio-una-bandera-britanica-en-el-debate-por-la-ley-malvinas-es-para-la-nid17122026/",
+        "fecha": "2026-12-17T01:01:18-03:00"
       },
       {
-        "titulo": "La alegría de Xuxa al agotar un Vélez y agregar una nueva fecha: “Amo demasiado a la Argentina”",
-        "resumen": "A través de sus historias de Instagram, la artista brasileña les dedicó un mensaje a los fans argentinos y mostró lo feliz que está por las repercusiones que tiene su regreso; descubrí los detalles",
-        "url": "https://www.lanacion.com.ar/espectaculos/la-alegria-de-xuxa-al-agotar-un-velez-y-agregar-una-nueva-fecha-amo-demasiado-a-la-argentina-nid16122026/",
-        "fecha": "2026-12-16T20:15:24-03:00"
+        "titulo": "Quiénes acompañaron al Gobierno y quiénes rechazaron la “Ley Malvinas”",
+        "resumen": ":root{--nd-box-15: calc(var(--nd-unit) * 1.5);--nd-box-30: calc(var(--nd-unit) * 3);--nd-box-45: calc(var(--nd-unit) * 4.5);--nd-box-60: calc(var(--nd-unit) * 6);--nd-box-75: calc(var(--nd-unit) * 7.5);--nd-box-90: calc(var(--nd-unit) * 9);--nd-box-105: calc(var(--nd-unit) * 10.5);--nd-box-120: calc(var(--nd-unit) * 12);--nd-box-135: calc(var(--nd-",
+        "url": "https://www.lanacion.com.ar/politica/quienes-acompanaron-al-gobierno-y-quienes-rechazaron-la-ley-malvinas-nid17122026/",
+        "fecha": "2026-12-17T00:44:39-03:00"
       },
       {
-        "titulo": "Sofía Bonelli, novia de Claudio Paul Caniggia, celebró un importante logro académico junto al exjugador",
-        "resumen": "La mujer finalizó una especialización en gestión deportiva y compartió en sus redes sociales las postales de su graduación que se coronó con una cena con su pareja; descubrí los detalles",
-        "url": "https://www.lanacion.com.ar/espectaculos/sofia-bonelli-novia-de-claudio-paul-caniggia-se-recibio-en-un-programa-de-gestion-deportiva-y-lo-nid16122026/",
-        "fecha": "2026-12-16T20:15:14-03:00"
+        "titulo": "Con cambios, Diputados le dio media sanción a la ley Malvinas, que penaliza la explotación ilegal de recursos en las islas",
+        "resumen": "Fue avalada por 138 apoyos y será girada al Senado; también reforma el sistema de defensa nacional e introduce nuevas figuras penales vinculadas con la injerencia extranjera; la influencia de Santiago Caputo",
+        "url": "https://www.lanacion.com.ar/politica/tras-varias-concesiones-el-gobierno-se-encamina-a-darle-media-sancion-a-la-ley-malvinas-en-diputados-nid16122026/",
+        "fecha": "2026-12-17T00:40:46-03:00"
       },
       {
-        "titulo": "Los secretos de Doña Petrona para el matambre arrollado perfecto para Navidad: “Se prepara con leche tibia con vinagre para que la carne sea más tierna”",
-        "resumen": "En vísperas de las Fiestas conocé cómo replicar esta receta tradicional argentina, pero con el toque especial de la famosa cocinera televisiva; descubrí los detalles",
-        "url": "https://www.lanacion.com.ar/recetas/los-secretos-de-dona-petrona-para-el-matambre-arrollado-perfecto-para-navidad-se-prepara-con-leche-nid16122026/",
-        "fecha": "2026-12-16T20:15:04-03:00"
+        "titulo": "¿Hay más inundaciones que antes? Sí: el cambio climático y la expansión de las ciudades intensifican el fenómeno",
+        "resumen": "Desde hace tres años, el número de eventos que desembocaron en inundaciones ha superado los máximos al menos de los últimos 35 años",
+        "url": "https://www.lanacion.com.ar/sociedad/hay-mas-inundaciones-que-antes-si-y-el-cambio-climatico-y-la-expansion-de-las-ciudades-intensifican-nid17122026/",
+        "fecha": "2026-12-17T00:32:00-03:00"
       },
       {
-        "titulo": "La angustia de Mariano Martínez por el cierre del tradicional colegio de Belgrano al que asistía su hija: “Cambios que duelen”",
-        "resumen": "Tras confirmarse meses atrás que la histórica institución educativa no continuaría el próximo ciclo lectivo, el actor compartió su tristeza en redes sociales; “Despedidas que no elegimos”, destacó; descubrí los detalles",
-        "url": "https://www.lanacion.com.ar/sociedad/cerro-el-tradicional-colegio-de-belgrano-al-que-iba-la-hija-de-mariano-martinez-y-el-actor-publico-nid16122026/",
-        "fecha": "2026-12-16T20:14:55-03:00"
+        "titulo": "Cenar en un hotel para Navidad o Año Nuevo: 7 propuestas en Buenos Aires, sus menús y precios",
+        "resumen": "Cenas gourmet, buffets, música en vivo, brindis en terrazas y hasta la posibilidad de quedarse a dormir. Una guía con las propuestas y los precios para celebrar Navidad y Año Nuevo sin ocuparse de nada",
+        "url": "https://www.lanacion.com.ar/revista-lugares/cenar-en-un-hotel-para-navidad-o-ano-nuevo-7-propuestas-en-buenos-aires-sus-menus-y-precios-nid17122026/",
+        "fecha": "2026-12-17T00:15:00-03:00"
       },
       {
-        "titulo": "Qué dijo Mariana Fabbiani sobre la salud de su marido, Mariano Chihade, que fue operado de un nódulo en el cerebro",
-        "resumen": "Esta semana la conductora reapareció en las redes sociales para contar detalles de la evolución del productor y su propio futuro laboral; descubrí los detalles",
-        "url": "https://www.lanacion.com.ar/espectaculos/que-dijo-mariana-fabbiani-sobre-la-salud-de-su-marido-mariano-chihade-que-fue-operado-de-un-nodulo-nid16122026/",
-        "fecha": "2026-12-16T20:14:44-03:00"
-      },
-      {
-        "titulo": "Pampita mostró su exigente entrenamiento y dejó un enigmático mensaje que descolocó a más de uno",
-        "resumen": "La modelo publicó en Instagram un video de su ejercitación y tuvo unas picantes palabras para los que siguen su actividad en las redes sociales; descubrí los detalles",
-        "url": "https://www.lanacion.com.ar/espectaculos/pampita-mostro-su-exigente-entrenamiento-y-dejo-un-enigmatico-mensaje-que-descoloco-a-mas-de-uno-nid16122026/",
-        "fecha": "2026-12-16T20:14:23-03:00"
-      },
-      {
-        "titulo": "Maru Botana saludó a su hijo Matías por su cumpleaños y sorprendió al mostrar cómo está hoy",
-        "resumen": "El joven celebró sus 23 años y su madre le dedicó un conmovedor posteo en Instagram que incluyó imágenes que evidenciaron el paso del tiempo; descubrí los detalles",
-        "url": "https://www.lanacion.com.ar/espectaculos/maru-botana-saludo-a-su-hijo-matias-por-su-cumpleanos-y-sorprendio-al-mostrar-como-esta-hoy-nid15122026/",
-        "fecha": "2026-12-16T20:14:10-03:00"
-      },
-      {
-        "titulo": "Dick Van Dyke, a los 101 años: “Creo que la gente nace con una perspectiva determinada y entra en un espiral descendente, pero yo nací con una más optimista”",
-        "resumen": "El artista celebró en su casa de Malibú otro año más de vida; qué enseñanza dejó a lo largo de sus entrevistas acerca de su secreto para la longevidad; los detalles en la nota",
-        "url": "https://www.lanacion.com.ar/espectaculos/dick-van-dyke-a-los-101-anos-creo-que-la-gente-nace-con-una-perspectiva-determinada-y-entra-en-un-nid14122026/",
-        "fecha": "2026-12-16T20:14:00-03:00"
+        "titulo": "El mejor regalo de Navidad",
+        "resumen": "No tuve dudas desde que lo conocí: no importaba dónde hubiera nacido, Nippur de Lagash era argentino. Pudo cabalgar con Los Infernales de Güemes; ser un expedicionario de la exploración antártica o marchar junto a Juana Azurduy; también pudo ser un héroe anónimo actual: bombero voluntario, médico sin fronteras, maestro de confines. Gente del hacer,",
+        "url": "https://www.lanacion.com.ar/opinion/el-mejor-regalo-de-navidad-nid17122026/",
+        "fecha": "2026-12-17T00:15:00-03:00"
       }
     ],
     "pagina12": [
       {
-        "titulo": "Cómo votó cada diputado la suspensión de las PASO 2027",
-        "resumen": "El proyecto, que ya contaba con media sanción del Senado, suspende las PASO durante 2027, aunque no las elimina de manera definitiva. Además, incorpora el régimen de Ficha Limpia, modifica la Boleta Única de Papel (BUP) y redefine las condiciones para la publicidad electoral y los debates presidenciales.",
-        "url": "https://www.pagina12.com.ar/2026/12/16/como-voto-cada-diputado-la-suspension-de-las-paso-2027/",
-        "fecha": "2026-12-16T19:53:28-03:00"
+        "titulo": "Un cambio de reglas para beneficio de Javier Milei",
+        "resumen": "Ante la caída de su imagen en las encuestas, el presidente promovió aplazar las primarias y así desactivar el peligro peronista. En el PJ dicen que la unidad está garantizada.",
+        "url": "https://www.pagina12.com.ar/2026/12/17/un-cambio-de-reglas-para-beneficio-de-javier-milei/",
+        "fecha": "2026-12-17T00:01:00-03:00"
       },
       {
-        "titulo": "Bessent blanqueó que el swap con Milei forma parte del plan de Trump para controlar América Latina",
-        "resumen": "El secretario del Tesoro de Estados Unidos vinculó el respaldo financiero a la Argentina con la estrategia de Washington para recuperar el control del hemisferio. Elogió a Milei, destacó el petróleo y la minería y utilizó al kirchnerismo y al peronismo como ejemplo de lo que Estados Unidos busca dejar atrás.",
-        "url": "https://www.pagina12.com.ar/2026/12/16/bessent-blanqueo-que-el-swap-con-milei-forma-parte-del-plan-de-trump-para-controlar-america-latina/",
-        "fecha": "2026-12-16T19:30:36-03:00"
+        "titulo": "Hasta los aliados de LLA dudan del acuerdo de libre comercio con EE.UU.",
+        "resumen": "Para evitar el fracaso total de la iniciativa, el oficialismo aceptó dividir el proyecto. Sin embargo, un sector libertario sostiene que este jueves se tratará completo.",
+        "url": "https://www.pagina12.com.ar/2026/12/17/hasta-los-aliados-de-lla-dudan-del-acuerdo-de-libre-comercio-con-eeuu/",
+        "fecha": "2026-12-17T00:01:00-03:00"
       },
       {
-        "titulo": "La economía entró en recesión técnica, según Indec",
-        "resumen": "Uno de los elementos más preocupantes del informe oficial fue el comportamiento de la inversión: retrocedió 11,3 por ciento sobre el mismo período de 2025.",
-        "url": "https://www.pagina12.com.ar/2026/12/16/la-economia-volvio-a-entrar-en-recesion-tecnica/",
-        "fecha": "2026-12-16T19:05:15-03:00"
+        "titulo": "Milei, una pieza del plan de expansión de Trump",
+        "resumen": "Scott Bessent, jefe del Departamento del Tesoro, admitió que el salvataje de Trump a Milei es parte de su plan para dominar el hemisferio. “Argentina es un socio clave en ese objetivo”",
+        "url": "https://www.pagina12.com.ar/2026/12/17/milei-una-pieza-del-plan-de-expansion-de-trump/",
+        "fecha": "2026-12-17T00:01:00-03:00"
       },
       {
-        "titulo": "Diputados aprobó la suspensión de las PASO en 2027 y Milei ya tiene sus reglas electorales",
-        "resumen": "Con 139 votos afirmativos y el respaldo del PRO, la UCR y bloques provinciales, La Libertad Avanza sancionó el proyecto que también incorpora Ficha Limpia, cambios en la Boleta Única y frena los debates presidenciales.",
-        "url": "https://www.pagina12.com.ar/2026/12/16/diputados-aprobo-la-suspension-de-las-paso-en-2027-y-milei-ya-tiene-sus-reglas-electorales/",
-        "fecha": "2026-12-16T17:55:59-03:00"
-      },
-      {
-        "titulo": "La UIA se asusta de Milei y hora pide proteger el Mercosur",
-        "resumen": "Tras negarse a firmar un documento de respaldo que impulsaba la agroindustria, armaron un texto propio que resalta que “una de cada cuatro exportaciones industriales argentinas tienen a Brasil como destino. Es un mercado determinante para la producción nacional”.",
-        "url": "https://www.pagina12.com.ar/2026/12/16/la-uia-se-asusto-de-milei-y-ahora-pide-proteger-el-mercosur/",
-        "fecha": "2026-12-16T17:28:10-03:00"
-      },
-      {
-        "titulo": "Diputados aprobó la reforma política y no habrá PASO en 2027",
-        "resumen": "El oficialismo aporbó la reforma política y suspendió las PASO para las elecciones del año que viene. El debate parlamentario continúa con el tratamiento de la ley de Defensa de la Soberanía Nacional.",
-        "url": "https://www.pagina12.com.ar/2026/12/16/diputados-sesiona-y-el-gobierno-va-por-la-suspension-de-las-paso/",
-        "fecha": "2026-12-16T12:43:08-03:00"
+        "titulo": "Diputados se encaminaba a dar media sanción al proyecto de soberanía nacional",
+        "resumen": "Para la oposición se trata de una ley “Caballo de Troya” para ocultar un “blanqueo a las petroleras y saqueadoras”.",
+        "url": "https://www.pagina12.com.ar/2026/12/17/diputados-se-encaminaba-a-dar-media-sancion-al-proyecto-de-soberania-nacional/",
+        "fecha": "2026-12-17T00:01:00-03:00"
       }
     ],
     "clarin": [
       {
-        "titulo": "Fallece a los 99 años el obispo de mayor edad de Estados Unidos, Daniel Cronin",
-        "resumen": "El prelado, quien falleció a los 99 años, tuvo una destacada carrera eclesiástica, sirviendo en África y el Vaticano antes de liderar Hartford. Desde su posición, impulsó programas de ayuda social, estableció residencias para clérigos y continuó activo tras su retiro en 2003.",
-        "url": "https://www.clarin.com/estados-unidos/fallece-a-los-99-anos-el-obispo-de-mayor-edad-de-estados-unidos-daniel-cronin_0_681DEB6ZFa.html",
-        "fecha": "2026-12-16T20:20:08-03:00"
+        "titulo": "China exalta vínculos con EEUU tras conversaciones en cumbre de G20",
+        "resumen": "El jefe diplomático chino destacó avances con EE.UU. pese a disputas comerciales. La cumbre en Miami reforzó la esperanza mundial tras un año difícil. Trump y Xi acordaron seguir negociando sobre comercio y tecnología, extendiendo la tregua arancelaria. Semiconductores, un punto clave.",
+        "url": "https://www.clarin.com/estados-unidos/china-exalta-vinculos-con-eeuu-tras-conversaciones-en-cumbre-de-g20_0_cFQBd22okP.html",
+        "fecha": "2026-12-17T03:30:09-03:00"
       },
       {
-        "titulo": "Ataque israelí en Siria: murieron cuatro cascos azules y el flamante primer ministro prometió una investigación a fondo",
-        "resumen": "El episodio representa un revés para los intentos de Gadi Eisenkot de recomponer los vínculos diplomáticos a una semana de suceder a Benjamin Netanyahu. Desde la ONU confirmaron que el gobierno de Israel reconoció la autoría de los disparos contra la posición de paz y aseguró que no fueron intencionados.",
-        "url": "https://www.clarin.com/mundo/ataque-israeli-siria-murieron-cascos-azules-flamante-primer-ministro-prometio-investigacion-fondo_0_k55lgPw4rx.html",
-        "fecha": "2026-12-16T20:19:38-03:00"
+        "titulo": "Kitty Sanders, la periodista rusa que se infiltró durante ocho años en redes de prostitución y trata: \"Para mí cualquier cliente fue enemigo\"",
+        "resumen": "Durante ocho años recorrió prostíbulos de distintos países para investigar cómo operaban las redes de explotación sexual y trata de personas. Contó cómo logró rescatar a mujeres, por qué debió abandonar la infiltración en Chile y qué mecanismos de captación identifica hoy en las redes sociales.",
+        "url": "https://www.clarin.com/internacional/kitty-sanders-periodista-rusa-infiltro-anos-redes-prostitucion-trata-cualquier-cliente-enemigo_0_CsncTb06VO.html",
+        "fecha": "2026-12-17T03:21:19-03:00"
       },
       {
-        "titulo": "Qué tiene en la cabeza Javier Milei y el baile de Mauricio Macri",
-        "resumen": "El Presidente hace cuentas para su reelección y festeja las últimas novedades de la macroeconomía. El jefe del PRO, en la noche porteña.",
-        "url": "https://www.clarin.com/politica/cabeza-javier-milei-baile-mauricio-macri_0_zL53xkVBS8.html",
-        "fecha": "2026-12-16T20:15:14-03:00"
+        "titulo": "Trump veta ley de transparencia en el caso del delincuente sexual Epstein",
+        "resumen": "El mandatario estadounidense bloqueó una ley que buscaba liberar documentos sobre un caso de tráfico sexual, evitando su entrada en vigor. El veto enfrenta al líder del ejecutivo con el Congreso, que aprobó la medida con amplio respaldo, y podría ser ratificada por mayoría calificada.",
+        "url": "https://www.clarin.com/estados-unidos/trump-veta-ley-de-transparencia-en-el-caso-del-delincuente-sexual-epstein_0_At4IyouJO3.html",
+        "fecha": "2026-12-17T03:20:12-03:00"
       },
       {
-        "titulo": "Soldado que apostó sobre la captura de Maduro confiesa que recibió información clasificada",
-        "resumen": "Un militar estadounidense enfrenta cargos por usar datos confidenciales en apuestas sobre la captura de un líder latinoamericano. Niega que la información influyera. El juicio, pionero en casos de 'insider trading' en mercados de predicciones, podría costarle al acusado hasta 20 años de prisión por cada uno de los cinco cargos.",
-        "url": "https://www.clarin.com/estados-unidos/soldado-que-aposto-sobre-la-captura-de-maduro-confiesa-que-recibio-informacion-clasificada_0_AahbjcT2rr.html",
-        "fecha": "2026-12-16T20:10:06-03:00"
+        "titulo": "Asesinan a puñaladas a un entrenador de Chacarita en San Martín: murió frente a sus hijos y el sospechoso está prófugo",
+        "resumen": "Fabián Dioses Dino Saavedra se desempeñaba en el fútbol infantil del Funebrero. Tenía 45 años. Fue asesinado, tras entablar una fuerte discusión con la pareja actual de su exmujer.",
+        "url": "https://www.clarin.com/policiales/asesinan-punaladas-entrenador-chacarita-san-martin-murio-frente-hijos-sospechoso-profugo_0_0IBhizxAJB.html",
+        "fecha": "2026-12-17T03:02:57-03:00"
       },
       {
-        "titulo": "El Vasco Arruabarrena se metió en el debate que instaló River y explicó por qué ganar la Sudamericana vale más que el Clausura",
-        "resumen": "El presidente Di Carlo sostuvo que el Clausura tenía más peso que el certamen internacional. Desde España, en una entrevista con La Red, el DT le respondió con el bolsillo. \"Me reconforta que el club haya conseguido 15 o 20 palos por ganarla\", destacó.",
-        "url": "https://www.clarin.com/deportes/vasco-arruabarrena-metio-debate-instalo-river-explico-ganar-sudamericana-vale-clausura_0_mHugSpw4tB.html",
-        "fecha": "2026-12-16T20:09:02-03:00"
+        "titulo": "Alejandra Silva, 43 años, española y mujer de Richard Gere, revela su ritual para empezar el día con calma: \"Intento regalarme unos minutos para respirar\"",
+        "resumen": "Los simples hábitos que sigue la publicista, empresaria y activista española. Su fanatismo por el yoga y cómo lo aplica en el día a día.",
+        "url": "https://www.clarin.com/internacional/alejandra-silva-43-anos-espanola-mujer-richard-gere-revela-ritual-empezar-dia-calma-intento-regalarme-minutos-respirar_0_JkuYTDp3C5.html",
+        "fecha": "2026-12-17T03:01:18-03:00"
       },
       {
-        "titulo": "Publican en EE.UU. las nuevas guías para prevenir infartos y ACV con un consejo inédito contra la aterosclerosis",
-        "resumen": "Es una importante actualización del Colegio Americano de Cardiología y la Asociación Americana del Corazón. Por primera vez dan pautas para niños y afirman que los cuidados deben comenzar incluso antes del embarazo.",
-        "url": "https://www.clarin.com/sociedad/publican-eeuu-nuevas-guias-prevenir-infartos-acv-consejo-inedito-aterosclerosis_0_2R6hv9CgtR.html",
-        "fecha": "2026-12-16T20:04:41-03:00"
+        "titulo": "Lara Ferreiro, psicóloga, sobre Isabel Díaz Ayuso: \"Una de las mayores paradojas es que una mujer que transmite tanta seguridad y contundencia reconozca su timidez\"",
+        "resumen": "La especialista se refirió a las revelaciones hechas por la presidenta de la Comunidad de Madrid en su reciente libro. Opinó acerca de la personalidad, la situación sentimental y demás aspectos de la referente política.",
+        "url": "https://www.clarin.com/internacional/lara-ferreiro-psicologa-isabel-diaz-ayuso-mayores-paradojas-mujer-transmite-seguridad-contundencia-reconozca-timidez_0_sdYfSkg5Re.html",
+        "fecha": "2026-12-17T03:01:18-03:00"
       },
       {
-        "titulo": "¡Se le escapó! Luck Ra metió la pata y reveló quién será el próximo eliminado de MasterChef Celebrity",
-        "resumen": "El cantante hizo un comentario inesperado durante una entrevista y dejó al descubierto el resultado de la gala de esta noche. Ángel De Brito anticipó también el siguiente participante que deberá abandonar las cocinas.",
-        "url": "https://www.clarin.com/fama/escapo-luck-ra-metio-pata-revelo-proximo-eliminado-masterchef-celebrity_0_r8Gxa8F4Xn.html",
-        "fecha": "2026-12-16T20:01:14-03:00"
+        "titulo": "Lakers resisten para superar 121-118 a Timberwolves con 42 puntos de Luka Doncic",
+        "resumen": "El regreso de Luka Doncic tras su lesión fue espectacular, anotando 31 puntos en el primer cuarto, un récord del equipo, y liderando a su conjunto a una victoria ajustada. Austin Reaves y Ayo Dosunmu fueron claves con sus aportes, mientras que LaMelo Ball falló en momentos cruciales, sellando la derrota de su equipo.",
+        "url": "https://www.clarin.com/estados-unidos/lakers-resisten-para-superar-121-118-a-timberwolves-con-42-puntos-de-luka-doncic_0_HR8wLoiqPb.html",
+        "fecha": "2026-12-17T03:00:06-03:00"
       },
       {
-        "titulo": "Con el tiempo en contra, la ONU no llega a acuerdo sobre sucesor de Guterres por undécima vez",
-        "resumen": "El Consejo de Seguridad de la ONU no logra consenso para elegir sucesor de Guterres, quien deja el cargo a fin de mes. La opción de un interino es posible. A pesar de ser la favorita, Rebeca Grynspan no cuenta con apoyo unánime. Se considera un candidato interino si no hay acuerdo antes del receso.",
-        "url": "https://www.clarin.com/estados-unidos/con-el-tiempo-en-contra-la-onu-no-llega-a-acuerdo-sobre-sucesor-de-guterres-por-undecima-vez_0_8VSbJtQzC7.html",
-        "fecha": "2026-12-16T20:00:07-03:00"
+        "titulo": "Viajar por España con descuentos para jubilados: los destinos del Imserso y cuánto cuestan en 2026 y 2027",
+        "resumen": "La temporada 2026-2027 ofrece viajes subvencionados a playas de Andalucía, Cataluña, Murcia y la Comunidad Valenciana, además de Canarias y Baleares. También hay circuitos culturales, escapadas a capitales y descuentos en tren para mayores de 60 años.",
+        "url": "https://www.clarin.com/internacional/viajar-espana-descuentos-jubilados-destinos-imserso-cuestan-2026-2027_0_cZEIvPDtYm.html",
+        "fecha": "2026-12-17T02:39:18-03:00"
       },
       {
-        "titulo": "La interna peronista, sobre el crimen de un nene de 10 años",
-        "resumen": "Tras la muerte absurda de Ramiro en San Fernando, un intendente de Massa y un ministro de Kicillof se responsabilizaron mutuamente.",
-        "url": "https://www.clarin.com/opinion/interna-peronista-crimen-nene-10-anos_0_VWNV8a1mrm.html",
-        "fecha": "2026-12-16T19:51:58-03:00"
+        "titulo": "Quién es Alisa Perales, la niña que se graduó de la universidad a los 10 años en California: leía libros completos a los 2 y resolvía cálculos algebraicos a los 5",
+        "resumen": "La joven obtuvo dos títulos asociados en Ciencias y Matemáticas con calificaciones casi perfectas. Ahora estudia Ciencias de la Computación, planea continuar en Stanford y ya participó en una demanda vinculada con el derecho al voto juvenil.",
+        "url": "https://www.clarin.com/estados-unidos/alisa-perales-nina-graduo-universidad-10-anos-california-leia-libros-completos-2-resolvia-calculos-algebraicos-5_0_9ZmvMo4hF5.html",
+        "fecha": "2026-12-17T02:19:18-03:00"
       },
       {
-        "titulo": "Mindlin consiguió US$ 1.600 millones para industrializar Vaca Muerta y construir su planta de fertilizantes",
-        "resumen": "Permitirá ampliar la producción nacional de urea con el nuevo proyecto Fertil Pampa, en Bahía Blanca. Tendrá el aporte del BID, que realizará su mayor financiamiento a una empresa en Argentina.",
-        "url": "https://www.clarin.com/economia/mindlin-consiguio-us-1600-millones-industrializar-vaca-muerta-construir-planta-fertilizantes_0_C1WNatLvHI.html",
-        "fecha": "2026-12-16T19:44:00-03:00"
+        "titulo": "Brunson cierra con sangre fría y los Knicks resisten para vencer 114-113 a los Pelicans",
+        "resumen": "El conjunto neoyorquino venció a Nueva Orleans 114-113 gracias a una decisiva actuación de su base en los últimos minutos del encuentro. Williamson destacó con 28 puntos, pero los visitantes resistieron. Anunoby y Hart fueron claves con 20 y 18 unidades respectivamente.",
+        "url": "https://www.clarin.com/estados-unidos/brunson-cierra-con-sangre-fria-y-los-knicks-resisten-para-vencer-114-113-a-los-pelicans_0_92huwTYxV6.html",
+        "fecha": "2026-12-17T02:10:03-03:00"
       }
     ],
-    "eldestape": [
-      {
-        "titulo": "Sonic 4 rompió un récord histórico para una película sobre un videojuego",
-        "resumen": "Sonic 4 rompió un récord histórico para una película sobre un videojuego El Destape",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeUhJVks0d2FJTjh3VlowWE1uVFluS0dkbk5DbFZjS1V6TkRoUUNfcklaalNOdWk1ZElvQmo5YzM0c2VpUU81MGpEN1ZfOGVZMXRCU3had1l2cGQ5dHNzZTBqX3ItQjhfOGJwajZORWJwUGI2cUxnbzJlaEFXYTZsNEdWMlpTSmJuNS1kT1pSNEctN2tPUDVyNXhHcDY5RVVOdHJwUWtR0gG6AUFVX3lxTE42NEhLQk95NGFwbDdCUnRTMjd6aG1sMlBib3ByRmRKSUw5WUtIU1BxZk1oZ0xIeUxsbk1CUzdHQjFVc3ZfaDg4cGNSUU11NmVuaE5wcFZmaDF4SnAtelhtYmtnbFZoUnBJRDRrSzZBa04tVVFibmdJaENKSE1waEE5SXVpb2V0NHpIeDJwWmFiYmJaOVg1bjFIRFFESUdyaHVKSWs4WWh0dFRUQnp0d1ZzaUwwSUVkYWVFQQ?oc=5",
-        "fecha": "2026-12-16T21:00:30-03:00"
-      },
-      {
-        "titulo": "La reacción de Wanda Nara al enterarse de que Mauro Icardi y la China esperan un hijo: \"¿Cómo?\"",
-        "resumen": "La reacción de Wanda Nara al enterarse de que Mauro Icardi y la China esperan un hijo: \"¿Cómo?\" El Destape",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNERwN3VHd2xRbjg3NVl2TVA2UkRmTm1EOGhaLWI0YXhyR1pNbmdGNENNMnZTeXVuZWstem51M25FcGhoT1VTTm1HTUhGU1BSa3IzdWVrY24yczJUZHZ1d0RJbUp5dGJsWVhfZUJna2pHSlppWEpxTFVSRHV5MlFnbHRxcnU0ek1FMWtpVl9HVGJObjFxSGxRVVhhNDlzVUloRmhYZ2YyRWlFZFVKYzFSMi1RMllJdmNLNWfSAc4BQVVfeXFMUF9UZnFxSm85QXdacW5TdFI1ZlVvWEVkMV9QR3QySE1ZQlR1aENDeGJobTdEUzFCZkhLNVFvc0ZJVWFadUh2NjVHNFhMMmlTT3RrX0Uwd3dObXFxQkR0NFJLMExTX2k4amdXNzRQbTRTZUN6X24zWkFUeWpCUkhBb2JvLUN0dmhPNzM3WFQ5bUtfVnJpWENJU3BkVUN1LWVlMkt5N21GdV8zb2FhN1NtM09pSGxsOTlqLW45YkVjNFNYb1IxTkpGcGhWSVFXTlE?oc=5",
-        "fecha": "2026-12-16T21:00:00-03:00"
-      },
-      {
-        "titulo": "Impacto en el mercado de pases del fútbol argentino: Estudiantes compró a Tomás Palacios",
-        "resumen": "Impacto en el mercado de pases del fútbol argentino: Estudiantes compró a Tomás Palacios El Destape",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMW42MXhxZWhhTEVKTi1TQmxHRmtmaHVnSXROVXpVaE84NVhaVlZHSGk3TGR0N1F2bXhWUkp4UnlsTDdaLU5lWmNMNVNMMmVFQlVhejFpUUt2ZEpLSWZLV3ZRTWJZbmtURFE1UWRzMGh4VWdVaW8tdlZmZ3g4V1hIRF9VX0NKQVJHQ28xMkxnNmRFRlJVVTA2Y3ZzbDAyWUU0R0RGUElqYzl3ZGZlVEJxWGNyY2ZvTzZXN1JhbzBVRkdSMk82SGJ6SlA3OXJBMTFJ0gHkAUFVX3lxTE12TkV6WlBIRnZZOVpqWGswZHZXX1dORHFrcDZ6SmVPVlpwYVliaF9HQV8wVnhtV01Ic1hrcnYtQ3pBb3Bhc3VxOEVrYUFWWXQ3WndqLURPZWpETTJvVVh1S3ZSanNjQkpTQUFzNnhISUh6RnMzR0hzc05HUk5ad04wdTYtekdybFJuUU4waVhIVVNoQzhvTGVaekJVejNYS3pMVkdBZ0paUXBGZ1J0QTZTMFY4dXdXcG4tMW83WUxYbzcwZV84ZzV5UTNweTQ2SDlRRHdHOTFzeFZWdnUwaXNYUnpSMA?oc=5",
-        "fecha": "2026-12-16T20:46:25-03:00"
-      },
-      {
-        "titulo": "La nueva función de Claude convierte instrucciones en widgets para el celular",
-        "resumen": "La nueva función de Claude convierte instrucciones en widgets para el celular El Destape",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdkNtdlZSOVN6OEJaT0VOYUNNS1o2b01UdnZUcU5pR213YTVyOWk0cXpMRjNSbEVCbVd2cDJLQlpfNWFydmdZZzJZYjlDbkxHTDBhNGYtSWx1a2E1VFBtWTlCVnZsVlppZmhabkY3SUJfUmRaTHVnWjJFekhER1RqcElxdmpuM1k1NWo4NUFNZnp0V2t2THBNbXphRElydkpjNnhEaV9Fdks2bzI4anVydi1pZmFUQdIBygFBVV95cUxOOW5MUHdxMzhBV0d3LUxqZm1JR21SbFBjWkRteWVmd1VYY1lPS1hZOUJJXzV4WV9MYnhvSDBqeFAySkN6cVRydlEwTHpkQ1VsYlN5bXFnd2RRUDlyckN4MEpvYkhiNmNNejBHOEpDaVVDWjE0Zm1YRl9NS29lYzZ6YnZ5cUFJNWZFZEhpMlZaNno3SWQ2cHhpOVB6dDc5OThSdUZ1SkNtQUw2cHdYLTRzS3BFd1B4QzhRQmh2c2FvWVJWeDNucjJnV3JB?oc=5",
-        "fecha": "2026-12-16T20:42:33-03:00"
-      },
-      {
-        "titulo": "Ángel de Brito habló del llamativo detalle detrás del anuncio de Mauro Icardi y la China Suárez: \"El día antes\"",
-        "resumen": "Ángel de Brito habló del llamativo detalle detrás del anuncio de Mauro Icardi y la China Suárez: \"El día antes\" El Destape",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYzZPQVBKczNIOGx0ZnprZmZFMHp2MXVoUmxyV254QTY5UW5sVGxXYUNfUWZ1eXk4UWNPbzJaYUdhU1hKZTdLYWxoWVFLVmhTUXk1WGlSTVQyLXhRLU1IZUUyOWliYkhHX0dyYi1MYmpCbDZQVVZhblRRZ0k2Z0wyakxnYWJ1YUo2bFVHbWo2b3J6czdUNVUzYmpfNE1FUnVJaC1BaWEzVGVjR291cUhMSHVYOS1CYTNlSndLMmJXbEhYOEhWZ0JwaG1pcDI5Y3lXVXVOQnQ4X3paSk3SAe8BQVVfeXFMTTkyUU91OUZmcjZfNFc5Zk5WQmNORVNibUhva2YzaEpwOF9ac1J3N1d0QjdkUlZLVmVyMU5uQVdHRHZ6azdPYnNJbWc3V0F1VkF6UzdGeHZoVHZqRS1LTDlCVWx2TXR3czhYUlJYbDZpWW04c0dNTVpGUzRBZ1FaR2lYSXF5SThVTG5Wd2hlM1ZvOGZFckRLNTR0dWhpazV1ZURKeG1IVTRaQlhEUlhrdXRSd3o5bUtvbG5NclZOdzNjcDZKNzVHcjBrSDRSdEY2OGxydVRRZkd1aUtNVE1MRl9kYV9jcVY4blpnWXlGbVk?oc=5",
-        "fecha": "2026-12-16T20:18:22-03:00"
-      },
-      {
-        "titulo": "Sorpresa por lo que se supo sobre Cristina Pérez: \"Se terminó\"",
-        "resumen": "Sorpresa por lo que se supo sobre Cristina Pérez: \"Se terminó\" El Destape",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeWF3UjlObkJKak5HeS1ZNTc1ZHpva0lnY2N5T3JWQ05BRW1sMWVVRVFreEYtcU5nSXRteXN1MWl5MHYyNWwwdXhlT2NId2NpckNCVHhLd1AzM0RPbkRkMGk2WUNZZXhzdWNZM05hak1UTFRtdjhuYlk2TzVMY3hxYW9TT0FCUVc5elN3a2hBUGZSSlhjc00tRdIBrAFBVV95cUxNZmpqV1d0d0haSzBXd0hWcUltOTFCOWxBcTR3Nm9oaXU4TXl2aW82c1J2UjJNQWxVa1dfRnpUUFlWd1ItWmxpb0VmRnQwcEQ1T09LbGJJaThacVBrMkNfVnFDbmFIejBhakFHQmNkd2FtbGFEc0FFbE5xZ0xjdEtRcUM4anJ4cXBzNW81dk5QR1gtVzVsTnZMd1JKOFVnOWZKR1haMWtKdlNLcVhP?oc=5",
-        "fecha": "2026-12-16T20:18:22-03:00"
-      },
-      {
-        "titulo": "El mal momento que vive Mariana Fabbiani en América: \"Le soltaron la mano\"",
-        "resumen": "El mal momento que vive Mariana Fabbiani en América: \"Le soltaron la mano\" El Destape",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYWhvZlZSOWU3bXpDdXl0OFIxMGFvOFF3Q3dfNzN4aTNobVktYzM0UHdkRnI3TDNsWGdJMHY2c19RenR2S2FyNmQ1S19PU0J5cTBPWS1SVzdwS21uSzlGckllLWV5NGJHbTQtYXlRdVd1dHZBa3pLaF9OQ3pwV1JRenpmQWZubkNWeFA0RlM3MGQ2ay1yeEtUZ0FmZTEzenNQZzVQZncwdkRMTG5reVN6OXhqbmxwZ9IBygFBVV95cUxPdlFUUjZVX0xsdUEwOXB2dXJiX2wzU1g2Qk9PaXhKYnRxMmVpS0xkcXJLcktXc2FGWW1BYjVpUGVzZGV1b2dkcDFyVjhTMlUwbjM1OTFZNDlWZmxpVFlsRTBObTE5alg0LTg5emVUdW9FdEppZWtoMlcyVGpvNVFzdWl5X0ozaXU3VS1oeU5rSm8xbGJfNVp3Tm93TlRmSVg3ODZnN3RlVy1KQXg2MTZTNnZ6eU9vMWctbmVJaTUySDdydi1VWC0wWHdn?oc=5",
-        "fecha": "2026-12-16T20:18:22-03:00"
-      },
-      {
-        "titulo": "Vestidos camiseros, la tendencia en mujeres +60: frescos, cómodos y elegantes para el verano",
-        "resumen": "Vestidos camiseros, la tendencia en mujeres +60: frescos, cómodos y elegantes para el verano El Destape",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPV0Jta09KQjFiRkVDTDVPbEZkbW9wX3JETjVSSjBmdy1uNG1RWnI3SG9mc2Fobm50dHltRHdnWFk5clRfTWgxanNXb05NYzZZclU4M3g3X2hkOUlCN095RzJFX3NOMWhBN1d0ZkIxUU1sQmE2emM0clpfX3V0c1RqQ0xYeC1GRDBPTnlSbmo3RU0yV2xNenVYZUVrWFNobXQ0c1owaHV1WDZRRnZBWW9ZZXNiVjE1VGRYcFJyTNIB0AFBVV95cUxNcnYxbl9jLUxPQ1F1SHQ1OXVzMUN5Zl9VSjlSZktHLUtZbEh0cU9FVTc5TFV2c01iRDVBUlkzUFRZUnZjQ0RYNGVoeGlWLUJjbWFJcVpSRFUtclE2VGNDX28zTkJpQjFoNlN6dUowVXE5N1FrMG5xZ2wycEpJYXh3LUJQSEFOV1Z5WDh6UV9EdHdtaTZPbk5zcDV1MnlSQXl5S2VSbG1oQzdERk1QNGRFZkRORnp0Nkh1SUh2U25nc0o1NjdVdVEzdUE4N2tIN1Fu?oc=5",
-        "fecha": "2026-12-16T20:15:54-03:00"
-      },
-      {
-        "titulo": "Caso Arcoiris: convocan a un abrazo colectivo en Plaza de Mayo este jueves 17 de diciembre",
-        "resumen": "Caso Arcoiris: convocan a un abrazo colectivo en Plaza de Mayo este jueves 17 de diciembre El Destape",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPLWpzRDZkNGV3QWtOcHhzdl9RWml4SE1lVmEtUnB0OC1iRkI0M1JOT25vUG9QY0Z5ZklqdzhLOExpcGhFLTlDOGtPYzR4bW1MdDkyRW1iM2hMSlZ3QXVlRi1wVnMtdTlwejduZVBJbFVDUWQwMmF6R2tOcVFrb0swQWNpakdDWFRueVk1VERSV2FZRE9wVVhFX2pOMWhHOTcyVXdLemlpTGhralZsVnhEYU5lVi1QemJERGNBLWg1eEJibXVNY0lR0gHbAUFVX3lxTFBnTnBxekdyYTBtQl80ZDZVMERfdklQS2FLWnRnZkl0RklVbGdVNG1NTlZiN2hLdW1MQWh4eG96amVReFV4M2Q4X3Q3aGlrd2xUaUc5YTd0U2paTHBNQl9pTDF1R044TEJiX3VOX0tUOW9PMU5DbmZLWkpmajJjbzcyWkVCODgyNk5fQnExaDd6Zkg4eEkxOEhnMU8zRS1uWklyV2FTSTFaRW9rVEUxeG9jT1ZnTXdBWnZkUTZZOFFUS0JOTVF3Sk9Da1ZlejVqM295RENjMmxXaGVBWQ?oc=5",
-        "fecha": "2026-12-16T20:13:08-03:00"
-      },
-      {
-        "titulo": "A qué marca pasa José Manuel Urcera en el Turismo Carretera 2027 tras recibir el pase de la ACTC",
-        "resumen": "A qué marca pasa José Manuel Urcera en el Turismo Carretera 2027 tras recibir el pase de la ACTC El Destape",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONjR2d3c3MTM3R1p3TXkzVS1RNXNYR2JPd3RBanpTYzk0ODRuT25jNXNfOWNQbkFQNDVlc0o3Z0hMdE04TEdzZm1xcmJSelVPQ29GOTBIWkhsZkllT0hzRy1HdnhjTnpMdWpFeFBsRFFwblFIU3ZJRHkybmRISU5YMjFoWG9RdWxBRm9zM2tfem5BOWZ0U1VmWWpXQnphSFZBeFhGQzg2X3pUM1NkbkFSblp5aThoOGQxcUtfeEp2TEVfWWduQVJ0ZlMyNm7SAeABQVVfeXFMTjc2RlVEbmRmN3RTUWlnRnAzUXVtTlNVNDFBSmw4NlNXX25UeXZzeFdDYVRBWDBqWWR3dFVNMXNHREVPQmZER3NPUmFGNDVGWHFONnVjUjhqUVp5bV9UTDM2V0dDTmR4Zl9PbW1ZWEl0YnVGWExsak44ZVJBLUpWWnlDa3hrdzY3TjJYN1dWUGxjdjlyRXFKR2xTcHVaZU9yb3dHTjVuaVRCcVdXYUFmSERMWlRHdjk3LVlqVlplTTM2MndMR0hobkRSbUs2am1QR045aDE4b2xUS2ptVVRKU2k?oc=5",
-        "fecha": "2026-12-16T20:08:25-03:00"
-      },
-      {
-        "titulo": "Chau PASO en 2027, lista completa en la boleta y nuevo debate presidencial: todo lo que cambia con la reforma electoral",
-        "resumen": "Chau PASO en 2027, lista completa en la boleta y nuevo debate presidencial: todo lo que cambia con la reforma electoral El Destape",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMms4djdmRl9IMVduaVF0dVRHUDV6RENSaV9fdFdnZzRUSFlOdUFiczdZLVVSaUVrYzlucVJEWUFTVlpPUUNFZUw2RVlKQmhtUDlvTGs1MnhDY0s3c2tseEZGVGZOM1k5S2FPQWFyT0UtMlF6VU02c3g4YnpkOFdDVUIwR0szR2JyWmFxeU9oNmQ1VkxwWmotZmFlbzZaVnp1OHBHTXc2a3ZGZHBvQWZfV0Nfbk5uX3o3dEx2Xzg5d0FQYnNqVmhlU09rU0hmbzJVS0FhZ0JRUkJMWDNXX3fSAfIBQVVfeXFMTTF3VmtKY2pvWjh0RnRFZ01ubkpjWGhYb1U1WXhHXzYzU3lPR0lFal9zLUE3WU96Y3hnMG4zXzQ5TjA2M0d5MThmRF9QQ3U0WjZwUGhNXzBCZ3pvUk5DVFhMZmRRWnlvRHV5c010cjlHYlJVTHI2VWh0d2NCNGY1SDhSNnd6Q1Qxc0FqbnNNNDU3TTMwSmt4VWdfUktZQnA5MU5zV3ljcWYyTWk0ckZRMVRraGYxS2ExbS16cHFzOVhRVkcxRFhQX2dpVGFGbUFEZF85T0pmZlcxb2V3TG9HMjQ1b2hFMjJ2RnlGV0E3SFRmREE?oc=5",
-        "fecha": "2026-12-16T20:06:57-03:00"
-      },
-      {
-        "titulo": "Cambios en el automovilismo: por la crisis económica van a \"desaparecer\" categorías",
-        "resumen": "Cambios en el automovilismo: por la crisis económica van a \"desaparecer\" categorías El Destape",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ1ZIR2ZpQm9zYm40Zi1kemQwMms5TWoxci1aSWpxR2o0eEh4THl4bEI4cFZYYlRXc3Y1Z1ZXYzdCNHNXN1oyTkZoS00xbWp1aTJzNHd1Ql9KV3JIUWlTLVRjRkFNSlpoUmRFZ0RUb1pBbk53V2d3a3JSb2ROQmh6RUY2OGpvZ05IR3Z2Wml5NGJJNXNIWm9Ya3pLTXFoY1Zla19nSDJuR08xSG5FcmtHRGpNM3RJR25jTXR1cFItSFBibnFKdGfSAdoBQVVfeXFMTUlrd2hucVVMbUJMREMwdG1uWEpzM0NoOXJJWFAyNWR4QU5taVZkX0NkaUNqaVFyU1daN3VpTTJWTy14WlpVUmdvcXIyVjQ1R0pyaWVDbFY4UXlGRW5pd3BFVXJaZmQ2bklQN0QyZWFJV1FrdGlsVzdZUHpKclltbUprdUhjbVNuZ2Y5SEZ6ZGNVaDhvcjhmWGtZdVZGQXhMSG1RZXZPV3BXUG1WY3B2V25DZGxVNUVoTDhjRXNnVzhaczd1bjNUY2xrR2QzVEgtdUFnUmR6RU1pa2c?oc=5",
-        "fecha": "2026-12-16T19:41:15-03:00"
-      },
-      {
-        "titulo": "Se largó el 2027 electoral: Diputados le dio a Milei la suspensión de las PASO",
-        "resumen": "Se largó el 2027 electoral: Diputados le dio a Milei la suspensión de las PASO El Destape",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPajhvRTlSX04ybC1XMUZRM0RETVdUelptandfYm5VRkI0X1JpWlFGdjF1XzVGcFM2Rnl5aU9FLU80MVB1RTZqR0ZUMHM5blZCdTdJUjdBRDRvRm5hVmEzenhGM0dBcU1QVDNVakVLZ3pCTURzeDRVQjVOOV9XUWFwN3FiN1diZHRuSjJpNkRWNWNQRUQ0MzRVUjJuVVVQbDZMOC1zeDQyaTF3MmxDV0xCYjZR0gHGAUFVX3lxTFA1NDRlYWxsWHhxejROTEJ0TTl3bEdtVnhBbXhjZjNHcjgzV1llcTJjQUVRT0cwbC1UOGx6ZmxMQU9KTUxhRGYtZFZWUTdMbDVRQVFKM01iUHVraVdKMmotUER2dnNoeVlYdm5kaHhMcmoxNE5ydldrblN4LWNqWm1TTU9kTjh3N1ZFSUtGX0xacHIyTzhOTHYtMzI4R2hjREFYNWlZcURoLW5PTmdqcEFwVkRERTIxWkI0djFHU2lfak9DOWxhUQ?oc=5",
-        "fecha": "2026-12-16T19:18:03-03:00"
-      },
-      {
-        "titulo": "Bono de YouTube Shorts: requisitos, países y qué pasa con Argentina",
-        "resumen": "Bono de YouTube Shorts: requisitos, países y qué pasa con Argentina El Destape",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNclBsU09UN1M0a1AwMXgzQUlDX2ZuVC04ZEpLQldYeXpDLWpQb1RHdDZFLVA0dTVTa3pUQzhtM21EZGhGbXQwSVRwWnpVUk1pZGN2ZE9JakU2a1V4VE84MzFRbFh6RzBsbjhhcTNFb0VCODNiNE82dktpZ2ZIWUtTTWtoZkZieG5JNWZIOHZ1RmU3ZmczeTdyc3hfLTlpNk8wYzRJaS0yeEFQd3PSAb8BQVVfeXFMTUhkX1RHeTZ6RmRnenhnMk9xRWN3NGxnUkVqUTVwelZUM01KX1p4OW9BcGs1dEV3dEx3THBDZXI2dzIxcFA3MERDQjdpVUZLZmUtYnZETktHMF9oM3pKaDN1eG9pRkE5Y2tvbHZPTkptdFpXUmNickdvVW52WWRuRTZhZDZtcTB4R3dYa1dNZzc1aWhyU0xycExqWTZ6eHdkNGN2SlNHOWNVNDg4SnBGOHh4VGJGOGxtZkRoVWdrTjg?oc=5",
-        "fecha": "2026-12-16T19:17:53-03:00"
-      },
-      {
-        "titulo": "La jugada del peronismo después de que el Congreso aprobara la reforma política",
-        "resumen": "La jugada del peronismo después de que el Congreso aprobara la reforma política El Destape",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZW00UDRTejE0VExwdV9GUmJvUjNQemhuZFkweThmSXN2cjdIbmJYZEhGNVdrdDh6b1FaNmdSQUdPanQtNjFOMFdHVkNVM3hzaF9YR05mdGh1RnQxMjNGdTJFZlpQQTJ5V21sYVU2bDUwSEhTYzQ4YVF0WWd1MFdlU0p5UVEzaVVGRlY2dHhtNmhXdWd5QlJGZVRRS0dDTG4tVDVxalM2emJPdTV3WTlZaDBB0gHGAUFVX3lxTE9sUWF3Z2FtcGk0d1JXbnNhb3A1RDBxdEVXai03RUZoVDdWUVBCbTJwVFlHYkpTWUxvdk41SVVCclVVdGZGTjBMV1VBcW8xQjhRY3JqM0xFM1pBVXBERU4xSElqQ2xrUWFpVzN2TDRiTy05ZV83WlBtVlU5S01qdllDRHVFZm12aGdHNGJQQno1bUlPS3ltbG43WHRBWXZ6RDJ3QjhJMUVKd2pLYm53Tlc3U1RTaTZ1UjBYM1dRYkYtUGo2bC1mdw?oc=5",
-        "fecha": "2026-12-16T19:09:59-03:00"
-      },
-      {
-        "titulo": "Rescataron a seis crías de carpincho que flotaban a la deriva por la crecida del río Paraná",
-        "resumen": "Rescataron a seis crías de carpincho que flotaban a la deriva por la crecida del río Paraná El Destape",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeGxneXF1M2kwanIzcThvU3F1ZEhMNXRXVHlJcHo3SGNhWGFTbU1nUnRqMjVTVi1FZlQtcGh3cnRtZjZENDFBWkp3UzFGRXpMd2hlRHo3WUlxSTNia3BPdXJaRmxsdjJra2dGVW5XdzhEb3RVNDJBVHpNQ0F6WlQ5UGpPZ3EwTVlqeXRnMHZWb2dmZzJhUHhYMTFWdUJxZVctNHNETG9ycUJTRTFsQmxaYzZaLWhTVy1mRjI40gHPAUFVX3lxTFBIQjVQVTk2UW12UGZWSlE0anlXeFplZ3p5bTA2NWQzRnVaS1MzOV9FU014ck9VVFJjbXRScTUzTk1fSkdLQkszY1ViQXNLRkpxd2owbTljZGNVaU1lY3ZNWXd1RXFSRDh1eDI3Y3dZTWFMTTc5bFZvUHc0OU4tN1R5b0FGbnh1MmhSMWNmWXFNS0paNm5kZHE0Q1A5LW9FQnJuTVFyd0FSWFdJMXlVbHluT1lfcWlTWWkwRjMzamlCRVhKV3BLR1hRUU80Q1dxdw?oc=5",
-        "fecha": "2026-12-16T19:04:02-03:00"
-      },
-      {
-        "titulo": "Tras una pelea, un grande de Sudamérica borró a un ex-Boca y otros 6 argentinos",
-        "resumen": "Tras una pelea, un grande de Sudamérica borró a un ex-Boca y otros 6 argentinos El Destape",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPb1dYdkp3bTFWUjFuaVUzS1Z0akdOWHlVbXZnWGQ0T0tUbFdYaGxCSGwzbjhYWGlFR1dHdUJybzlwcnNtdVJ6SUhOM29GejVSS3lVejg3SzBEMHRvNTdMaUFzYjZUT0pNbDBKYk5nbS1kVjBONkNpdFlCQTBMeTNNeHkzRHBrUWRmcUNqWTUzUk93ZUc0aUZ3YzAya2QtQ2dKc3NlZkpUYjd5VWI3MHZYOG9SNmxEZk14WWIw0gHPAUFVX3lxTE9aMXlkZjNxcFpSTVVzaUJMbGlaZ1FpaUxVN2c3RGFQd2RrWXdMN2VUUENmMkNtWXBvQU1GTlp0OGxPZXExQ3lHakdrMDhRXzdHU3lEb2F6djRQa19mUXNTdUU1MzlTalJ2YktuZVNmNHBMOXJRNkMtQlhfeEhpRE5NWm85N1RHT3JVYy1NaFRKX1F4WktCTzRRRk9qd09YcE5MZFVEOWJaRDRKblhkNS1qUGhVSE82dkZvQWg0ekRhV3FDSmd1VDFvZlRsanVTbw?oc=5",
-        "fecha": "2026-12-16T19:00:54-03:00"
-      },
-      {
-        "titulo": "Buenos Aires se metió en el top 10 de las mejores ciudades del mundo por su milanesa, fainá y sánguche de bondiola",
-        "resumen": "Buenos Aires se metió en el top 10 de las mejores ciudades del mundo por su milanesa, fainá y sánguche de bondiola El Destape",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPczdZVVRoV25zcnAwR2U1cWU0LWViWFBWUXduMV8zSmQ2ZDd0SE9IZHlwWi1oTkJ0cGNyZUlmbHVIV2k3dVNNTXpkV2J6cEh4LTZnektyRDRyU2ktdGVPSWRuVl9mVjZ2NmxObWZ4UVVmbG43dEFrYjhfeEJVUHF2a3c3MnVwRkpmQ2FjYTBHVGliVlQ4ZHE4VXJZa29FN2tfNEVMbmZXa3NVeWVKb2pJdE9DSVR4N0V3NFYtcHRHbTBkdTllLTVIbzNiWDBDRnPSAeMBQVVfeXFMTThNVHJXSDJ4UXFwcXNSYjNZWEZGRHc2ZEExM2UycmxmVDhvNjVJeUxUcC1QX3BvLXVOcTN3clV2SURya3lCczllUldsekxZVzVQaGJ5QjVLRFNfUjkxRWNRSWRlTlZOMk1sOVpJRWE2a3B4aVpxZWpyLVgxUHdJdk13WWtXMGFRaE9IOFRTVEZpZlkwMUx0SFhsTXJrSFViUmpUUUdKV0VaNU1ObjhaX1hUSkNBVGR5Uzkyck9kTUxnOVFnZ1JkVzgzWVUtWlBvZUVacEFJeEZWQ2FVcE9WTmlPOG8?oc=5",
-        "fecha": "2026-12-16T18:47:59-03:00"
-      },
-      {
-        "titulo": "El INDEC confirmó que el PIB cayó 1,6% en el tercer trimestre y profundizó la recesión con la inversión en baja",
-        "resumen": "El INDEC confirmó que el PIB cayó 1,6% en el tercer trimestre y profundizó la recesión con la inversión en baja El Destape",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR2d2R2gzaUJiYXBOWTI0U2Y5Q0pzdmJJSmVvaHZHOWduWjlIdFMwZTBweXZhQTBqNXRXU0ZlSE4zTWQtaEZYRGlIclQ2WEZIRmlpRl9QZFJXYnB0RlJaS3oyUDliY3lnVTczUWdGbV9HRWpObjU4aG1aWklNekdVaUhKZElhWFlZLU4tS2g5WGY0ak1KeUpxV1V0b2cyYlktaTZqcTl6R2FPSjAxd3RXRHljQklQQ1l0YlFjTVF4Y2RKOU5wcHNMRzZQejTSAeABQVVfeXFMUG5DdzBqaC0xVVk1cnBKSUxNS0dwZUJwNHZDci1CZDh0R25FcWswdnJ2NlVpVHRUYWpjOGJOUHY1NUpaeGJLemtZRmgzY3VCYlJWSEpSanY4VncyRTVyXzVjUlNKeTExRlludnlQWTFBVnZpS09KQjlUeTM0RHpWUDgwZy01ZWxEVU1IUUMyZ0p4cGxxcmJkV2pLbUx3SFlWVVc4bkxuZVFsaEl3MloyUzFYS1d3RjVTQm1NV2E4WGdXQXFFdmUtWDBlUV9XM29ycEtQRjlDWmd0WEFaQ0NkckE?oc=5",
-        "fecha": "2026-12-16T18:45:00-03:00"
-      },
-      {
-        "titulo": "Párense de Manos 2026: cuándo es el evento, a qué hora empieza y cómo verlo en vivo",
-        "resumen": "Párense de Manos 2026: cuándo es el evento, a qué hora empieza y cómo verlo en vivo El Destape",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT2FEUHFMNzRxVjA5a2pKZXRzaEw5dFlsd284YjFObXI1N1NfUFhOS1dHVWJ5LUF0TGFxWFRzbl9ZdTliTWhSN3YtaFFvN3ltMFRtMmExOHhDNmI5bFVRWnlmaVB5NHdOZWZBMm9hVkhVZDFVQ0NhRmxaVlhZSlhDeXcxbm1iOXVRSXRpRDB0RnBMMmpmVmhYNExSTTBDbTdOYjVMQmNOaHY4N1lra0pnRndRMnRSM3ZWOUlJTkdzbTNwUHFI0gHYAUFVX3lxTE5zbnMwRUdqd3psTVprUE11ZHRFWjZHZDVOcGpmVUVUOTFOem13RElpUkQwcHp6TFVZYXlLOFBEbmxvUHV2TFc2OWlpY0lIaDV5ZjZXS3NCci1NTTd0bEhrVWRpUlMtWDVZbHF0R0tmbElROW8xd084WXRfeDdlRFNUOXJDV044cXdnMFIzTWNIVmVWbUd2Y0VmRzZkSms5bTZGTGdHTjlVcDk2UlJqQTc1dHpqT1h5amZZMDl5UnVuY2dZR2djWmM1YUVvZUp2bHUtczVHNlhpZg?oc=5",
-        "fecha": "2026-12-16T18:45:00-03:00"
-      },
-      {
-        "titulo": "Qué dejará de funcionar en Gmail si usás una cuenta de Hotmail o Yahoo",
-        "resumen": "Qué dejará de funcionar en Gmail si usás una cuenta de Hotmail o Yahoo El Destape",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTkpNdlBqeFI2UnE0MnRNM3h4TDQwVjVkb2RpNy1tRWh4TzA0YUJodEpqbGk3NDhVbHlsTklnaU5LamRlZmhtaFdKZ1NGUHZQT1pkWjEyNDIwcl9FUWRLTk5wQWFiaC14dzVCbUFVT3RYV1RnRVJ3TmEzUEZzZVZEQVlzUVZCLXNwNl8wcVFsMDVBNzBmQ0steHRaMTZtdFJRWTVIWjUtdEZ0QQ?oc=5",
-        "fecha": "2026-12-16T18:24:21-03:00"
-      },
-      {
-        "titulo": "Los adolescentes porteños pasan casi 6 horas por día frente al celular y el 85% ya intentó reducir el consumo",
-        "resumen": "Los adolescentes porteños pasan casi 6 horas por día frente al celular y el 85% ya intentó reducir el consumo El Destape",
-        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNEw4MHNZZEJlbzNJTUl0MUFkN3AwNjFNMEZNVW5GWU9LSEFtWVpGRElEODBhcklwZGZjUEpiRDBkeGZPWFNaa0IxMC04bnVPQklSNGN4dFR2U0RheFYzQlZIM1VJckxjYTJ5YVRUTWRrZ0RXRDMzTlFJOTZucXk0dElhU3lxNVU1ZF9HZk02RGw2c09JNExwdXpmN3ZSM05VWGVhRFNCRWRhYVlfbzBTZTlhYzRoaEQ5NlpoQWRwTkFYVjVZQVRxMHZ5SmpBS0pNOEYtcjJJNEtad3hBQW1FSkdIeVTSAfgBQVVfeXFMT19obEZXOFA5NHdDRXhfZVBGYnhJaHhMS3dfbnVhLVkxZHlvUmloRkJKakZ5M0pMZ0huR1I3RTNJSm83ZWFFU0hoenVEYzZKODJOa3lXeWxBaWF3SDdyM3MtZjgycG5aeDl3MlZEUUdqUEMwTzdHWEJNZzIzY2tzdVlDUlc3VFNQUk13Sk5iX1B0VFR6dnMyR29vajlQTHYxaVRPTWM2NEpnNzRMTGJhOTNDb1ZkR28xZjNEN0l6T3padk9XV3JpQWJVLTdSQUdxQjhVNjNXWGJqN0FCbEtiMXVkSmdPOTdwQllFc1l1eGlRRFpubG9SYlI?oc=5",
-        "fecha": "2026-12-16T18:11:36-03:00"
-      },
-      {
-        "titulo": "Peleó con el Chino Maidana en Las Vegas, \"chapeó\" sus joyas y hora está en bancarrota",
-        "resumen": "Peleó con el Chino Maidana en Las Vegas, \"chapeó\" sus joyas y hora está en bancarrota El Destape",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZHJTU2R2WmF2R3lzT2pfTGR2WFdTcXdFbHNRVS1DemNWc3NLM2xUMjNxbUQ4eGtyX29QSzVoR2NJNktVZlREZ0kwdDlQZ2ZUQjdCeFR4X05LN3FuclVaZ1V5dmYzX1daNUJyb1FMVDJabmp1OEV0VzZ1YUUteDVLLXVGWEtiNjdYdmVINWVqZUF6UHBmdUQ0bXRKa0x6WWw4bWs4OGpjRVIwREFQdVVPM0hGMUFtaENYbERmYzNJWHVPQ0VTZzB2c9IB3AFBVV95cUxOaktBdXZWTm1uSy1MdWo0ejJtQUxxa3d2VHhuLUpYQ25Mc2RFX1h0UjNER1R3MElZOEtnNDhiNm9vU1FDX21NejEySUt0QmgzNkZJdDdMcmJzWEZCemktV3R2S0NwcmNobXJ6R2lZSm96ZWd2TG5ZZzIxSDdUX2I0UEliaFY0dzNDcTJaYzR2OFo3THBSQml3UGJQVVVxWTVMUnVxVjlQTXZIU2JnN202QkhvclFBSGtlWHlqTDY4dFpKMUo0R1l1NnpHZTYwdVdBbFRsYk5ZWFd2MEdP?oc=5",
-        "fecha": "2026-12-16T18:08:04-03:00"
-      },
-      {
-        "titulo": "Navidad y Año Nuevo: los 6 malos hábitos que pueden terminar en una urgencia dental",
-        "resumen": "Navidad y Año Nuevo: los 6 malos hábitos que pueden terminar en una urgencia dental El Destape",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdVVPanFhaUZFcmhEcEFKOEZhU1A5U1NZT3NjYWwzZ0RWNk95U3pULWF2cldWekpqSV93azVfNWpaTE5haTlfZERQTEpRbVBIR0NzWFAzVWR3dF80YU5CNHFlcGRvbWthR3lybjFlVkg4czhGVVhlZGMzdE5fckdYaHdIWmVFZ2d4LXktNWRVUnRwN1lrcHRnRVNjcGQ3bExIVWpfbEw2ZjZ0UUVfbWQ1QVduNNIBxwFBVV95cUxPQkZMUnU3cVhwcmx4VWltMUVxWjFydzRULUNNRjhfa2FTZ1dqWk41TmR3RjBPMkJmTkhTM2lSWUZaZ2ZlOHczWUVUVWx1ZE5memhYQkdmVVNGRURMTG9OeWNGS3hwbE9aZEVGXzUwNVJuSXN6LUJBNE93a3JkNzcxemlrd3lhTGtZYzBsZXdTbU1NNjhIZWk2YzZCelRXYjFUWEVMMnFhX2JwVFhpUmhfSlZTdVJZVnc0WFktUEY0WGI5c1N0Yjh3?oc=5",
-        "fecha": "2026-12-16T17:55:48-03:00"
-      }
-    ]
+    "eldestape": []
   },
   "estado": {
     "lanacion": "ok",
     "pagina12": "ok",
     "clarin": "ok",
-    "eldestape": "ok"
+    "eldestape": "sin_noticias_confirmadas_hoy"
   },
   "aviso": "Titulares y fragmentos publicados por cada fuente; no son portadas impresas."
 }
