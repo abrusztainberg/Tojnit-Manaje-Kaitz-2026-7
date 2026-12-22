@@ -1,265 +1,397 @@
 {
   "fecha": "2026-12-22",
-  "actualizado": "2026-12-22T08:45:46.233480-03:00",
+  "actualizado": "2026-12-22T16:27:44.355883-03:00",
   "fuentes": {
     "lanacion": [
       {
-        "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este martes 22 de diciembre",
-        "resumen": "La divisa oficial cerró a $1655 en el Banco Nación, mientras que el dólar blue se ubicó en los $1705 para la misma operación",
-        "url": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid22122026/",
-        "fecha": "2026-12-22T08:41:12-03:00"
-      },
-      {
-        "titulo": "Alerta invernal por la tormenta con ola de frío polar que se acerca a EE.UU. en plena semana de Navidad 2026",
-        "resumen": "Antes del frío, el Atlántico medio y el Noreste podrían registrar máximas récord el miércoles y el jueves, con pocas posibilidades de Navidad blanca con nieve en EE.UU.",
-        "url": "https://www.lanacion.com.ar/estados-unidos/alerta-invernal-por-la-tormenta-con-ola-de-frio-polar-que-se-acerca-a-eeuu-en-plena-semana-de-nid21122026/",
-        "fecha": "2026-12-22T08:37:53-03:00"
-      },
-      {
-        "titulo": "Tom Homan, sobre las redadas del ICE: “En los próximos dos años, seguimos haciendo operaciones masivas en ciudades santuario”",
-        "resumen": "Tom Homan anunció que continuarán los operativos del ICE a gran escala en ciudades santuario y cuestionó las restricciones de acceso a cárceles locales",
-        "url": "https://www.lanacion.com.ar/estados-unidos/migraciones/tom-homan-sobre-las-redadas-del-ice-en-los-proximos-dos-anos-seguimos-haciendo-operaciones-masivas-nid20122026/",
-        "fecha": "2026-12-22T08:35:37-03:00"
-      },
-      {
-        "titulo": "PNC de Anses: cuál es el monto de las Pensiones No Contributivas en enero de 2027",
-        "resumen": "Las pensiones aumentan un 1,52%; cuáles son las cifras con el bono para el primer mes del año",
-        "url": "https://www.lanacion.com.ar/economia/pnc-de-anses-cual-es-el-monto-de-las-pensiones-no-contributivas-en-enero-de-2027-nid22122026/",
-        "fecha": "2026-12-22T08:34:52-03:00"
-      },
-      {
-        "titulo": "Martín Quiroz, abogado de inmigración, sobre el nuevo requisito del Uscis: “Hay que manejar las redes sociales de manera responsable”",
-        "resumen": "Nuevo requisito del Uscis: el abogado Martín Quiroz explica qué deben saber los inmigrantes sobre sus redes sociales y los contenidos vinculados con ideologías políticas",
-        "url": "https://www.lanacion.com.ar/estados-unidos/migraciones/martin-quiroz-abogado-de-inmigracion-sobre-el-nuevo-requisito-del-uscis-hay-que-manejar-las-redes-nid20122026/",
-        "fecha": "2026-12-22T08:34:50-03:00"
-      },
-      {
-        "titulo": "El Gobierno reestructuró la Anmat: le cambió el nombre y tendrá nuevas funciones a cargo",
-        "resumen": "El Poder Ejecutivo anunció modificaciones, como la redistribución de sus tareas, y enumeró cuáles serán los organismos que tomarán algunas de sus actividades de control",
-        "url": "https://www.lanacion.com.ar/politica/el-gobierno-reestructuro-la-anmat-le-cambio-el-nombre-y-tendra-nuevas-funciones-a-su-cargo-nid21122026/",
-        "fecha": "2026-12-22T08:32:51-03:00"
-      },
-      {
-        "titulo": "De California a Colorado: por dónde avanza la tormenta de nieve y ola de frío polar con vuelos afectados en EE.UU. hoy",
-        "resumen": "Una tormenta de nieve y frío polar avanza desde California hacia Colorado y afecta vuelos en EE.UU. Conoce su trayectoria y las zonas bajo alerta",
-        "url": "https://www.lanacion.com.ar/estados-unidos/de-california-a-colorado-por-donde-avanza-la-tormenta-de-nieve-y-ola-de-frio-polar-con-vuelos-nid21122026/",
-        "fecha": "2026-12-22T08:32:19-03:00"
-      },
-      {
-        "titulo": "Sesión en el Senado y Diputados, EN VIVO: presupuesto 2027, súper RIGI y acuerdo con EE.UU. en el día de la cadena nacional de Milei",
+        "titulo": "Cadena nacional de Javier Milei hoy, EN VIVO: habla el Presidente, en un día clave de sesión en el Congreso",
         "resumen": "El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios",
         "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-nunca-negamos-que-hay-un-sector-que-no-la-esta-pasando-bien-dijo-nid22122026/",
-        "fecha": "2026-12-22T08:31:31-03:00"
+        "fecha": "2026-12-22T16:20:29-03:00"
       },
       {
-        "titulo": "Javier Milei hablará por cadena nacional; se conoce hoy el veredicto en el juicio por la muerte de Diego Maradona",
-        "resumen": "Además, el Gobierno dictó la conciliación obligatoria y habrá vuelos durante las Fiestas; Diputados debate el Presupuesto y el Súper RIGI; Mirtha Legrand se despidió de la televisión. Estas son las noticias de la mañana del martes 22 de diciembre de 2026",
-        "url": "https://www.lanacion.com.ar/sociedad/javier-milei-hablara-por-cadena-nacional-se-conoce-hoy-el-veredicto-en-el-juicio-por-la-muerte-de-nid22122026/",
-        "fecha": "2026-12-22T08:28:12-03:00"
+        "titulo": "Copa Argentina 2027: todos los cruces de los 32avos de final y cómo quedó el cuadro del torneo",
+        "resumen": "Los 64 equipos participantes conocieron sus respectivos caminos hacia la final del certamen federal donde Boca defiende el título conseguido menos de un mes",
+        "url": "https://www.lanacion.com.ar/deportes/futbol/copa-argentina-2027-todos-los-cruces-de-los-32avos-de-final-y-como-quedo-el-cuadro-del-torneo-nid22122026/",
+        "fecha": "2026-12-22T16:19:19-03:00"
       },
       {
-        "titulo": "La exorbitante cifra que habría gastado la China Suárez en los regalos para Navidad",
-        "resumen": "La actriz hizo algunas compras festivas para sus familiares y amigos y, según trascendió, estarían valuadas en una importante suma de dinero",
-        "url": "https://www.lanacion.com.ar/espectaculos/la-exorbitante-cifra-que-habria-gastado-la-china-suarez-en-los-regalos-para-navidad-nid22122026/",
-        "fecha": "2026-12-22T08:22:17-03:00"
+        "titulo": "El consumo masivo creció por segundo mes consecutivo en noviembre, pero acumula una caída de 1,9% en 2026",
+        "resumen": "Las ventas aumentaron 1,8% interanual, impulsadas por los comercios de cercanía, farmacias y compras por Internet; los supermercados volvieron a registrar una contracción",
+        "url": "https://www.lanacion.com.ar/economia/el-consumo-masivo-crecio-por-segundo-mes-consecutivo-en-noviembre-pero-acumula-una-caida-de-19-en-nid22122026/",
+        "fecha": "2026-12-22T16:15:40-03:00"
       },
       {
-        "titulo": "Juicio por la muerte de Maradona EN VIVO: se conoce la sentencia en el Tribunal de San Isidro con seis imputados",
-        "resumen": "Los jueces Alberto Gaig, Pablo Rolón y Alberto Ortolani darán a conocer al mediodía su decisión; las defensas de los principales acusados confían en la absolución",
+        "titulo": "Zaira Nara habló del embarazo de la China Suárez y Mauro Icardi: “A veces creo en las coincidencias”",
+        "resumen": "La modelo y conductora manifestó su preocupación por la situación de sus sobrinas y se refirió con ambigüedad acerca de la decisión de la pareja de hacer el anuncio muy cerca del cumpleaños de su hermana, Wanda",
+        "url": "https://www.lanacion.com.ar/espectaculos/personajes/zaira-nara-hablo-del-embarazo-de-la-china-suarez-y-mauro-icardi-a-veces-creo-en-las-coincidencias-nid22122026/",
+        "fecha": "2026-12-22T16:15:17-03:00"
+      },
+      {
+        "titulo": "Gianinna Maradona rompió el silencio tras conocerse la sentencia por la muerte de su padre: “Un poco de paz”",
+        "resumen": "La hija menor de Diego Maradona y Claudia Villafañe rompió el silencio al salir del Tribunal y se refirió a la condena que recibieron los acusados por el fallecimiento de su padre",
+        "url": "https://www.lanacion.com.ar/espectaculos/gianinna-maradona-rompio-el-silencio-tras-conocerse-la-sentencia-por-la-muerte-de-su-padre-un-poco-nid22122026/",
+        "fecha": "2026-12-22T16:14:00-03:00"
+      },
+      {
+        "titulo": "La Corte Suprema falló a favor de bajar las cuotas de los créditos hipotecarios UVA tomados en 2017",
+        "resumen": "Rechazó las presentaciones de los bancos en unas 20 causas y dejó firme el reclamo de los clientes, que se vieron afectados por la suba de la inflación",
+        "url": "https://www.lanacion.com.ar/politica/la-corte-suprema-fallo-a-favor-de-bajar-las-cuotas-de-los-creditos-hipotecarios-uva-tomados-en-2017-nid22122026/",
+        "fecha": "2026-12-22T16:11:18-03:00"
+      },
+      {
+        "titulo": "Chile denuncia penalmente a dos ejecutivos de Anglo American por la contaminación del río Mapocho",
+        "resumen": "Los directivos enfrentan hasta 13 años de prisión, mientras crecen las protestas y los cacerolazos en la capital tras los vertidos de aguas ácidas que obligaron a recurrir a fuentes alternativas de abastecimiento",
+        "url": "https://www.lanacion.com.ar/el-mundo/chile-denuncia-penalmente-a-dos-ejecutivos-de-anglo-american-por-la-contaminacion-del-rio-mapocho-nid22122026/",
+        "fecha": "2026-12-22T16:10:08-03:00"
+      },
+      {
+        "titulo": "Murió Alberto Poletti, el arquero del Estudiantes campeón de la Intercontinental en 1968, a los 80 años",
+        "resumen": "El club platense despidió al “Flaco” a través de sus redes sociales; fue el guardián del arco del inolvidable equipo de Osvaldo Zubeldía, que marcó una época del fútbol argentina",
+        "url": "https://www.lanacion.com.ar/deportes/futbol/estudiantes-la-plata/murio-alberto-poletti-el-arquero-del-estudiantes-campeon-de-la-intercontinental-en-1968-murio-a-los-nid22122026/",
+        "fecha": "2026-12-22T16:07:56-03:00"
+      },
+      {
+        "titulo": "Navidad 2026 EN VIVO: ¿llueve en Nochebuena? y todo lo que hay que saber para el 24 de diciembre",
+        "resumen": "El pronóstico del tiempo para el 24 y el 25 de diciembre, mensajes para enviar en esta fecha e ideas para armar el menú; minuto a minuto",
+        "url": "https://www.lanacion.com.ar/sociedad/navidad-2026-en-vivo-llueve-en-nochebuena-y-todo-lo-que-hay-que-saber-para-el-24-de-diciembre-nid22122026/",
+        "fecha": "2026-12-22T16:02:49-03:00"
+      },
+      {
+        "titulo": "“Si un niño toma lavandina, no hay que provocarle el vómito”: la advertencia del médico Jorge Tartaglione sobre los accidentes en casa",
+        "resumen": "El especialista explicó en LN+ cómo actuar ante la ingesta accidental de un producto de limpieza y desmintió una creencia popular: la leche no neutraliza el cloro",
+        "url": "https://www.lanacion.com.ar/sociedad/si-un-nino-toma-lavandina-no-hay-que-provocarle-el-vomito-la-advertencia-del-medico-jorge-nid22122026/",
+        "fecha": "2026-12-22T16:00:00-03:00"
+      },
+      {
+        "titulo": "Juicio por la muerte de Maradona EN VIVO: se conocieron las condenas a Leopoldo Luque, Agustina Cosachov, Nancy Forlini, Carlos Díaz, Mariano Perrone y Ricardo Almirón",
+        "resumen": "Los jueces Alberto Gaig, Pablo Rolón y Alberto Ortolani dieron a conocer al mediodía su decisión; la Justicia falló que el neurocirujano fue responsable de la muerte del futbolista, ocurrida el 25 de noviembre de 2020 en una casa de un barrio privado de Tigre; en detalle, el resto de las penas",
         "url": "https://www.lanacion.com.ar/seguridad/juicio-por-la-muerte-de-maradona-en-vivo-se-conoce-la-sentencia-en-el-tribunal-de-san-isidro-con-nid22122026/",
-        "fecha": "2026-12-22T08:21:53-03:00"
+        "fecha": "2026-12-22T15:59:47-03:00"
       },
       {
-        "titulo": "Cuatro compañeros de facultad crearon un negocio desde cero, en un año y medio lograron facturar US$1 millón y hasta ser socios de River",
-        "resumen": "De cara a 2027, los jóvenes aspiran a triplicar los ingresos y alcanzar los US$3 millones",
-        "url": "https://www.lanacion.com.ar/salud/vida_sana/cuatro-companeros-de-facultad-crearon-un-negocio-desde-cero-en-un-ano-y-medio-lograron-facturar-us1-nid22122026/",
-        "fecha": "2026-12-22T08:18:45-03:00"
+        "titulo": "Tras comprar 328.400 hectáreas: el empresario Martín Varsavsky reveló cinco consejos para transformar una provincia",
+        "resumen": "Luego de adquirir, junto con la familia Barbera, la estancia El Sosneado, en Mendoza, analizó la crisis que atraviesan los productores locales y propuso alternativas",
+        "url": "https://www.lanacion.com.ar/economia/campo/tras-comprar-328400-hectareas-el-empresario-martin-varsavsky-revelo-cinco-consejos-para-transformar-nid22122026/",
+        "fecha": "2026-12-22T15:59:27-03:00"
       },
       {
-        "titulo": "Aumenta la AUH: de cuánto es la la Asignación Universal por Hijo en enero 2027",
-        "resumen": "En el primer mes del año la ayuda económica se incrementa en un 1,52%, cuáles son los nuevos valores, según el caso",
-        "url": "https://www.lanacion.com.ar/economia/aumenta-la-auh-de-cuanto-es-la-la-asignacion-universal-por-hijo-en-enero-2027-nid20122026/",
-        "fecha": "2026-12-22T08:12:58-03:00"
+        "titulo": "Nintendo presentó el primer tráiler oficial de The Legend of Zelda: de qué trata, cuál es el argumento y quiénes actúan",
+        "resumen": "La compañía publicó un adelanto de la película, que se estrena a fines de abril de 2027",
+        "url": "https://www.lanacion.com.ar/tecnologia/nintendo-presento-el-primer-trailer-oficial-de-the-legend-of-zelda-de-que-trata-cual-es-el-argumento-nid22122026/",
+        "fecha": "2026-12-22T15:59:25-03:00"
       },
       {
-        "titulo": "Jubilaciones de Anses: cuánto cobro en enero 2027 con el aumento y el bono",
-        "resumen": "Los haberes previsionales aumentan un 1,52%, de acuerdo al último índice de inflación que publicó el Indec; cuáles son las cifras para el primer mes del año",
-        "url": "https://www.lanacion.com.ar/economia/jubilaciones-de-anses-cuanto-cobro-en-enero-2027-con-el-aumento-y-el-bono-nid16122026/",
-        "fecha": "2026-12-22T08:12:55-03:00"
+        "titulo": "Copa Libertadores 2027: cuándo empieza y qué equipos argentinos la jugarán",
+        "resumen": "La nueva edición del torneo más importante de Sudamérica contará con la participación de siete clubes de la Argentina, entre los que destacan Boca y River",
+        "url": "https://www.lanacion.com.ar/deportes/futbol/copa-libertadores-2027-cuando-empieza-y-que-equipos-argentinos-la-jugaran-nid22122026/",
+        "fecha": "2026-12-22T15:58:55-03:00"
       },
       {
-        "titulo": "Monto de la Asignación Universal por Hijo: de cuánto es la AUH en enero 2027, con el aumento oficial",
-        "resumen": "En el primer mes del año la prestación aumenta un 1,52%, cuáles son los nuevos valores, según el caso",
-        "url": "https://www.lanacion.com.ar/economia/monto-de-la-asignacion-universal-por-hijo-de-cuanto-es-la-auh-en-enero-2027-con-el-aumento-oficial-nid17122026/",
-        "fecha": "2026-12-22T08:12:53-03:00"
+        "titulo": "Gran Bretaña evalúa vetar el ingreso de la Argentina a uno de los mayores acuerdos comerciales del mundo por Malvinas",
+        "resumen": "Según The Guardian, Londres busca presionar a Milei para que dé marcha atrás con las sanciones contra las empresas que explotan los recursos naturales de las islas, en lo que considera una “guerra económica”",
+        "url": "https://www.lanacion.com.ar/el-mundo/gran-bretana-evalua-vetar-el-ingreso-de-la-argentina-a-uno-de-los-mayores-acuerdos-comerciales-del-nid22122026/",
+        "fecha": "2026-12-22T15:57:27-03:00"
       },
       {
-        "titulo": "Cuándo es el Año Nuevo Chino 2027: el animal y su significado",
-        "resumen": "El próximo 6 de febrero comenzará un nuevo ciclo en el calendario lunisolar; las características del animal que protagonizará el ciclo",
-        "url": "https://www.lanacion.com.ar/horoscopo/horoscopo-chino-2026/cuando-es-el-ano-nuevo-chino-2027-el-animal-y-su-significado-nid12112026/",
-        "fecha": "2026-12-22T08:12:51-03:00"
+        "titulo": "El Gobierno ratificó como jefe de la SIDE a Cristian Auguadra tras las revelaciones sobre su vínculo con Lázaro Báez",
+        "resumen": "El vocero presidencial, Adrián Ravier, dijo que el funcionario “sigue en su función” y buscó relativizar la publicación de LA NACION",
+        "url": "https://www.lanacion.com.ar/politica/el-gobierno-ratifico-como-jefe-de-la-side-a-cristian-auguadra-tras-las-revelaciones-sobre-su-vinculo-nid22122026/",
+        "fecha": "2026-12-22T15:50:26-03:00"
       },
       {
-        "titulo": "¿Es feriado? Cuándo cae Reyes en la Argentina 2027",
-        "resumen": "La celebración religiosa e infantil tiene su fecha en los primeros días de enero; qué dice el calendario oficial de feriados al respecto",
-        "url": "https://www.lanacion.com.ar/feriados/es-feriado-cuando-cae-reyes-en-la-argentina-2027-nid10122026/",
-        "fecha": "2026-12-22T08:12:50-03:00"
+        "titulo": "La Justicia condenó al neurocirujano Leopoldo Luque por la muerte de Diego Maradona",
+        "resumen": "La decisión fue tomada por el Tribunal Oral en lo Criminal (TOC) N° 7 de San Isidro, integrado por los jueces Alberto Gaig, Pablo Rolón y Alberto Ortolani",
+        "url": "https://www.lanacion.com.ar/seguridad/la-justicia-condeno-al-neurocirujano-leopoldo-luque-por-la-muerte-de-diego-maradona-nid22122026/",
+        "fecha": "2026-12-22T15:48:35-03:00"
       },
       {
-        "titulo": "Fin de semana extralargo: cuándo son los feriados de Carnaval 2027 en la Argentina",
-        "resumen": "La celebración genera un fin de semana extendido de cuatro días; cuál es la fecha exacta y cuál es el motivo por el que puede cambiar de mes",
-        "url": "https://www.lanacion.com.ar/feriados/2026/fin-de-semana-extralargo-cuando-son-los-feriados-de-carnaval-2027-en-la-argentina-nid19112026/",
-        "fecha": "2026-12-22T08:12:45-03:00"
+        "titulo": "La reacción de los diarios del mundo a la condena de los acusados por la muerte de Maradona",
+        "resumen": "Medios internacionales se hicieron eco de la noticia durante este martes",
+        "url": "https://www.lanacion.com.ar/el-mundo/la-reaccion-de-los-diarios-del-mundo-a-la-condena-de-los-acusados-por-la-muerte-de-maradona-nid22122026/",
+        "fecha": "2026-12-22T15:45:01-03:00"
       },
       {
-        "titulo": "Calendario electoral: cuándo se vota para gobernador en Neuquén 2027",
-        "resumen": "La provincia desdobla sus comicios de los nacionales; qué autoridades se eligen en la votación y todos los detalles, a continuación",
-        "url": "https://www.lanacion.com.ar/politica/calendario-electoral-cuando-se-vota-para-gobernador-en-neuquen-2027-nid15122026/",
-        "fecha": "2026-12-22T08:12:43-03:00"
+        "titulo": "Un mes para llenarlo y 1,2 millones de barriles: empieza la cuenta regresiva para el oleoducto más esperado de Vaca Muerta",
+        "resumen": "YPF completó la conexión con el ducto que aportará el crudo; el proceso comenzaría en las próximas semanas; la primera exportación desde Río Negro se espera para marzo",
+        "url": "https://www.lanacion.com.ar/economia/un-mes-para-llenarlo-y-12-millones-de-barriles-empieza-la-cuenta-regresiva-para-el-oleoducto-mas-nid22122026/",
+        "fecha": "2026-12-22T15:42:12-03:00"
       },
       {
-        "titulo": "Calendario electoral: cuándo se vota para gobernador en Santa Fe 2027",
-        "resumen": "La provincia anunció las fechas de los comicios del año próximo; qué se vota en cada departamento",
-        "url": "https://www.lanacion.com.ar/politica/calendario-electoral-cuando-se-vota-para-gobernador-en-santa-fe-2027-nid08122026/",
-        "fecha": "2026-12-22T08:12:39-03:00"
+        "titulo": "Copa Argentina 2027: estos son los rivales confirmados de River y Boca",
+        "resumen": "Los dos clubes más importantes del país se enfrentarán en la primera ronda frente a rivales que militan en el Federal A",
+        "url": "https://www.lanacion.com.ar/deportes/futbol/copa-argentina-2027-estos-son-los-rivales-confirmados-de-river-y-boca-nid22122026/",
+        "fecha": "2026-12-22T15:41:04-03:00"
       },
       {
-        "titulo": "Calendario electoral 2027: fecha confirmada para votar presidente en la Argentina",
-        "resumen": "El próximo año conovocará a los argentinos nuevamente a las urnas; qué cargos se eligen y cómo se votará en los comicios",
-        "url": "https://www.lanacion.com.ar/politica/calendario-electoral-2027-fecha-confirmada-para-votar-presidente-en-la-argentina-nid03122026/",
-        "fecha": "2026-12-22T08:12:34-03:00"
+        "titulo": "La Corte confirmó el cierre de la causa contra Rodríguez Larreta y Dietrich por la obra Paseo del Bajo",
+        "resumen": "Dejó firmes sus sobreseimientos y rechazó la apelación de la fiscalía por presuntas irregularidades en la licitación durante la gestión de Pro",
+        "url": "https://www.lanacion.com.ar/politica/la-corte-confirmo-el-cierre-de-la-causa-contra-larreta-y-dietrich-por-el-paseo-del-bajo-nid22122026/",
+        "fecha": "2026-12-22T15:37:52-03:00"
       },
       {
-        "titulo": "Dónde poner el árbol de Navidad para atraer prosperidad este 2026, según el Feng Shui",
-        "resumen": "Las guías de esta tradición china vinculan la prosperidad con un sector de la casa, aunque no coinciden en cuál; qué sugieren sobre ambientes, colores y rincones que conviene evitar",
-        "url": "https://www.lanacion.com.ar/lifestyle/donde-poner-el-arbol-de-navidad-para-atraer-prosperidad-este-2026-segun-el-feng-shui-nid18122026/",
-        "fecha": "2026-12-22T08:12:32-03:00"
+        "titulo": "Calendario electoral: cuándo se vota para gobernador en Tucumán 2027",
+        "resumen": "La provincia definirá sus autoridades en una fecha diferente a la de los comicios nacionales; qué cargos se renuevan",
+        "url": "https://www.lanacion.com.ar/politica/calendario-electoral-cuando-se-vota-para-gobernador-en-tucuman-2027-nid22122026/",
+        "fecha": "2026-12-22T15:37:07-03:00"
       },
       {
-        "titulo": "Dónde colocar la estrella federal para atraer prosperidad en la Navidad 2026",
-        "resumen": "Las guías de esta tradición china la ubican en el sector sudeste de la casa, que asocian con la riqueza; qué cuidados necesita la planta y por qué conviene alejarla de perros y gatos",
-        "url": "https://www.lanacion.com.ar/lifestyle/donde-colocar-la-estrella-federal-para-atraer-prosperidad-en-la-navidad-2026-nid19122026/",
-        "fecha": "2026-12-22T08:12:28-03:00"
+        "titulo": "Escapó de la guerra en Ucrania, vive en Lisboa y cruzó el Atlántico para fotografiar a Tevez y a Messi en la Bombonera",
+        "resumen": "Alina Kvitka estuvo acreditada en el partido de despedida del Apache; “Ver a personas de todas las edades unidas por el mismo amor por el fútbol me resultó conmovedor”, sostuvo a LA NACION",
+        "url": "https://www.lanacion.com.ar/deportes/escapo-de-la-guerra-en-ucrania-vive-en-lisboa-y-cruzo-el-atlantico-para-fotografiar-a-tevez-y-a-nid22122026/",
+        "fecha": "2026-12-22T15:33:15-03:00"
       },
       {
-        "titulo": "Ideas simples para hacer árboles de Navidad artesanales para estas fiestas",
-        "resumen": "Moños, flecos metalizados, frutas secas, libros apilados o una escalera de mano pueden reemplazar al pino tradicional; materiales y pasos para armar cada uno en casa",
-        "url": "https://www.lanacion.com.ar/lifestyle/ideas-simples-para-hacer-arboles-de-navidad-artesanales-para-estas-fiestas-nid16122026/",
-        "fecha": "2026-12-22T08:12:24-03:00"
+        "titulo": "La ciencia según la IA: la máquina hace las preguntas y ofrece 100 millones para que científicos humanos las respondan",
+        "resumen": "Anthropic hace un llamamiento para validar las ‘Conjeturas de Claude’ a cambio de dinero en metálico y tiempo de computación. Varios expertos alertan del peligro de que una empresa dirija la investigación y anule la creatividad humana",
+        "url": "https://www.lanacion.com.ar/tecnologia/la-ciencia-segun-la-ia-la-maquina-hace-las-preguntas-y-ofrece-100-millones-para-que-cientificos-nid22122026/",
+        "fecha": "2026-12-22T15:26:25-03:00"
       }
     ],
     "pagina12": [
       {
-        "titulo": "Acuerdo con Estados Unidos: 136 obligaciones para la Argentina, 8 para Washington",
-        "resumen": "El Senado trata este martes el Acuerdo de Comercio e Inversión Recíprocos. Prioridad minera para empresas norteamericanas, exclusión de tecnología china, apertura a lácteos, tabaco y vinos, y un golpe al Mercosur. El embajador presiona con el cupo de carne.",
-        "url": "https://www.pagina12.com.ar/2026/12/21/acuerdo-con-estados-unidos-136-obligaciones-para-la-argentina-8-para-washington/",
-        "fecha": "2026-12-22T00:01:00-03:00"
+        "titulo": "Diputados aprobó el Presupuesto 2027 y el Súper RIGI: el debate minuto a minuto",
+        "resumen": "Luego de que se cayera la sesión de este martes en el Senado, el Gobierno busca aprobar varias leyes antes de que termine el año.",
+        "url": "https://www.pagina12.com.ar/2026/12/22/el-oficialismo-logro-el-quorum-y-diputados-debate-el-presupuesto-2027-el-super-rigi-y-parte-del-acuerdo-con-ee-uu/",
+        "fecha": "2026-12-22T14:49:10-03:00"
       },
       {
-        "titulo": "“Sin una respuesta, se profundizará el reclamo”",
-        "resumen": "La central obrera destacó la medida de fuerza de cuatro horas porque el gobierno sabe ahora lo que piensan los afiliados. También realizaron un llamado a construir una alternativa política para cambiar el modelo económico.",
-        "url": "https://www.pagina12.com.ar/2026/12/22/sin-una-respuesta-se-profundizara-el-reclamo/",
-        "fecha": "2026-12-22T00:01:00-03:00"
+        "titulo": "Trump prepara la mesa de fin de año para recibir a sus aliados: Milei fue invitado a una cumbre en Mar-a-Lago",
+        "resumen": "La Casa Rosada no confirmó aún la presencia de Milei, aunque es poco probable que rechace la invitación, ya que busca renovar la foto con el mandatario estadounidense.",
+        "url": "https://www.pagina12.com.ar/2026/12/22/trump-prepara-la-mesa-de-fin-de-ano-para-recibir-a-sus-aliados-milei-fue-invitado-a-una-cumbre-en-mar-a-lago/",
+        "fecha": "2026-12-22T12:25:03-03:00"
       },
       {
-        "titulo": "Palos y gases en Puente Pueyrredón",
-        "resumen": "La Policía Federal impidió que las columnas de la UTEP llegaran a la ciudad de Buenos Aires. La organización realizó una denuncia.",
-        "url": "https://www.pagina12.com.ar/2026/12/22/palos-y-gases-en-puente-pueyrredon/",
-        "fecha": "2026-12-22T00:01:00-03:00"
+        "titulo": "Contundente informe de la AGN: Caputo y Sturzenegger fueron responsables de la fuga de 86 mil millones de dólares",
+        "resumen": "El organismo de control determinó que las altas tasas de interés provocaron el ingreso de capitales especulativos que luego pudieron salir con ganancias millonarias gracias al endeudamiento externo.",
+        "url": "https://www.pagina12.com.ar/2026/12/22/para-la-agn-caputo-y-sturzenegger-fueron-responsables-de-la-fuga-de-86-mil-millones-de-dolares/",
+        "fecha": "2026-12-22T12:15:37-03:00"
       },
       {
-        "titulo": "“Primera potencia mundial”: Milei se adelantó al Día de los Inocentes",
-        "resumen": "",
-        "url": "https://www.pagina12.com.ar/2026/12/21/primera-potencia-mundial-milei-adelanto-el-dia-de-los-inocentes/",
-        "fecha": "2026-12-22T00:01:00-03:00"
+        "titulo": "Se cayó la sesión en el Senado para debatir el acuerdo de entrega de soberanía a Estados Unidos",
+        "resumen": "El debate debía empezar al mediodía pero el oficialismo no logró reunir el número necesario para sesionar.",
+        "url": "https://www.pagina12.com.ar/2026/12/22/el-senado-debate-el-acuerdo-de-entrega-de-soberania-a-estados-unidos/",
+        "fecha": "2026-12-22T11:02:53-03:00"
       },
       {
-        "titulo": "Cumbre CFK-Kicillof: en La Plata quieren que sea con un temario político sobre la mesa",
-        "resumen": "El espacio del gobernador considera que la definición de candidaturas debería resolverse en febrero. Cuál es la agenda pendiente.",
-        "url": "https://www.pagina12.com.ar/2026/12/21/cumbre-cfk-kicillof-en-la-plata-quieren-que-sea-con-un-temario-politico-sobre-la-mesa/",
-        "fecha": "2026-12-22T00:01:00-03:00"
+        "titulo": "Juicio por la muerte de Maradona: en un fallo unánime, condenaron a los seis acusados",
+        "resumen": "Este martes 22 de diciembre los jueces del Tribunal Oral en lo Criminal Nº7 de San Isidro darán a conocer el veredicto contra los implicados.",
+        "url": "https://www.pagina12.com.ar/2026/12/22/juicio-por-la-muerte-de-maradona-los-acusados-las-penas-que-pueden-recibir-y-el-veredicto/",
+        "fecha": "2026-12-22T08:05:01-03:00"
       },
       {
-        "titulo": "Milei confirmó que Santilli será candidato en provincia de Buenos Aires",
-        "resumen": "El jefe de gabinete fue bendecido por el Presidente para competir por la gobernación, por encima de las aspiraciones de otros dirigentes mileístas puros como Sebastián Pareja. Las buenas migas con Bullrich y la pelea por CABA.",
-        "url": "https://www.pagina12.com.ar/2026/12/21/milei-confirmo-que-santilli-sera-candidato-en-provincia-de-buenos-aires/",
+        "titulo": "El arduo camino de $LIBRA hacia la Corte Suprema",
+        "resumen": "El fiscal De Luca presentó un recurso ante Casación para que los supremos revisen el apartamiento de las querellas en la causa y denunció graves irregularidades en el manejo del expediente.",
+        "url": "https://www.pagina12.com.ar/2026/12/21/el-arduo-camino-de-libra-hacia-la-corte-suprema/",
         "fecha": "2026-12-22T00:01:00-03:00"
       }
     ],
     "clarin": [
       {
-        "titulo": "Dólar hoy y dólar blue, EN VIVO: cotización, riesgo país y las últimas noticias este martes 22 de diciembre",
-        "resumen": "El dólar oficial cotiza a $ 1.655 en las pizarras del Banco Nación, mientras que el dólar blue se ubica en $ 1.705 en el mercado informal. Seguí todas las cotizaciones, minuto a minuto.",
-        "url": "https://www.clarin.com/economia/dolar-hoy-dolar-blue-vivo-cotizacion-riesgo-pais-ultimas-noticias-martes-22-diciembre_0_fS3aq4QRqJ.html",
-        "fecha": "2026-12-22T07:44:27-03:00"
+        "titulo": "Hallaron tres sarcófagos de 3.200 años en Egipto y el descubrimiento podría resolver un misterio sobre la familia de Ramsés II",
+        "resumen": "El descubrimiento se produjo en Saqqara y los sarcófagos pertenecen al príncipe Khaemwaset, hijo del faraón, y a la reina Isetnofret I. El hallazgo podría aportar pistas clave sobre el lugar donde fue enterrado el príncipe, cuyo destino sigue siendo un misterio.",
+        "url": "https://www.clarin.com/internacional/hallaron-sarcofagos-3200-anos-egipto-descubrimiento-podria-resolver-misterio-familia-ramses-ii_0_lEsTXg1cly.html",
+        "fecha": "2026-12-22T16:10:38-03:00"
       },
       {
-        "titulo": "ULTRA Buenos Aires 2027: nueva sede, figuras internacionales y cinco encuentros musicales inéditos",
-        "resumen": "El festival celebrará su séptima edición el 2 y 3 de abril en Punta Carrasco. Armin van Buuren, Steve Aoki y DJ Snake están entre los primeros artistas confirmados de una programación que reunirá a más de 60 exponentes de la música electrónica.",
-        "url": "https://www.clarin.com/brandstudio/ultra-buenos-aires-2027-nueva-sede-figuras-internacionales-encuentros-musicales-ineditos_0_MIA7hM73rb.html",
-        "fecha": "2026-12-22T07:40:44-03:00"
+        "titulo": "La Corte dejó firme el sobreseimiento de Horacio Rodríguez Larreta en la causa por el Paseo del Bajo",
+        "resumen": "El máximo tribunal rechazó un recurso de la fiscalía, que reclamaba profundizar la investigación sobre presuntas irregularidades en la licitación de la obra. También quedaron desvinculados del expediente el exministro de Transporte Guillermo Dietrich y otros exfuncionarios.",
+        "url": "https://www.clarin.com/politica/corte-dejo-firme-sobreseimiento-horacio-rodriguez-larreta-causa-paseo_0_77lY9IUAc9.html",
+        "fecha": "2026-12-22T16:06:43-03:00"
       },
       {
-        "titulo": "Cinco propuestas de verano para desconectar",
-        "resumen": "Moon Palace The Grand - Punta Cana : un mega resort todo incluido con más de 2.100 habitaciones, 19 restaurantes y spa de lujo en República Dominicana. Embassy Suites by Hilton Aruba Resort : suites de dos ambientes entre Eagle Beach y Palm Beach, acceso directo a playa privada y beneficios para familias. Puerto Iguazú: naturaleza, hotelería de sel",
-        "url": "https://www.clarin.com/brandstudio/propuestas-verano-desconectar_0_90q3nK0lS9.html",
-        "fecha": "2026-12-22T07:36:45-03:00"
+        "titulo": "Imputaron a Manuel Adorni y a su esposa por presunta evasión tributaria",
+        "resumen": "La fiscal Gabriela Ruiz Morales formalizó la acusación en el fuero Penal Económico luego de que Comodoro Py descartara el delito de enriquecimiento ilícito. La investigación apunta al manejo de más de 523.000 dólares en efectivo no declarados que se habrían destinado a la compra de propiedades, refacciones y viajes.",
+        "url": "https://www.clarin.com/politica/imputaron-manuel-adorni-esposa-presunta-evasion-tributaria_0_ZFoWHyOWwe.html",
+        "fecha": "2026-12-22T16:06:24-03:00"
       },
       {
-        "titulo": "Javier Milei, EN VIVO: a qué hora habla el Presidente en cadena nacional tras admitir que 2026 fue \"un año muy duro\"",
-        "resumen": "El mandatario dará esta noche un informe de lo que sucedió este año a nivel económico en la Argentina. El Gobierno sigue de cerca las sesiones en el Congreso por Presupuesto 2027, Súper RIGI y el acuerdo con Estados Unidos.",
-        "url": "https://www.clarin.com/politica/javier-milei-medidas-vivo-hora-habla-presidente-cadena-nacional-admitir-2026-ano-duro_0_uPrFHyEcGD.html",
-        "fecha": "2026-12-22T07:31:07-03:00"
+        "titulo": "Cuánto cuesta el m2 de construcción en noviembre 2026",
+        "resumen": "Resumen del precio por m2 de los modelos de ARQ Clarín. Los principales índices del sector.",
+        "url": "https://www.clarin.com/arq/indices-clarin/cuesta-m2-construccion-noviembre-2026_0_46OBNoGmX1.html",
+        "fecha": "2026-12-22T16:04:59-03:00"
       },
       {
-        "titulo": "Arturo Pérez-Reverte se despide de su perro Sherlock tras casi 16 años juntos: \"Nadie conocerá hasta dónde llega la lealtad\"",
-        "resumen": "El escritor español compartió un mensaje de despedida para su mascota, un teckel que lo acompañó durante casi 16 años. Esta pérdida lo llevó a recuperar una antigua reflexión sobre la generosidad, la compañía y la fidelidad de los animales.",
-        "url": "https://www.clarin.com/internacional/arturo-perez-reverte-despide-perro-sherlock-16-anos-juntos-nadie-conocera-llega-lealtad_0_8hMnCfju5A.html",
-        "fecha": "2026-12-22T07:30:44-03:00"
+        "titulo": "Adiós a las hormigas en casa: el truco casero con ajo para ahuyentarlas sin usar insecticidas",
+        "resumen": "Las altas temperaturas y la humedad empujan a estos insectos hacia cocinas, terrazas y zonas con restos de comida. Un ingrediente económico y muy popular gana lugar como alternativa a los productos químicos.",
+        "url": "https://www.clarin.com/informacion-general/adios-hormigas-casa-truco-casero-ajo-ahuyentarlas-usar-insecticidas_0_T5AXRBCnLs.html",
+        "fecha": "2026-12-22T16:00:49-03:00"
       },
       {
-        "titulo": "La Dune que no fue: casi 50 años antes de Chalamet, un proyecto mesiánico iba a reunir a Mick Jagger, Dalí y Orson Welles",
-        "resumen": "Décadas antes de la trilogía de Denis Villeneuve, Alejandro Jodorowsky quiso llevar las novelas de Herbert al cine. Dune: Parte 3 fue un éxito en su fin de semana de estreno.",
-        "url": "https://www.clarin.com/internacional/dune-50-anos-chalamet-proyecto-mesianico-iba-reunir-mick-jagger-dali-orson-welles_0_K7Mdix5Dah.html",
-        "fecha": "2026-12-22T07:30:44-03:00"
+        "titulo": "El consumo masivo repuntó en noviembre por segundo mes consecutivo",
+        "resumen": "El mes pasado el índice rebotó 1,8% en la comparación contra el mismo mes del 2025. Son datos de la consultora Scentia.",
+        "url": "https://www.clarin.com/economia/consumo-masivo-repunto-noviembre-segundo-mes-consecutivo_0_BfwtbXKOsa.html",
+        "fecha": "2026-12-22T15:57:29-03:00"
       },
       {
-        "titulo": "Bienestar integral en el corazón de Palermo: cómo fue la jornada gratuita de Fundación OSDE",
-        "resumen": "Más de 300 personas participaron de una jornada libre y gratuita en el Rosedal de Palermo, donde pudieron hacerse chequeos, aprender RCP, recibir herramientas de Primera Ayuda Psicológica y participar de un taller de arte.",
-        "url": "https://www.clarin.com/brandstudio/bienestar-integral-corazon-palermo-jornada-gratuita-fundacion-osde_0_QrKLUByDZC.html",
-        "fecha": "2026-12-22T07:30:44-03:00"
+        "titulo": "Anne Brunet, genetista de la Universidad de Stanford, sobre la posibilidad de revertir el envejecimiento: \"El tiempo solo avanza en una dirección\"",
+        "resumen": "La especialista en longevidad explicó qué ocurre en el organismo con el paso de los años, cuáles son los hábitos que pueden modificar este proceso y hasta dónde puede llegar la ciencia.",
+        "url": "https://www.clarin.com/estados-unidos/anne-brunet-genetista-universidad-stanford-posibilidad-revertir-envejecimiento-tiempo-solo-avanza-direccion_0_orAMdBkjY2.html",
+        "fecha": "2026-12-22T15:55:28-03:00"
       },
       {
-        "titulo": "Dólar tarjeta hoy: a cuánto cotiza este martes 22 de diciembre",
-        "resumen": "Mirá la cotización para la compra y venta del dólar tarjeta hoy. Cotizaciones, evolución, previsiones e información para el cambio de monedas.",
-        "url": "https://www.clarin.com/economia/dolar-tarjeta-hoy-cotiza-martes-22-diciembre_0_Rng05I0R6M.html",
-        "fecha": "2026-12-22T07:08:08-03:00"
+        "titulo": "¿Abren los bancos el 24 y 31 de diciembre? Qué se sabe del asueto bancario 2026",
+        "resumen": "La Asociación Bancaria solicitó al Banco Central que conceda asueto durante las vísperas de Navidad y Año Nuevo. Qué establece el decreto del Gobierno y cómo será la atención.",
+        "url": "https://www.clarin.com/informacion-general/abren-bancos-24-31-diciembre-sabe-asueto-bancario-2026_0_5abPzUevlI.html",
+        "fecha": "2026-12-22T15:52:26-03:00"
       },
       {
-        "titulo": "Dólar CCL hoy: a cuánto cotiza este martes 22 de diciembre",
-        "resumen": "Mirá la cotización para la compra y venta del dólar CCL hoy. Cotizaciones, evolución, previsiones e información para el cambio de monedas.",
-        "url": "https://www.clarin.com/economia/dolar-ccl-hoy-cotiza-martes-22-diciembre_0_SmosgfFQtI.html",
-        "fecha": "2026-12-22T07:08:07-03:00"
+        "titulo": "La reacción de Guillermo Coppola después de la sentencia por la muerte de Diego Maradona: \"Es un día de mierda, que no debería haber existido\"",
+        "resumen": "El histórico representante de la leyenda argentina recibió un reconocimiento durante el sorteo de la Copa Argentina. Mirá el video.",
+        "url": "https://www.clarin.com/deportes/reaccion-guillermo-coppola-despues-sentencia-muerte-diego-maradona-dia-mierda-deberia-existido_0_1e7LW2pZFZ.html",
+        "fecha": "2026-12-22T15:37:00-03:00"
       },
       {
-        "titulo": "Dólar cripto hoy: a cuánto cotiza este martes 22 de diciembre",
-        "resumen": "Mirá la cotización para la compra y venta del dólar cripto hoy. Cotizaciones, evolución, previsiones e información para el cambio de monedas.",
-        "url": "https://www.clarin.com/economia/dolar-cripto-hoy-cotiza-martes-22-diciembre_0_7QSMYz0lb3.html",
-        "fecha": "2026-12-22T07:05:07-03:00"
+        "titulo": "Uno de los fichajes estrella que llegó con Coudet podría dejar River: cuánto pretende recuperar el club de Núñez tras los millones que invirtió",
+        "resumen": "La propuesta del conjunto de Pamplona consiste en una cesión por seis meses con una opción de compra de tres millones de euros por la mitad del pase. Dicha cláusula pasará a ser obligatoria si la entidad española finaliza entre las diez mejores posiciones de La Liga.",
+        "url": "https://www.clarin.com/deportes/fichajes-estrella-llego-coudet-punto-dejar-river-podria-recuperar-club-nunez-millonaria-inversion_0_gNAUi2sIgu.html",
+        "fecha": "2026-12-22T15:36:18-03:00"
       }
     ],
     "eldestape": [
       {
-        "titulo": "Juicio de Loan en vivo hoy 22 de diciembre: seguí el minuto a minuto del casoJuicio de Loan en vivo hoy 22 de diciembre: seguí el minuto a minuto del caso",
-        "resumen": "Juicio de Loan en vivo hoy 22 de diciembre: seguí el minuto a minuto del casoJuicio de Loan en vivo hoy 22 de diciembre: seguí el minuto a minuto del caso El Destape",
-        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNMVk4QU5VSVR5Q09NN2hsVk1SV0c0TVlHeVpSWjhHbEczdXpuUUhjbDdHVUVZSk4yU3VhQlJLMl9lU2UwRWQzTUZrakx1M0ZPczlPTlprdkxCQkM4Z25GNDBjSHJLV2thVHdEVWVldks1dHhWb0V4U0JQcDI2djI3MkpqdzJkcm90eW5nZzM4bWM2SU16MVF4R0JBbkpPUGVvbXBUMHNUcmRybWtweUF5eEpUbWplYTgtMDIzeXItbXJGdG1EOUo1RXltY0hmdDFEektzaUhUbG9BeGtvRXFuRWVnOUNxNUJPYVVhTEFQVXN6Wk8tNFl6MmEtdmgtUdIBkgJBVV95cUxNOEZqVC1aa29GR29PNDYxRDZMdXotYVlEVTBPUnQ4N0MwVGZHbzQ3REJCeGVoYXpCVkR2cktfaEdxVHFJSXJfcWR4dXRpTG13QlhxZmM2b1N3MGU5QTFxTXpSZ1FEZ2Q1NmEwWnlpei1qT1hibnJzeVlQeXlFdmFzT3hCQ1hZRF95YlFaNXpSSVUzTG1SYnZjR1dqVk9JTGs0cHRGRFphaDc2ZVBPQW9NY25Tb2FBcUFEbHktbGFrYmwzWXBKeE5EYUowWi1WOE1yV1UtcXNvN045dktaRTc1REkwUktnS3NnbGxubFFkV2dlTW5jNHV4YUt5UTd4ODJ3YTJKVUI2S3lGQUl1RTVVNUpn?oc=5",
-        "fecha": "2026-12-22T07:18:28-03:00"
+        "titulo": "Atenas de Río Cuarto, el primer rival de Boca en la Copa Argentina 2027: en qué categoría juega",
+        "resumen": "Atenas de Río Cuarto, el primer rival de Boca en la Copa Argentina 2027: en qué categoría juega El Destape",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMF9XUmFJVmNWMTlfbmtOOVhBeXhhMlVwMGFNMDYzdk4yWmttUENDMVZJM2dYYVc5OGd1MjN5TEp5RXpfZEJReVFWTnpvd0ViY0puTFpEM0lzS0JTVFZsbTZyd1pHQ2NSTlpFY3BpZXpyRXFycmp1NTU2Q1haUzE2bGlOTTBoSkh6UGZ0NGZuRmZwUTM2ZjJTRFIxMkQ4RkU4ZHE0MWFDT1YxVmt1R3VXdXZWa0RZYmlqVml4bVc2SDNnTG5Xa0FhU2kyZUlvQVHSAeMBQVVfeXFMTkF3QmMtUC1wVXNJcDh3dDVFTzYtaHA5YlFIY09MTlpRdlA1UUR3OUhzYVo1TThhaEdMcmQ3M25VZEVPMWp2dGtPdFB0dlpBSVFWaXV1Y1Zwb2p4Z0R2NVJpWjE4eHNKNHU1VHAxRVBDbGRiLXJuY2F0bjhTT0FGQ3h6LWhiYU14cXZHbnc5R2lheEEwMkoxbksydDZjYmtHWlJaXy15QlppZTlyM0QwX29nN1Noc0FUSV9EU3ZtcjM2Z3ZCMzc1XzdMNjdOZWV5UHdoX0xrcTVrUVl5MEphdGhWX3M?oc=5",
+        "fecha": "2026-12-22T16:21:47-03:00"
       },
       {
-        "titulo": "Más de 30 mil usuarios sin luz en AMBA: las zonas afectadas por la tormenta",
-        "resumen": "Más de 30 mil usuarios sin luz en AMBA: las zonas afectadas por la tormenta El Destape",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbl8zTzV0b04yOWxoQVFIVVcwNTQ3clpQY1FlYWlZUUFhalJhREdYWFN5d0kwekNmT0FHQ1FHUXhOUE5TdWVYNzVtdHhtaVNPeTQzamVGUUVPUy13d0p2MUpTZy0ta0MyVGNIQkN4amYyUE5TM28zS3NmNGRtNnQzVHdaZGtYSUhJUFd2YlcwUHNDejFXTkotZDFZcTZzcFpRdmtDMtIBuAFBVV95cUxQZjdEUXI0WW9BM2s2TGVtX2RBMmJqX1lIdUI1a19OX3VTcWktbFVNQW9WVEZpTmpSV01NaGF0MnZoWTZSVmtRRTMzaFNNUEF0M0p5YmVMNWh5OGVhckdBWmhhcHZ5bWRabUtTNzN3OFB4dTFxOGxmZGxpdUhYbjhxc1pPeEYwem5uM090N2hsRm5ILTNQVkcwN2RTNC03NVBPbW53VkltYmpCN1JBY2R0QnluYkhVcFB6?oc=5",
-        "fecha": "2026-12-22T06:59:45-03:00"
+        "titulo": "Súper El Niño hasta otoño del 2027: qué significa el calor extremo del Pacífico para el agro y las crecidas",
+        "resumen": "Súper El Niño hasta otoño del 2027: qué significa el calor extremo del Pacífico para el agro y las crecidas El Destape",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbEIzTU9WaTlNaG5NV0lPbXRnaHhibVhLN2ZzZlhKd0VLTm5LeS1sSDl5RnRzTUNEY2FkeDMwZl9kaGRORXEza3A4Qnc3TFJhamc0Ym1ySC1XNXJFR2ZWd21NRHBYMlVGSDcxZ0dOckZLLXdFTDNCelBxVUNIMl9qckphTVdGMXZ6NHRYbFN5WldDRkdyTEdaNXFiamNITHdGZFc4NWU2RTY0X054WlJwY0ZiRXNOc3l4aWctRG1R0gHSAUFVX3lxTE42Q18zYm5Bb29rSmRQT3BUSllyR3h4R3NudmlTTGgtYXdVd1ZzT3BNVGRwYUNERmg2eGZWOG5GSmJ1M3NuYWtpa01mZXlVaVJQSUpCTEI4UWZ0SFRoMmE1Smc4cERGMkZCVU9PbDYtbVZEQWYyMXduYzctS0FZOXFXR3N6QXJQM0pOUU0zd0dIUkVISldFWkRIRXRaeVdOLVQ3cU1aSUcxUTZFVXpzVlZ3R0JVMVNDNU1HbGo1VmtSLXFsdW53cmtmY0s0M2laM1NWUQ?oc=5",
+        "fecha": "2026-12-22T16:03:10-03:00"
+      },
+      {
+        "titulo": "Christian Horner puede volver a la Fórmula 1 y hay sorpresa: Ferrari no es el único interesado",
+        "resumen": "Christian Horner puede volver a la Fórmula 1 y hay sorpresa: Ferrari no es el único interesado El Destape",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMkVPZmVrLUtoOWg2LUVLYjJCb0h0ajdDTFVxTVVUYk1iekxnWVIzZnpGdEpUUXhrbGoxMVgxcV9aSXl0VjdGQmV5Y2UtdzI5QXVyb0tJOGcyUFJHZHBQeEZsWmRnOG1ITUdnXzl2Wnc2enRHQW4ycmpfN1hxOVZZLTBSYlZHTDZRczM1dXFXSjVZRV9wVm56Q0RBU3F3VzlPaDZjVldaeEMtX0V1RHRxd2VvNTFlVWZaSzIwUzh2WU9yU2NIY0xvVk9sNzdDMl9GRDlORUlkYS1Qd9IB7gFBVV95cUxOTmItNW15RGpRbTVKZHNpa2c2RF84SXBZT21KZ0pnNFlEdERrZUxBdkg5NEh1SGtYOUpfWGp4R3JOUHM3Vlg1dW0xRWJZUmN3eHJ6Qm9NYzVMVENfNkFpTU81WGkzOHBOME8tdXE4Q3pZMEREaDJKNWtVS20xamNZOUp6Mm1rUVM2MWdJREE2VHBqM3MtZFVveEZqVjZXRTBsNnRGejhpY3F1dzRVQlVDRzVxdnhTc0RoaFNRMHVRN05rdFFQM3owQ0pTZlhIMGNxdXVoc3ZZYmJ1cHgtTDNPS1I3TVgwNXdLVndCcWp3?oc=5",
+        "fecha": "2026-12-22T15:56:15-03:00"
+      },
+      {
+        "titulo": "Cuánto ganará el vencedor de Es mi sueño y cómo se definirá la final",
+        "resumen": "Cuánto ganará el vencedor de Es mi sueño y cómo se definirá la final El Destape",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMnRSZGF5TVVPNHRFeTJzeWx5MTVobVFHbTJoeWlfM1E0THg3aEVkMmdJRG02Nk96QUZxM0V0WFZBdTBUU3RJQk41M1dQZERkWlR6WVdpVnlwbGRUNHlnVlZmMndCeUNnMDRENmdNQllhV2NtR1p1NUJac0NCSG1jbGRBam1TUzZ2YUp0MkNaVlN4UDQtMWMwVVN3aGtWYjVGYXfSAbYBQVVfeXFMTm50TjVmUGdTLUxlX1Fob2MyT0M4TzVUa3k1dVZUOTE5OUNzQnFBWGtKSDB5S1l6cktObDAwV1BRY1pzbFZYTl9iQm5ETDFVYVdINkpocHRETnlVOEwxYVNNaHV4emZ6ZVJ2ZGtMeFQ2ZTRwUmo5NzdnMHBKenh2MVhGOWYwWmdJa2FNQm9qQlhETm5qUXZMc0Fhc3RXYjZPd1RfWFRLT1N6cnRMdGJhZEVGSUhJMFE?oc=5",
+        "fecha": "2026-12-22T15:52:34-03:00"
+      },
+      {
+        "titulo": "El duro revés judicial para un represor invitado al Senado por Villarruel que sacude a la política",
+        "resumen": "El duro revés judicial para un represor invitado al Senado por Villarruel que sacude a la política El Destape",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYjIzMndMVE5aVDNBOEVIOUgyakFXa0ZTWS1JWG1TX3I3R3Rrd3B0TXM1Z1MtczdMYkJwdkdMQ09qX0RkYkw3eFVPQ2cyb29ub19MZWdTbl9CNzBEVHFiV0lHQTdXU1JYbXJFektGXzl3NDBHcUw5anZLTHEzUV9sWW9XUi1iSjExOUd6NDEzRlI4Q3V0d3FLcEhjekVmWXE4ZVpCNW9CSTZNUFNtUkJnQnFJUTJ5RmxGUXp5bXhfSnE1UdIB1gFBVV95cUxORVQ0NE1aXzhfTUY2QzZCV2p6QUQxdGpxNHhaTWxIZTdhcFZ2NDA2aGpEbi0zXzZoSzRVOVpXUVlzc1pyYnFaTS11cU9uWTVIcE1qTFNmcDR0UUEySmFSQ010dXRqNFlqWHdHQkNUazNNbnczZjVFLUZxNjNvNUN0STVlM3pWSXpGMmtyYm9RMlhCelVseTVfYVdyMDYzdDI4cXY1ZmN1VlVtRzB6eEh5Nm85dHB5VUZPNnhYRVRLbmpDT3E4UlJkTDNjZklfbkpuRzRNTGdn?oc=5",
+        "fecha": "2026-12-22T15:46:34-03:00"
+      },
+      {
+        "titulo": "Celebra el Festival del Rosquete y recuperó una tradición nacida en 1967: la ciudad santiagueña que volverá a reunir música y gastronomía",
+        "resumen": "Celebra el Festival del Rosquete y recuperó una tradición nacida en 1967: la ciudad santiagueña que volverá a reunir música y gastronomía El Destape",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPSTh3eTZfcTR6YmI2M08wOF9yYW5WVm5KLVlKY3V0X2VwSDhtTlJoNjVlUlRYbnpLbnRwYXZuRUhiUnFkZUstU3FFSS1XZ1lWbEJSeEFmc1JWOEg5cnhKU0h6UlREUmxtbHIweXNWMkdFdVF1bjFZR0x3LXU5TXJhU1dLT1J5ZWhZRVo3b3M4bXRNODdUZVVMRzRwdWZFekJmWmVwZGhqbGo2c1FKTzdHV2l0M3h1Zi1fMjRGc2dlUGxvYnNTaWNSekNlZjFzdWlYQ0syMGRJZ0xKbVhocVFDZlkzbFlQQVhub252d2tB0gGCAkFVX3lxTE5sZ2NrNHltUXhNcXlvaE9MUXYtSXZBTVpsNUhFbkdFUExoalBERVdwX0d5VE01UEdfUm1VOXN0dkkySnV3RHZjZmtjRnpPcF9qTFNRYk1wVjhVNnpmbmdmQTVyZmljM0Ntci1QSnFNWlc4TnRIbG9fVDZLTTl0RWhrVnk3Rmw0MWl3WVhDWkQ5YnFPYm5QWVJWTXdLTHBrOV9DQVUxRzdTdTRBWDdIdklNUVJaMThmZ2tZVVVTWHE3VVo1NTY2WDF0R0NXQUhyOHcwZTFUUEZ1TE85elJtdEFOWWlpTkFGdlFDWG5PanBlS05RMTJnRC1WQXRTMTJPZlZ4Zw?oc=5",
+        "fecha": "2026-12-22T15:02:22-03:00"
+      },
+      {
+        "titulo": "La encuesta que revela si habrá paz o discusiones entre mileístas y peronistas en las mesas de las Fiestas",
+        "resumen": "La encuesta que revela si habrá paz o discusiones entre mileístas y peronistas en las mesas de las Fiestas El Destape",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeWFvazh5MzJISk5Rd2NWdXQ3d04xNENZb3N4X3o5RHJuajlKRVdLTUpZSmg5V3BjTWFBYi01aG5PaGtDN0d3eXdaY05CeDZ5LW5DWUszUWU0SUtHeFYyTXh0UEF4aXJFUllJLVZ2a0g1RXF2a2F4Xy1uemlYM3p2Q0Z3cTY5X19tM2UzdnVyV2pVUWVUb3R5TmNSWWI2VnROM0JQX1Eta0htNjRwZ0JKb3VSWEdVd24ydE9hRHFmTVREVXlXLUs00gHbAUFVX3lxTE92N3lIeFJCbXlsMUNkc0V0Um10THhDdG53NE82VVpMWEdNYnZYcnZrMXV3c3kyeTI5MGw3TUdpSW05MXA5MXpCcVg1djl4elBIT2NyenRoZkJkdDk0bjhxUEZBWm9OdTBmUTQtWkdvYUlUTXhmMGVBc1ZkYUhBSkZrVzBmaVpzUTgwRGppc3RmZ2FiZVNyanBlVFZzdHF2OC0zeHg3RXlqREsya1FLaUxjdzUwWVRmVjdxMC00Z1k3Y015ZTlzQVN1SklTS1hobXNjSWNCYldvM2RIWQ?oc=5",
+        "fecha": "2026-12-22T15:01:49-03:00"
+      },
+      {
+        "titulo": "Juicio por la muerte de Maradona: qué pasó con Morla y por qué no fue condenado",
+        "resumen": "Juicio por la muerte de Maradona: qué pasó con Morla y por qué no fue condenado El Destape",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVmxIbzJLV01lNHR1bXBiU3JRVWxvT254MlBxNE9NUjVUUXdUZmhqdml4MEhvZmhfMDlPanVyS0RlUkxORDNkbElvc2YyaHl4UU5HX1p6dkJsbi1nX2VuWGVWM3hrQS14bUhXOTlYYno1bFB2eEtBNE12YnJyRmF2bTI1bEo3d1dWRjM5WEc5Sjh6YlhtbXhhZWJHdXc2OVRYaE5YcjJma1d4Yks5aHc0Z2JmVdIBxwFBVV95cUxPZDVtX0hzNTZDWERJTEVzZVd1WHRnRnk5VmZON3lsSXR1dTkybU9SNWtwSTEtTzdONHJPWUtMYUZNOEpQdlVSRlB0M09JRHhuYW5Ka2piVjhLQmc0R3Z2NGFRal9JdHdJTjZjUXFrMVU3TndLbFh4MFl6aF9CVlVTSktrSjJuaEdtNVZIWnhvc0NuM1VCcUMyN2RtclVyTzQ3Qlc5andfWndGUzRQT1hqajZYbFhnM2Z5eTUwUW54VHV1M2NtUkxV?oc=5",
+        "fecha": "2026-12-22T14:56:20-03:00"
+      },
+      {
+        "titulo": "Claude renovó su inteligencia artificial: el cambio que llega al plan gratuito",
+        "resumen": "Claude renovó su inteligencia artificial: el cambio que llega al plan gratuito El Destape",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTUlkMWVXeWhUckg5Y3RZVklKM0h0eElOdkwtTi13SERQdFY5Z3VvM2dJWFNjNk4zaHM4YVNDY0Jpb1daQnNlLTVmVlU0QnVsQ01BMjlEcWZjSDY1WlhZc0ZKYUxObE1FZlptQ2FVRDhEclZ2dS04WHR0SHlfaDUzQzNnZHlwdVYxNkhzYWs5MU5rSy0wTHdnZUlZRmJyZzhqUDJMQm45dnFQUFhjbkZfU0RLclZFU3BMaERB0gHPAUFVX3lxTE41OXBTN3daSWxUV3VxSkxiclZDUmZjNWp1ejU0b1BxLUNnUS1FblA1a3NLR19QWS0zd1ZyTG5xRnM1aGt0a3ZYb0thX2JRci1CWjhTRVJzNWVMRTF3YjBCcktGRnZSY3RXVnFTVjlieHBsQk94eTV4VzF5MG16b0xvOGYtT1FTVGRmSjFPemhTSF9pdE03bGJJSXYyWVljN2s2MzkwMmJrMVNSS0VFOUlyQVNsUk8zZGMzQWhLcFAxdHpTbWNjcEp3Q3VxaGpxNA?oc=5",
+        "fecha": "2026-12-22T14:54:19-03:00"
+      },
+      {
+        "titulo": "\"No podemos permitir la entrega de la Patria\": Quintela rechazó el intento de acuerdo entre Milei y EEUU",
+        "resumen": "\"No podemos permitir la entrega de la Patria\": Quintela rechazó el intento de acuerdo entre Milei y EEUU El Destape",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPM3dWRjZSRW5iZHl0SDM2bDZkVnpfUXZObHg2ZXN1RmJ2N1dwZjZXVWNmemU2OGI5bUI2WlhvVEMyZ2lXVEpwR2FSWVZkOC1IdTR2SzdCUUUtd3JlY3BYWnp3Q3FJMUJmUUJGY2FZd0NCYk9XSWRSb3ZVS1d0emlDYlNxLW4yYW5UNGM4R0puQndudHJJTzRsaWg0Z3FYOU82ZTViS0ZQTHNmLWk4SkhCTmNfcElvYTFUYl9sTmxVWW5LNjJFYjZzTE9NRklkOVpjR3V4RzNTdFNod9IB7gFBVV95cUxOUG5wcmZVdVh0NnJmb1ZlZkNCWGRJVXV4UWdFLWh3V1VHZU5jR1hLMGp1RzNsdGxjZ0M1SjBFX3phMEo3dXBEQ2ZqU2U4a0FjNElxQnpPUC1iY2hoMTM3ZDVQdDllRC1RamdnYS1LRnVIMXpycDZXSWlFeUlicm1nb01EWnYzejE0QTZteFowVmFUTzRDcUNyMEFZMHQ1Tkp1WGd4Z3RJZzhxcWJzajUyanUyZERYbTlYYWw1RUtyd3dXaUI1RHBncGp5RWdLM1hTN3ZwcHlPbElXT0ZZU1ZjOE5qZU1kRVVWSzZOVUpB?oc=5",
+        "fecha": "2026-12-22T14:24:18-03:00"
+      },
+      {
+        "titulo": "Milei no irá a la cena del Escudo de las Américas organizada por Trump antes de fin de año en Estados Unidos",
+        "resumen": "Milei no irá a la cena del Escudo de las Américas organizada por Trump antes de fin de año en Estados Unidos El Destape",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZ2tUaktvOEIzcEFoOWowNDEtSE1MQXk2Nmw3YnYxUjZQOEg0bUgxajV2UkpPbk82MTgzOThNX1YzMWdRajFKRkd5TF9UZGhVWDBVVUh1Y1FlOU80cmVsN0JNdHZwMW9oX08xajhkOXR2c0ZpOVZ5bm9nZVFpOUJramNqSTVBdDltUWQ1QTV0b2V1eXhiTVFpOURGUEdSTVFuN3c3Rm1DcUlqU1pDUlBEWThPTTI3MER2LTZXdnVtaXJ1NWxuLUt6Umg1X27SAeABQVVfeXFMTXZtY2FfSVZZNllwYVdoQUp3MndRdTNmUG5obHE4STRtZ29kdFdScTlzUC1tZm10OTRsa1VYMFhaVUdiTGdYcWl3dVdkR3NSZmkyeHd4MmdTamxxbFIwSWtBY0tKQ2NTQUFpSWNiYWZ6ZGNJcVd2RW81dnljRDBEYWkxNzg0d1liQ0pSSU00TzQ0aXNqeU5BM2FpVmtWM0NUVVo3MWRqal9yUTEweVlYUGhHQ25NeWhKdVRSejNMd3JEdU16YU1HV2JSTU5wMkVLWkw0YjE3ZmxBVUtOc09LX1M?oc=5",
+        "fecha": "2026-12-22T14:22:26-03:00"
+      },
+      {
+        "titulo": "Muerte de Maradona: ¿es justicia o se quedó corta?",
+        "resumen": "Muerte de Maradona: ¿es justicia o se quedó corta? El Destape",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORzc2Q0kwVnQtbFhmcWluWVY1SGVCT0hDbTRWWmV3SEdJUUs2YUNxSkFPSl9fMDFXSl9JWFpCQ2pRdDB6aWtOc3JxaGV2RzBBMWgyMkpzT3FYZEM2VjJrd2Q2OVNwOEhQUDB1aTVPR2hySl9sc2VIUlpISENSVTJNc3VZNklFM0FmbUJwNDZTU2tyTTA?oc=5",
+        "fecha": "2026-12-22T14:16:51-03:00"
+      },
+      {
+        "titulo": "Ventilan por qué Maxi López no fue al cumpleaños de Wanda Nara",
+        "resumen": "Ventilan por qué Maxi López no fue al cumpleaños de Wanda Nara El Destape",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVXZhS3NHYjBRVUxzWFJRNzVpWUF4SlZRWmEyVTlZOU8xbUhlZlZUOFFHaEJKSTgzZ0tBeGEtdlQyeWpUbkJUTDBOUUZ0bGJaaGQ3RUlFTEI1dDI4TjVKdko3RHVHLTRtNWtXTzJQMTNCWmZFRC1saGNMVC1FNzg2S2tDTjVMek92bTBaMjR4bk9VNC1fSDZ0a01MdThoeXFqZktqS1ZIVXjSAbwBQVVfeXFMTmVuaGlCNDYtU2laQWhfcjZaWFFOVXZxNjhLS0tmdTY1X1A4RGc4X1N6V2lOMjUwbU1zU0xlcnFjYzRtWm5JYUJRSnM5MnNfa25FTXhKUzdYRlc5ZjR5WHRXaFJKcDloWU90WWJaNFlMOFRqeW5qWE1aa193VHFKX2Jpc1NKTmR1ZjNpRGNkaWxzSGt0a0JoTHZoOFk5Nkx3Z3JSX1J4dFluUUdxdHBncUhQYTRjRld4U0N1dGU?oc=5",
+        "fecha": "2026-12-22T14:13:34-03:00"
+      },
+      {
+        "titulo": "Sin los dos tercios: la legislatura bonaerense deja en stand by las sesiones extraordinarias",
+        "resumen": "Sin los dos tercios: la legislatura bonaerense deja en stand by las sesiones extraordinarias El Destape",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVFAtZWZJODk3amI3RVNWRE05ZnFWaVoycUYtOFhkdHlNWFNuQlQ0eDZJcUVmcFMwaW1fZzBoVUV4cUFuNkhmM2puZVQxcVdZX2RVU0t3d3JRaENwcnRCVUk0ZUtsTFppM1BtTkpxZ1Y4aHY1VUswaXM0RDVDS3pfNFlab0tXekh5VGw3SUNlTzh6TGhaZHFlcDBjVElsTldObm9wWW1QLUVmbFg2ZkZyOUNrUVB0RlFHWG1mMGZRZzRLa09x0gHYAUFVX3lxTFBMV3RhMFMwMU5wWVJMNnZ5NjFtNVZZLWlUWFktMkJJLUdIMEdrb3BaV2hRZUxhUFAzT1NYVmFPN1k3YnNMVGtBNkhzX29ESHpYZ1dPWWFTRHBkaEJhc0dGSl9vbjZrQ2RkSTRKSERwNHJFWlcwbUF6d3JyU3lyRm5RUG1XNXhrd3JnVkhCSEctakJQN0w2R211V2F0YUs3NDZvcjl4bHh5RHlpcVlOTmEtT2Q0U00zYzYzYTNfSFJrVU1Bd0F1bTcxY2xjQ1kzQXAxcVB6SWIyOQ?oc=5",
+        "fecha": "2026-12-22T14:12:26-03:00"
+      },
+      {
+        "titulo": "Qué dijo Diego Maradona Jr sobre Matías Morla en el juicio por la muerte de Diego Maradona",
+        "resumen": "Qué dijo Diego Maradona Jr sobre Matías Morla en el juicio por la muerte de Diego Maradona El Destape",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTmVSWURPV1lvdi1qY0wtZ3Y1LWtFQS1wYy00VEppbTJpSGM1czdnSkhwN1NQa3VPUVlNaHNBZGxwaWRBem9fSERSMmpTanFqUFMzRExySnFqOGVuekQ3R0xhS0FPNnFfRGpCMzdsS1VpeE1aSGVxVEpFNl9hZGtYbmlIb1pVdmJ2Qy1SZDFMU1BJcXJyVFJ5d1ZpSkI0TGZSeTNyUzY1NVczZEhXbm5maWVhTENSejZGOVVGSdIB0AFBVV95cUxNSmdBa0NVVUdKdkpnWV8ybUU1Y1NLazNyWnRwOXp4ODYwOHdiaWsxVVY2WTBVbi1MS284S0NldEFzeUZkSDBMei1fakJJQjJVRjNPZGk4VjJUZUNQX2s0NjMwTmtHa3NZd0FjNTUxVm1SSEowSGV1V3VpejBjT3Q2YmxlclQ3WUdCMVVGNk04U2MtVG5EU2lJdEV6WWI0cHNzbFlPTzJBaHNLWnJBRUdHQzlOUUZacmtMMEI2YnVQU2F4ZmhiYnBBZTBmUmR3VE1K?oc=5",
+        "fecha": "2026-12-22T14:00:12-03:00"
+      },
+      {
+        "titulo": "Horacio Rosatti respaldó la reforma clave para elegir jueces en el Consejo de la Magistratura",
+        "resumen": "Horacio Rosatti respaldó la reforma clave para elegir jueces en el Consejo de la Magistratura El Destape",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZVFHRXF5blNHOFk5dzZiUGpDbjJ5Z1FZNG1XMlpoV3dCTkh5c0U4QkpBeGlQOFlzM1pLTmh2TVljMFpGUUZaNW5CS21SUWc2OHFsVDV2Z2UwWlpuRnZTNjQtNEtVQlBoc01IYTZQYlNFdV9lODFsTVpVT3BSbnA2NXZyVVc4Q1ZudkVfUmwzOGt3WTVqTXllTDh5ZExhRjJNQzBDd29DVUV4eXpmR3lGN1BOTFZEOHVZXzFheWlDb0dQQzFT0gHYAUFVX3lxTE5PajBEUUZQOXBENFBwcVByUkNfTWRpa2x4YUFDZUJJOUZuR0NnNGxFTi1LdEF2eERvTXRiY2phYlNIRGV5SFc4Yy05U2lXNm1UbmZDckRQXy1adWt6YzlrNGZIOE11N0ZOdkdrdjJqM0FPX1pRVzlaaUVDSHM0bEkzT0hHUURpZ3Y2RXJJZ1F5NzB3ckZOY2dzZFN2WnNhczhJdnpWWlVDS2JEVXAtdVlIR2VBcXNkQ2xMVHRvLXVTV0Rsd3RVUWpyOV9GNWNlODRLOEtmbEhkVQ?oc=5",
+        "fecha": "2026-12-22T13:58:34-03:00"
+      },
+      {
+        "titulo": "Se cayó la sesión en el Senado: los aliados rechazan el acuerdo de Milei y EE.UU",
+        "resumen": "Se cayó la sesión en el Senado: los aliados rechazan el acuerdo de Milei y EE.UU El Destape",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSndiWU9mSkQtcFZCTGpGY1BvRDM4WWZiZFNzcGFZMHJsSGhVR3BUMXhMV3FJZlViSHRWeElqOFlDV0dLTTczN2t6UWlFSkJkMHlPcl90M0E5cWtWSG5OeWk1ejU1V2kxeWFUQVBWa1pONHFlYl9jX2x6cE5neEt5LW4zTlNoMGw5VXZCdkVVd0RJTmt0RHd3QU1RbTR5SUl6WDVOcW16cDBTMG5N0gHAAUFVX3lxTE5ONW1fMzFreVBuMUNKV1BzSl9wWVVoYjZFSkg2b2pVX2xFZWFxV0xreUQ3d2FiMFJhMjd6MHZscE93WGRaUG9JWENtNTRaX1hRNGtDUFVkZjRObTlUNXpaRUlZWl9MNEFqTWQzamRKb3JUWU1HNjdOV2taWUZxYWNTUnRjNnJaTjFzeGZjMHcyOGUyTXl3R3VVMjBKNHZ5QWcyMlBwX2VIdUM1V1MzVjZDS2xkcW9YNjhMbXRaNE1Wcg?oc=5",
+        "fecha": "2026-12-22T13:58:15-03:00"
+      },
+      {
+        "titulo": "De qué trata \"El Hormiguero\", el nuevo programa de Wanda Nara en 2027 en Argentina",
+        "resumen": "De qué trata \"El Hormiguero\", el nuevo programa de Wanda Nara en 2027 en Argentina El Destape",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT1FBeG9HbXdyNnhIbER4T1dNeXdtWEQ3dXQ0T3pPN25RZXJPc2k4dGlCRTR4eklERzBkOXV1LVRmbGxYU25acFA4eG5xa0VRelpwNk5kbkEtVDF2R2JGdEJkUW9kcnBsN0tjZER2bDh2NmVacXhJQm9KZ1dJRlRheFlSQVNyTGNVcE05WkllTnhSYTg5elhNMUNHZmxYVURpZmJ2T0FrS2Z6VDhLQ2p5RTlfcE7SAcgBQVVfeXFMTXFsNlhqR2VsNVVTTHVlVGhKM1JPY1ZMRTQzeU9ONy1DUlJVMDh2NWpqT0RIVVpNaEZBdnFyMmx5Q0w0SmdGR05wWndaWTVIbXQyenFWLWdtZmg0UUxyblkyYV81SzNPc0ZrYTN1aFV5TGo5VU1nMld2cDgwSHBUU28zXzBBemV1ck9LVTZXVWtQalJ4Q0k2RzIzTkxHaV9tZ0czaU5ZRmM4dDFmRWhkdFQwaFUxU2xuT3JYQWFERnVEOUsyZGhhNHY?oc=5",
+        "fecha": "2026-12-22T13:58:15-03:00"
+      },
+      {
+        "titulo": "Por qué no va preso Leopoldo Luque, el neurocirujano de Diego Maradona",
+        "resumen": "Por qué no va preso Leopoldo Luque, el neurocirujano de Diego Maradona El Destape",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRmlmU0VRZnZNa2ludEhrYjBRa0cxd2ozTHZGVE9hYm1zM2FzVUctU2tjTE1lU0h5QVMtU2VHSnZiVlZBT3NLRUt4WWhiNXZMMlRRMk5lMDhGWkg3anY5TkNSMHlDNmVCVm1sSWVkZ3RtUnNVdEFpOXlQcC1xX3ZTQUdXcXZDZTFHRWZuX29UeFNWQmt4REhfUGNSdEFxZV9wYmpkTV9oaURHQmQtbUtUStIBxAFBVV95cUxPazJpOTFRTmRwbktnY1pTSWZVSGZVRHRaVXJBOE1lbkRYb3VGTndNbUxDN1lpVXk5dWY0eXpKUl9UYTdXNFNGdkpaWlB0WHU0c0tyLVIxX1BDcm83Y3JuLURFNUlpWTNTQUtEQngtNEhfYi1reG1sRm5xNmV6d0w4Z29SMWFMenJFY1RWbU90NEpVQVBBdWthODE0RTVhRUJWUzBtVWRpdGVsQ0p5NWRVODM2ZlVFdGNMYWdaUVFkNldVNUho?oc=5",
+        "fecha": "2026-12-22T13:52:32-03:00"
+      },
+      {
+        "titulo": "Juicio por la muerte de Diego Maradona: Burlando aseguró que ahora \"investigarán al entorno\"",
+        "resumen": "Juicio por la muerte de Diego Maradona: Burlando aseguró que ahora \"investigarán al entorno\" El Destape",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYWtjWExRaDlPQVVSUzMtSTVnQU5feGdTVkxEZ3pHdzc3M3Q0REx1ZGNDR2VWMjBtZDJlMUlzUE9TZnBLNDVXbV9PNXJPSUtDdkJSRUxiaWdBU05aSEktTWFkV3I1TjlxQ25aeFUyeHBtY2ZVSjhDVXpjZFdYX3M3YUJPNjNtZlp2SU9PRTZIbk5tSjBYR0VSVmdSOEhncW1IbFlQQ2c3ZE84M2dTb2F3LU5YdHZlTVBxM09FU3FWYjZvdVppcnpfMVg2LXJOdFMz0gHkAUFVX3lxTE1TLUZOeE81LTFLZnJ1bHluSkd3SHlsY3M2VGQ4Z2dZdDlRVURWM3ZtckZ5UDY1R0hIM2xPeG1MTkZmSGlBWnhMR3RTT0dQcUl5cC1Kd3dLRlRFMVllcXFOSDFhY3cyRl9uTE9PdTNfbDZDcXlZcVQzc284Z0d5XzBWZmItNFM3NHF2bnNWZDlhRzlsS3BnVGxnUHZhQUdDbnJCaW9yd1Q4VDZUaEpId0Z0ZXIzMkZwVDlSaFB1N2hmMWhQUlNGenlqaHRQWWozcjRCWGtWNU16NWVIbGJ2WUE2RmdqcQ?oc=5",
+        "fecha": "2026-12-22T13:48:34-03:00"
+      },
+      {
+        "titulo": "Una figura de ESPN le pidió a Gabriel Milito volver a Independiente: \"Andate de Chivas, papi\"",
+        "resumen": "Una figura de ESPN le pidió a Gabriel Milito volver a Independiente: \"Andate de Chivas, papi\" El Destape",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSGp2UmRWMC1qYmdvLUU2dWEtd29ZaVhLaFZfT0FrZWRjcDRZXzlGWnRtM0t2MHE3anFsNm5SbmNGRkEyZ2pTbVBGUkxhR19OTFoyMmIyNFJ2ejNRdWtWeTNUdGduRVQwcUI4cXBMWkdQNU1HWDBvb1pobE9YMlhmR2x0Z2RGR0NLaE5uMzFia2M2TENXLW96Y2ZCd21vdkVJbF9OQmRRX1pHOVdWWHhPeWwwQ091cW5VS2QwRVBQRXNJUndXYllGRnhhYTBVcWk2SFJyONIB6AFBVV95cUxNQzBJZFk2dFBKWHVuUmhyYnRSSHl3WEhCRTdaenM3Q3UyMm1nWkkxT0hZZTY0RkRua0w1S2cxR2V5OW1ubWZfRzlrcVMwT09QYzZVN29EWm5CaWphbEVpamZKYlh6U1NsdDB6MV9OOTVqQ0U0cUhMWEZWR05CMGRjSzJFdUhtM21BNDBQWWppT0MxSkUwcnl2b0ZjRWhQaTdMNmNXdGpoS1N4ZVNCRm9sMk00M1J4NkdCdEE2OUJIWDl3LTU5WXJoaWFYRTd3emJtNC12ZDVlcldHeFNOZHhKYUsyZ3cwbDZz?oc=5",
+        "fecha": "2026-12-22T13:32:25-03:00"
+      },
+      {
+        "titulo": "Espinoza reivindicó el trabajo cooperativo y planteó un modelo productivo para la Argentina post Milei",
+        "resumen": "Espinoza reivindicó el trabajo cooperativo y planteó un modelo productivo para la Argentina post Milei El Destape",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNS1kyR2toN21acXJieGQ3MG5MUkVMT1ZJMlRtOEU4NGw2cjlUTFVIVzFMZ01renk5dUduZ0ltaDB1M3FIZTlMVXRGd0pMZVJTRW1YR1k4N2pxRHRJZm1USUU2UHJTOUhma1dyY0pkRUxwcmZjNTNFQ0puSS1qOFJKX3ozVWl3NW4wYkRWbEpEVEVJelJ0Q3RpV1pNdHNYTHFSX3BId2Yyd1FRLWh3ekxFZUlCRExxQ1A2UDhRSnRUcDhVYzJ6S2NmZ3JFemZxTENmU2I1bkpha204VjVOS29xSnJ1em3SAfgBQVVfeXFMUG84ZWxxVlZVT2RjbE96WWdFaTR0dU9zSlMzMjE5VHVweGJUcDNpeDJ0a2RjNkhsdkVqa0JQOFhTSUZ1RmRhY1ZmSnhyclh0SFY5am1ZVm1EOFREaDR0SU11Ujg0c1lRdDl1VXk2VG90emRESi1jWE15a29wN203Nkh4NmJLSXRDOTlxN3M3WmthNUhieUNfVGZ3aHdtcnA0Q1N2Y3JYUFpjWk1lMkVYWVdKNEI2VUxteEZpZlNaSDJJZGlQQnVGY3FfZDdDOEtwZy1xMEtrOW56VlNpMnRQT01JR3V6aHlwVXJUQ0RZRkVtMFRIR0k3bHY?oc=5",
+        "fecha": "2026-12-22T13:26:14-03:00"
+      },
+      {
+        "titulo": "El Niño en el Litoral: miles de evacuados por la crecida y lanzan un mapa de monitoreo del Paraná",
+        "resumen": "El Niño en el Litoral: miles de evacuados por la crecida y lanzan un mapa de monitoreo del Paraná El Destape",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNanA0RUtLaXJOTjltRms3UmxhcWxKQ3dMV2tHaW1URXI1OUcwaFJ1a2JYT1d6eHY4QVQzaUM4enpZZXdPeVhHMmpubVJHcW5kbWdEZkVoMXlQS2NiZnllM1Rrb1l2aGtLcTBFWWZtWWVNWnJiZlJheEN3NVBkTW9MMzJJbmlUalgyNnpQMUw3RDJQRWlJbUIzd1lZSWFCVl8xRkhGamV3X1I5UTYtM1NYeDhxVzFtQnVnZmfSAc4BQVVfeXFMTWMyM0hYLTFYSVppZzNvQWhmSXM4eW03dmRfWlMtWkhhbWxZNUJfMXplVFRTcWplQ2pSRDNRN0E2bjRkR1h5RUJfcmQ1T1NLUzlRWWFZemR4REdGU2NocnFTbmpRVUlDekNyNmJKM0dPd1FDUU9GR1U2MEVUVHlyNUJGclZ3al9IaHh3WEpfNDVONFUwLUZRY21UTlBzY2htNHFzUU5ZUjdzbFlSNUhidzdTT05KSjI0YmNGRmJnTndmVEt6MzVvWTVFaXFKd0E?oc=5",
+        "fecha": "2026-12-22T13:26:13-03:00"
+      },
+      {
+        "titulo": "Quién es Nancy Forlini, la coordinadora médica condenada a 8 años de prisión por la muerte de Diego Maradona",
+        "resumen": "Quién es Nancy Forlini, la coordinadora médica condenada a 8 años de prisión por la muerte de Diego Maradona El Destape",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxObi05WWk3cDBzZmpZTDl5VDYyN0kzODBoYVJ5bHdDQ2JhZmRpc1pmSEpUS2pZTk5MZklxSTRVcDRTSm1HTl9Bd2N0REVqYURxTHdDejhhUm9XdjFSUkE4SGlBSHZ1R1k1MllnNm1ESWJfSWlwQ1JRQkc5dE0wcGJMSy1zNVRoYkhMU2lBT1ZhUWJFX1NSQjlqdTRnZlhSTE5BNEFYRkVzRENyQThyRUk1Y2dKelBCZWk5dXlKNzhXVmx0RFUwUFRLbG94VVR6N2hYdVY1R2xmSGsxOElHN3AxWldGVdIB9wFBVV95cUxPdTVZRXdkQVhsOEw4b1Y3cVg0NUN1Y0h5bWFJQ25CV01pRk5mSF9oUmN1UW9NNXlya1QyX3BPQktDcHVLTHRRcGVab2hRU3k1NU85akxZOWxmeXV2NEhqaVREU3ExWWpTakZnWjhpM2M0b3d3dmFOLV8yMEI0MXc5a3FHYmxsYWE2Nk9CNlhNdFRwbXl4bXVXQ29ucUJCdUpNa2kyUVhNb1RzQ1lIaEl2OW9wMDNfLUJvTlo2MkNNWlVmTzhjQlVFWHVLcC1CdDZvMHBLMzNJcFdFV05LZFpneDNNRWtDdGx6OEg4RkEzRG5TeEhjY0Vr?oc=5",
+        "fecha": "2026-12-22T13:12:32-03:00"
       }
     ]
   },
