@@ -1,397 +1,265 @@
 {
-  "fecha": "2026-12-23",
-  "actualizado": "2026-12-23T23:44:40.523335-03:00",
+  "fecha": "2026-12-24",
+  "actualizado": "2026-12-24T07:39:45.895537-03:00",
   "fuentes": {
     "lanacion": [
       {
-        "titulo": "Gabriel Rolón y la monotonía en las parejas: “Nos acostumbramos y terminamos transitando en el amor con el vehículo un poco averiado”",
-        "resumen": "En una entrevista exclusiva para LN+, el psicoanalista y escritor propuso una mirada cruda sobre el amor, la muerte y el cómo el deseo produce incomodidad",
-        "url": "https://www.lanacion.com.ar/sociedad/gabriel-rolon-y-la-monotonia-en-las-parejas-nos-acostumbramos-y-terminamos-transitando-en-el-amor-nid23122026/",
-        "fecha": "2026-12-23T23:16:00-03:00"
+        "titulo": "Javier Milei y sus medidas, en vivo: “El realineamiento con EE.UU. va a provocar que recuperemos las Malvinas”, dijo el Presidente",
+        "resumen": "El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios",
+        "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-las-repercusiones-de-todo-el-arco-politico-sobre-la-entrevista-nid24122026/",
+        "fecha": "2026-12-24T07:20:21-03:00"
       },
       {
-        "titulo": "Los salvadoreños con TPS mantienen su protección y autorización de empleo, pero el DHS no publicó prórroga ni cancelación",
-        "resumen": "La designación del TPS salvadoreño venció el 9 de septiembre de 2026 sin aviso en el Registro Federal; la ley prevé una extensión automática de seis meses",
-        "url": "https://www.lanacion.com.ar/estados-unidos/migraciones/los-salvadorenos-con-tps-mantienen-su-proteccion-y-autorizacion-de-empleo-pero-el-dhs-no-publico-ni-nid22122026/",
-        "fecha": "2026-12-23T23:15:00-03:00"
+        "titulo": "Hay alerta roja y naranja por tormentas y calor extremo para este jueves 24 de diciembre: las provincias afectadas",
+        "resumen": "El Servicio Meteorológico Nacional informó que se esperan fenómenos adversos en distintas provincias; en la ciudad de Buenos Aires la máxima será de 30 grados",
+        "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-roja-y-naranja-por-tormentas-y-calor-extremo-para-este-jueves-24-de-diciembre-las-nid24122026/",
+        "fecha": "2026-12-24T07:17:53-03:00"
       },
       {
-        "titulo": "Ángel de Brito se despidió de LAM y advirtió que no sabe dónde seguirá en 2027: “No tengo contrato firmado”",
-        "resumen": "El conductor cerró su ciclo en América e hizo un racconto de lo que fueron sus últimos meses; le agradeció a Mariano Chihade y a Mariana Fabbiani",
-        "url": "https://www.lanacion.com.ar/espectaculos/angel-de-brito-se-despidio-de-lam-y-advirtio-que-no-sabe-donde-seguira-en-2027-no-tengo-contrato-nid23122026/",
-        "fecha": "2026-12-23T23:14:37-03:00"
+        "titulo": "La ley que ya se aplica en Texas y cambia los taxes para los dueños de casas en la frontera con México",
+        "resumen": "La HB 247 exime del impuesto a la propiedad el valor que suma un muro, una cerca u otra infraestructura fronteriza a terrenos en condados limítrofes con México.",
+        "url": "https://www.lanacion.com.ar/estados-unidos/texas/la-ley-que-ya-se-aplica-en-texas-y-cambia-los-taxes-para-los-duenos-de-casas-en-la-frontera-con-nid24122026/",
+        "fecha": "2026-12-24T07:05:00-03:00"
       },
       {
-        "titulo": "La Navidad empieza a activar el movimiento turístico en la costa y un destino ABC1 se destaca con ocupación casi completa",
-        "resumen": "El calendario 2026 contribuyó a que las jornadas de Nochebuena y la última de este año estén asociadas a fines de semana largo; las expectativas, destino por destino",
-        "url": "https://www.lanacion.com.ar/sociedad/la-navidad-empieza-a-activar-el-movimiento-turistico-en-la-costa-y-un-destino-abc1-se-destaca-con-nid23122026/",
-        "fecha": "2026-12-23T23:08:06-03:00"
+        "titulo": "Pronóstico: el 2027 llegará con lluvias superiores a los 100 milímetros en algunas regiones y temperaturas de 40 grados",
+        "resumen": "La Bolsa de Cereales de Buenos Aires dio a conocer un pronóstico hasta el 6 de enero próximo",
+        "url": "https://www.lanacion.com.ar/economia/campo/pronostico-el-2027-llegara-con-lluvias-superiores-a-los-100-milimetros-en-algunas-regiones-y-nid24122026/",
+        "fecha": "2026-12-24T07:00:00-03:00"
       },
       {
-        "titulo": "La entrevista completa de Milei con Pedro Rosemblat: más de dos horas de cruces, definiciones y polémicas",
-        "resumen": "El Presidente dialogó con el streamer en Balcarce 50; los momentos destacados del encuentro y qué dijo el comunicador luego del reportaje",
-        "url": "https://www.lanacion.com.ar/politica/entrevista-de-javier-milei-y-pedro-rosemblat-en-vivo-hora-temas-y-donde-verla-nid23122026/",
-        "fecha": "2026-12-23T22:54:32-03:00"
+        "titulo": "Tarjeta de “Feliz Navidad” para enviar hoy, jueves 24 de diciembre",
+        "resumen": "Con la Nochebuena, surge la pregunta de dónde conseguir una imagen que represente los deseos de amor, paz y familia",
+        "url": "https://www.lanacion.com.ar/lifestyle/tarjeta-de-feliz-navidad-para-enviar-hoy-jueves-24-de-diciembre-nid24122026/",
+        "fecha": "2026-12-24T06:55:00-03:00"
       },
       {
-        "titulo": "La pelea del siglo, un ladrillazo infumable",
-        "resumen": "Estoy a punto de presentar una demanda colectiva por violación de los derechos humanos. ¡Dos horas y veinte minutos fumándonos la entrevista, en su mayor parte económica, del Presi con Pedro Rosemblat! Peor: de esos 140 minutos, 135 habló Milei. Milei, que venía de clavarnos una cadena nacional, grabada también en la Casa Rosada, el día anterior. ¿",
-        "url": "https://www.lanacion.com.ar/politica/la-pelea-del-siglo-un-ladrillazo-infumable-nid23122026/",
-        "fecha": "2026-12-23T22:46:11-03:00"
+        "titulo": "Navidad: cómo funcionan los servicios de transporte, bancos y supermercados el 24 y 25 de diciembre",
+        "resumen": "Las actividades comerciales y los diferentes servicios públicos tienen algunas modificaciones o restricciones, según el día",
+        "url": "https://www.lanacion.com.ar/sociedad/navidad-como-funcionan-los-servicios-de-transporte-bancos-y-supermercados-el-24-y-25-de-diciembre-nid24122026/",
+        "fecha": "2026-12-24T06:55:00-03:00"
       },
       {
-        "titulo": "Pedro Rosemblat, sobre la entrevista con Javier Milei: “Estar ahí es más difícil de lo que parece”",
-        "resumen": "El streamer compartió sus sensaciones y el detrás de escena tras el intercambio con el Presidente; “Salimos de la Casa Rosada con la frente en alto”, manifestó",
-        "url": "https://www.lanacion.com.ar/politica/pedro-rosemblat-sobre-la-entrevista-con-javier-milei-estar-ahi-es-mas-dificil-de-lo-que-parece-nid23122026/",
-        "fecha": "2026-12-23T22:42:40-03:00"
+        "titulo": "Cambian los beneficios para los trabajadores de Amazon a partir del 1° de enero de 2027",
+        "resumen": "Conoce cómo Amazon ampliará la cobertura médica desde enero de 2027, cuánto pagará por hora y qué beneficios ofrecerá a sus empleados de temporada.",
+        "url": "https://www.lanacion.com.ar/estados-unidos/washington/cambian-los-beneficios-para-los-trabajadores-de-amazon-a-partir-del-1-de-enero-de-2027-nid24122026/",
+        "fecha": "2026-12-24T06:49:00-03:00"
       },
       {
-        "titulo": "Horóscopo chino 2027 para el Caballo: cómo será el año de la Cabra de Fuego",
-        "resumen": "Este signo de la rueda zodiacal oriental podrá construir estabilidad; todas las claves para el período que arranca el 6 de febrero",
-        "url": "https://www.lanacion.com.ar/horoscopo/horoscopo-chino-2027/horoscopo-chino-2027-para-el-caballo-como-sera-el-ano-de-la-cabra-de-fuego-nid23122026/",
-        "fecha": "2026-12-23T22:22:00-03:00"
+        "titulo": "Nicolás Campodónico, arquitecto: “Cuando pienso un proyecto, la intuición juega un rol importante: es como sentir desde el interior por qué camino seguir en cada proceso”",
+        "resumen": "La Capilla San Bernardo fue construida con recursos mínimos por el arquitecto Nicolás Campodónico",
+        "url": "https://www.lanacion.com.ar/propiedades/construccion-y-diseno/nicolas-campodonico-arquitecto-cuando-pienso-un-proyecto-la-intuicion-juega-un-rol-importante-es-nid24122026/",
+        "fecha": "2026-12-24T06:07:00-03:00"
       },
       {
-        "titulo": "Cómo prevenir el deterioro cognitivo con una técnica al alcance de la mano, según Conrado Estol",
-        "resumen": "En una entrevista para LA NACION, el neurólogo advirtió que los hábitos de vida inciden en la mitad de la salud genética; remarcó la importancia de la prevención temprana para evitar enfermedades crónicas",
-        "url": "https://www.lanacion.com.ar/sociedad/como-prevenir-el-deterioro-cognitivo-con-una-tecnica-al-alcance-de-la-mano-segun-conrado-estol-nid23122026/",
-        "fecha": "2026-12-23T22:16:00-03:00"
+        "titulo": "El lugar para poner la lengua de suegra en Navidad y atraer buenas energías y prosperidad",
+        "resumen": "La elección del sitio estratégico para esta planta permite renovar la decoración del hogar, al mismo tiempo que fomenta el equilibrio energético durante las fiestas",
+        "url": "https://www.lanacion.com.ar/lifestyle/el-lugar-para-poner-la-lengua-de-suegra-en-navidad-y-atraer-buenas-energias-y-prosperidad-nid24122026/",
+        "fecha": "2026-12-24T06:04:00-03:00"
       },
       {
-        "titulo": "La frase de Platón sobre la búsqueda de la verdad y los límites del conocimiento",
-        "resumen": "En una entrevista exlusiva para LA NACION, el filósofo argentino Darío Sztajnszrajber profundizó en la definición de la filosofía y en el concepto de “sentirse realizado”",
-        "url": "https://www.lanacion.com.ar/lnmas/la-frase-de-platon-sobre-la-busqueda-de-la-verdad-y-los-limites-del-conocimiento-nid23122026/",
-        "fecha": "2026-12-23T22:00:00-03:00"
+        "titulo": "Tras las condenas a los integrantes del equipo médico, impulsarán causas contra el entorno de Diego Maradona",
+        "resumen": "Sigue abierto un expediente en San Isidro y podrían sumarse en esa causa otras denuncias de los abogados que representan a los hijos del Diez; se activa el caso por el desapoderamiento de las marcas",
+        "url": "https://www.lanacion.com.ar/seguridad/tras-las-condenas-a-los-integrantes-del-equipo-medico-impulsaran-causas-contra-el-entorno-de-diego-nid24122026/",
+        "fecha": "2026-12-24T06:00:01-03:00"
       },
       {
-        "titulo": "Sorteo del Gordo de Navidad 2026, EN VIVO: seguí los resultados de la lotería hoy",
-        "resumen": "Desde las 21, la lotería provincial sorteó este evento anual; cuáles son los números ganadores",
-        "url": "https://www.lanacion.com.ar/loterias/sorteo-del-gordo-de-navidad-2026-en-vivo-segui-los-resultados-de-la-loteria-hoy-nid23122026/",
-        "fecha": "2026-12-23T21:42:34-03:00"
+        "titulo": "7 recomendados de arte y cultura para esta semana",
+        "resumen": "La agenda del 24 al 30 de diciembre en Buenos Aires",
+        "url": "https://www.lanacion.com.ar/cultura/7-recomendados-de-arte-y-cultura-para-esta-semana-nid24122026/",
+        "fecha": "2026-12-24T06:00:01-03:00"
       },
       {
-        "titulo": "Milei logró lo que buscaba; Rosemblat, no tanto",
-        "resumen": "Si hay que elegir entre sendos contendientes, no cabe duda de que el Presidente llevó las de ganar políticamente",
-        "url": "https://www.lanacion.com.ar/politica/milei-logro-lo-que-buscaba-rosemblat-no-tanto-nid23122026/",
-        "fecha": "2026-12-23T21:41:14-03:00"
+        "titulo": "Leonel Riviere, el ganador de Es mi sueño: de cantar en colectivos para vencer su timidez a blanquear su noviazgo en el Ópera",
+        "resumen": "El joven de 27 años se consagró campeón del reality de talento conducido por Guido Kaczka; en diálogo con LA NACION recordó su historia y el momento en que decidió lanzarse de lleno a la música",
+        "url": "https://www.lanacion.com.ar/espectaculos/personajes/leonel-riviere-el-ganador-de-es-mi-sueno-de-cantar-en-los-colectivos-para-vencer-su-timidez-a-nid24122026/",
+        "fecha": "2026-12-24T06:00:01-03:00"
       },
       {
-        "titulo": "Gordo de Navidad 2026: qué número salió en primer lugar y todos los resultados y premios del sorteo extraordinario",
-        "resumen": "La Lotería de la Provincia de Buenos Aires realizó el tradicional sorteo navideño y ya se conocieron todos los resultados",
-        "url": "https://www.lanacion.com.ar/loterias/gordo-de-navidad-2026-que-numero-salio-en-primer-lugar-y-todos-los-resultados-y-premios-del-sorteo-nid23122026/",
-        "fecha": "2026-12-23T21:36:46-03:00"
+        "titulo": "Navidad solidaria: cuatro historias de quienes abren su corazón y comparten con los que más lo necesitan",
+        "resumen": "Historias inspiradoras de los que deciden ayudar a otros en una fecha tan especial y demuestran que el bienestar personal se construye en comunidad",
+        "url": "https://www.lanacion.com.ar/salud/navidad-solidaria-abrir-el-corazon-y-sentir-la-alegria-de-compartir-con-quienes-mas-lo-necesitan-nid20122026/",
+        "fecha": "2026-12-24T06:00:01-03:00"
       },
       {
-        "titulo": "Así quedaron los números ganadores y los premios del sorteo del Gordo de Navidad 2026",
-        "resumen": "La Lotería de la Provincia de Buenos Aires realizó el tradicional sorteo navideño y ya se conocieron todos los resultados",
-        "url": "https://www.lanacion.com.ar/loterias/asi-quedaron-los-numeros-ganadores-y-los-premios-del-sorteo-del-gordo-de-navidad-2026-nid23122026/",
-        "fecha": "2026-12-23T21:35:48-03:00"
+        "titulo": "Noemí Serantes y el vínculo inquebrantable con su hermana Liliana: “Mientras yo viva, siempre vas a estar conmigo”",
+        "resumen": "La actriz y conductora relata su proceso de duelo tras la partida de su gemela, un vínculo marcado por la complicidad absoluta que trascendió la vida profesional",
+        "url": "https://www.lanacion.com.ar/videos/noemi-serantes-y-el-vinculo-inquebrantable-con-su-hermana-liliana-mientras-yo-viva-siempre-vas-a-nid24122026/",
+        "fecha": "2026-12-24T06:00:01-03:00"
       },
       {
-        "titulo": "Qué número salió en El Gordo de Navidad de 2026",
-        "resumen": "El tradicional sorteo de la Lotería de la Provincia de Buenos Aires repartió más de $2900 millones en premios; conocé cuáles fueron los números ganadores",
-        "url": "https://www.lanacion.com.ar/loterias/que-numero-salio-en-el-gordo-de-navidad-de-2026-nid23122026/",
-        "fecha": "2026-12-23T21:33:47-03:00"
+        "titulo": "Estanislao Bachrach y el trabajo de conocerse a uno mismo: “El camino del descubrimiento no llega solo”",
+        "resumen": "En diálogo con LA NACION, el doctor en biología molecular, reflexionó sobre su desarrollo personal y los desafíos actuales que plantea la crianza de los adolescentes para lidiar con momentos displacenteros de la vida",
+        "url": "https://www.lanacion.com.ar/sociedad/estanislao-bachrach-y-el-trabajo-de-conocerse-a-uno-mismo-el-camino-del-descubrimiento-no-llega-solo-nid24122026/",
+        "fecha": "2026-12-24T06:00:00-03:00"
       },
       {
-        "titulo": "Guillermo Barros Schelotto, el DT que soñaba Milito y que intentará sacar a Racing de una pesadilla",
-        "resumen": "Cómo influyó su hermano Gustavo para que llegaran a la dirección técnica de la Academia",
-        "url": "https://www.lanacion.com.ar/deportes/guillermo-barros-schelotto-el-dt-que-sonaba-milito-y-que-intentara-sacar-a-racing-de-una-pesadilla-nid23122026/",
-        "fecha": "2026-12-23T21:31:38-03:00"
+        "titulo": "¿Gasto innecesario o seguridad acuática? Una ley bonaerense despierta polémica en edificios y barrios cerrados",
+        "resumen": "La legislación exige que en toda pileta de uso común de la provincia haya un guardavidas; el impacto económico en las comunidades de vecinos, el riesgo que enfrentan los administradores y la pregunta por los cuidados en el agua",
+        "url": "https://www.lanacion.com.ar/sociedad/gasto-innecesario-o-seguridad-acuatica-una-ley-bonaerense-despierta-polemica-en-edificios-y-barrios-nid24122026/",
+        "fecha": "2026-12-24T06:00:00-03:00"
       },
       {
-        "titulo": "Una relación asimétrica ante la necesidad económica",
-        "resumen": "Pese a su retórica antiestatal, el Gobierno debió recurrir otra vez a la ayuda de EE.UU. y China; los problemas de Santiago Caputo en la reformulación de la SIDE",
-        "url": "https://www.lanacion.com.ar/politica/cruje-la-maquina-libertaria-nid23122026/",
-        "fecha": "2026-12-23T21:22:11-03:00"
+        "titulo": "De Meryl Streep a Scarlett Johansson: ocho actrices que fueron rechazadas por su físico en Hollywood",
+        "resumen": "El peso, la altura, la edad y hasta el color de piel fueron algunos de los motivos por los que distintas estrellas recibieron comentarios descalificadores o quedaron afuera de proyectos cinematográficos",
+        "url": "https://www.lanacion.com.ar/espectaculos/personajes/de-meryl-streep-a-scarlett-johansson-ocho-actrices-que-fueron-rechazadas-por-su-fisico-en-hollywood-nid24122026/",
+        "fecha": "2026-12-24T06:00:00-03:00"
       },
       {
-        "titulo": "Horóscopo chino 2027 para la Serpiente: cómo será el año de la Cabra de Fuego",
-        "resumen": "Este signo de la rueda zodiacal oriental tendrá que que estar alerta a los cambios imprevistos; todas las claves para el período que arranca el 6 de febrero",
-        "url": "https://www.lanacion.com.ar/horoscopo/horoscopo-chino-2027/horoscopo-chino-2027-para-la-serpiente-como-sera-el-ano-de-la-cabra-de-fuego-nid23122026/",
-        "fecha": "2026-12-23T21:21:00-03:00"
+        "titulo": "Darío Sztajnszrajber reivindica el lugar de la filosofía en la vida cotidiana y pone en duda que todo deba tener una utilidad",
+        "resumen": "En diálogo con LA NACION, el filósofo analizó la utilidad de la disciplina en la vida cotidiana; sostuvo que el pensamiento crítico permite escapar de la lógica de la rentabilidad constante",
+        "url": "https://www.lanacion.com.ar/sociedad/dario-sztajnszrajber-reivindica-el-lugar-de-la-filosofia-en-la-vida-cotidiana-y-pone-en-duda-que-nid24122026/",
+        "fecha": "2026-12-24T06:00:00-03:00"
       },
       {
-        "titulo": "Es inmigrante legal, madre de tres hijos y debe presentarse ante un juez de inmigración en Nochebuena: “Tengo miedo”",
-        "resumen": "Una madre viuda de Victorville debe presentarse a una audiencia migratoria el 24 de diciembre; qué ocurre sin abogado y si las cortes abren ese día.",
-        "url": "https://www.lanacion.com.ar/estados-unidos/california/es-inmigrante-legal-madre-de-tres-hijos-y-debe-presentarse-ante-un-juez-de-inmigracion-en-nochebuena-nid23122026/",
-        "fecha": "2026-12-23T21:19:00-03:00"
+        "titulo": "Cuatro compañeros de facultad crearon un negocio desde cero, en un año y medio lograron facturar US$1 millón y hasta ser socios de River",
+        "resumen": "De cara a 2027, los jóvenes aspiran a triplicar los ingresos y alcanzar los US$3 millones",
+        "url": "https://www.lanacion.com.ar/salud/vida_sana/cuatro-companeros-de-facultad-crearon-un-negocio-desde-cero-en-un-ano-y-medio-lograron-facturar-us1-nid22122026/",
+        "fecha": "2026-12-24T05:55:00-03:00"
       },
       {
-        "titulo": "La entrevista de Pedro Rosemblat a Javier Milei: un especialista en lenguaje no verbal analizó desde el uso de las manos hasta el ida y vuelta por Lali Espósito",
-        "resumen": "Tras el encuentro entre el streamer y el Presidente de la Nación, Daniel Zazzini reparó en lo no dicho y qué representó la postura de cada uno",
-        "url": "https://www.lanacion.com.ar/politica/la-entrevista-de-pedro-rosemblat-a-javier-milei-un-especialista-en-lenguaje-no-verbal-analizo-desde-nid23122026/",
-        "fecha": "2026-12-23T21:18:53-03:00"
+        "titulo": "Alerta invernal en Navidad: el NWS confirma a cuánto llegarían las temperaturas y dónde caerá nieve en EE.UU.",
+        "resumen": "Alerta invernal en EE.UU. para Navidad: el NWS anticipa nieve, bajas temperaturas y riesgo de tormentas severas. Conoce las zonas afectadas y el pronóstico",
+        "url": "https://www.lanacion.com.ar/estados-unidos/alerta-invernal-en-navidad-el-nws-confirma-a-cuanto-llegarian-las-temperaturas-y-donde-caera-nieve-nid24122026/",
+        "fecha": "2026-12-24T05:45:00-03:00"
       },
       {
-        "titulo": "Lali Espósito respaldó a Pedro Rosemblat con un romántico mensaje tras la entrevista a Milei: “Te amo”",
-        "resumen": "La cantante recurrió a X para apoyar a su marido; en Instagram, subió un fragmento del videoclip de “FANÁTICO”",
-        "url": "https://www.lanacion.com.ar/espectaculos/lali-esposito-respaldo-a-pedro-rosemblat-tras-la-entrevista-a-milei-te-amo-nid23122026/",
-        "fecha": "2026-12-23T21:11:12-03:00"
+        "titulo": "Por qué Jesús tuvo éxito, mientras que otros mesías de su época se quedaron en el camino",
+        "resumen": "La Judea bajo dominio romano resultó un escenario fértil para diversos líderes espirituales; sin embargo, solo el mensaje de Cristo logró trascender las fronteras regionales para transformarse en una religión global",
+        "url": "https://www.lanacion.com.ar/el-mundo/por-que-jesus-tuvo-exito-mientras-que-otros-mesias-de-su-epoca-se-quedaron-en-el-camino-nid24122026/",
+        "fecha": "2026-12-24T05:42:00-03:00"
       },
       {
-        "titulo": "Los momentos más calientes del duelo Milei-Rosemblat y la irrupción del “elefante” en la sala",
-        "resumen": "El reproche por “Alta coimera”, las confesiones de $LIBRA, Perón, Israel y el resto de los momentos de la entrevista",
-        "url": "https://www.lanacion.com.ar/politica/los-momentos-mas-calientes-del-duelo-milei-rosemblat-y-la-irrupcion-del-elefante-en-la-sala-nid23122026/",
-        "fecha": "2026-12-23T21:06:49-03:00"
+        "titulo": "Las mejores 200 frases para desear Feliz Navidad por WhatsApp e Instagram",
+        "resumen": "Stories, publicaciones, memes o mensajes por aplicación son algunos de los formatos disponibles para saludar a los seres queridos durante las Fiestas",
+        "url": "https://www.lanacion.com.ar/lifestyle/las-mejores-200-frases-para-desear-feliz-navidad-por-whatsapp-e-instagram-nid24122026/",
+        "fecha": "2026-12-24T05:01:00-03:00"
       },
       {
-        "titulo": "Gabriel Rolón: por qué muchas veces creemos decidir, pero seguimos mandatos ajenos",
-        "resumen": "En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales",
-        "url": "https://www.lanacion.com.ar/sociedad/gabriel-rolon-por-que-muchas-veces-creemos-decidir-pero-seguimos-mandatos-ajenos-nid23122026/",
-        "fecha": "2026-12-23T21:00:00-03:00"
+        "titulo": "Síndrome del Grinch: por qué algunas personas rechazan la Navidad y cuáles son los síntomas más comunes",
+        "resumen": "La psicóloga Beatriz Goldberg analizó en LN+ las causas detrás del malestar emocional y el rechazo a los festejos de fin de año; propuso herramientas para enfrentar esa melancolía y saber gestionar el “peso de los balances” de diciembre",
+        "url": "https://www.lanacion.com.ar/sociedad/sindrome-del-grinch-por-que-algunas-personas-rechazan-la-navidad-y-cuales-son-los-sintomas-mas-nid24122026/",
+        "fecha": "2026-12-24T05:00:00-03:00"
       },
       {
-        "titulo": "A qué hora llegan las lluvias fuertes a Buenos Aires, según el SMN",
-        "resumen": "La primera mitad de la jornada del jueves tendría precipitaciones aisladas; la Nochebuena se presenta con cielo parcialmente nublado y hasta 26 °C",
-        "url": "https://www.lanacion.com.ar/sociedad/a-que-hora-llegan-las-lluvias-fuertes-a-buenos-aires-segun-el-smn-nid23122026/",
-        "fecha": "2026-12-23T21:00:00-03:00"
+        "titulo": "Por primera vez en California: decenas de serpientes coloridas criadas en cautiverio vuelven a su hábitat natural",
+        "resumen": "El programa liberó 62 ejemplares jóvenes en el condado de San Mateo y prepara otra tanda de más de 130 para 2027 como parte de un plan para recuperar la especie.",
+        "url": "https://www.lanacion.com.ar/estados-unidos/california/por-primera-vez-en-california-decenas-de-serpientes-criadas-en-cautiverio-vuelven-a-su-habitat-nid24122026/",
+        "fecha": "2026-12-24T04:22:00-03:00"
       }
     ],
     "pagina12": [
       {
-        "titulo": "El año electoral complica la sanción del ARTI",
-        "resumen": "El acuerdo comercial con EE.UU. perjudica a todas las economías regionales. Los gobernadores aliados dudan en respaldarlo.",
-        "url": "https://www.pagina12.com.ar/2026/12/24/el-ano-electoral-complica-la-sancion-del-arti/",
-        "fecha": "2026-12-23T22:26:23-03:00"
+        "titulo": "Bullrich desafía a los Milei con su candidatura",
+        "resumen": "Otra vez lo hizo a través de un video. Se muestra llegando a la Rosada el próximo 10 de diciembre como una posible presidenta. En el gobierno ordenaron no responder.",
+        "url": "https://www.pagina12.com.ar/2026/12/24/bullrich-desafia-a-los-milei-con-su-candidatura-2/",
+        "fecha": "2026-12-24T00:01:00-03:00"
       },
       {
-        "titulo": "Las viejas excusas de Milei y los nuevos tropiezos",
-        "resumen": "En entrevista, el mandatario se empantanó al hablar de su rol en el caso $LIBRA, negó la represión, relativizó la recesión económica, se excusó en la guerra de Trump y defendió otra vez a Tatcher.",
-        "url": "https://www.pagina12.com.ar/2026/12/24/las-viejas-excusas-de-milei-y-los-nuevos-tropiezos/",
-        "fecha": "2026-12-23T21:45:00-03:00"
+        "titulo": "La pobreza subió al 36,2%, según un informe de la Universidad Di Tella",
+        "resumen": "A pesar del discurso del gobierno de Javier Milei, el relevamiento muestra el deterioro de la calidad de vida en sintonía con lo que había difundido la UCA.",
+        "url": "https://www.pagina12.com.ar/2026/12/24/la-pobreza-subio-al-362-segun-un-informe-de-la-universidad-di-tella/",
+        "fecha": "2026-12-24T00:01:00-03:00"
       },
       {
-        "titulo": "El reto de la unidad antimodelo",
+        "titulo": "Spagnuolo, otra vez a declarar",
         "resumen": "",
-        "url": "https://www.pagina12.com.ar/2026/12/23/el-reto-de-la-unidad-antimodelo/",
-        "fecha": "2026-12-23T20:43:16-03:00"
+        "url": "https://www.pagina12.com.ar/2026/12/24/spagnuolo-otra-vez-a-declarar/",
+        "fecha": "2026-12-24T00:01:00-03:00"
       },
       {
-        "titulo": "El tenso cruce entre Milei y Rosemblat por las acusaciones contra Lali Espósito",
-        "resumen": "En su primera entrevista con un medio opositor, el mandatario volvió a cuestionar a la cantante por su participación en festivales financiados por el Estado. Pedro Rosemblat defendió a su pareja y calificó de “canallada” el hostigamiento que sufrió desde 2023.",
-        "url": "https://www.pagina12.com.ar/2026/12/23/milei-acuso-a-lali-esposito-de-empleada-publica-y-dijo-que-lo-que-hace-no-es-arte/",
-        "fecha": "2026-12-23T19:57:39-03:00"
+        "titulo": "Empeoró la distribución del ingreso según Indec",
+        "resumen": "El deterioro de los indicadores distributivos se produce en un escenario de marcada disparidad en los ingresos laborales y una elevada incidencia de la informalidad.",
+        "url": "https://www.pagina12.com.ar/2026/12/23/empeoro-la-distribucion-del-ingreso-segun-indec/",
+        "fecha": "2026-12-24T00:01:00-03:00"
       },
       {
-        "titulo": "Qué economía se espera para 2027",
-        "resumen": "El economista Diego Coatz, estima que “con ayuda externa y el escenario global favorable, la economía mantiene este deterioro”.",
-        "url": "https://www.pagina12.com.ar/2026/12/23/que-economia-se-espera-para-2027/",
-        "fecha": "2026-12-23T19:43:36-03:00"
+        "titulo": "La otra “Vaca Muerta” que liquidó Milei",
+        "resumen": "Hubo una baja del 17 por ciento en el último bimestre. “Estamos frente a un deterioro generalizado. También se debilitó la predisposición a realizar ”inversiones importantes”.",
+        "url": "https://www.pagina12.com.ar/2026/12/23/la-otra-vaca-muerta-que-liquido-milei/",
+        "fecha": "2026-12-24T00:01:00-03:00"
       },
       {
-        "titulo": "Las frases más destacadas en la entrevista Milei-Rosemblat",
-        "resumen": "",
-        "url": "https://www.pagina12.com.ar/2026/12/23/las-frases-mas-destacadas-en-la-entrevista-milei-rosemblat/",
-        "fecha": "2026-12-23T17:42:29-03:00"
+        "titulo": "Qué es la Ley de Mercado de Carbono que aprobó el Senado",
+        "resumen": "Especialistas y organizaciones ambientalistas advierten que la ley debilita las metas climáticas nacionales, facilita el “greenwashing” y puede generar conflictos con comunidades locales e indígenas.",
+        "url": "https://www.pagina12.com.ar/2026/12/23/mercado-de-carbono-advierten-sobre-el-riesgo-de-greenwashing-del-sistema/",
+        "fecha": "2026-12-24T00:01:00-03:00"
       }
     ],
     "clarin": [
       {
-        "titulo": "El romántico mensaje de Lali Espósito a Pedro Rosemblat luego de que la defendiera ante Javier Milei",
-        "resumen": "El periodista visitó la Casa Rosada y cuestionó al Presidente por sus reiterados cruces con la cantante. En redes, la artista le manifestó su amor y le agradeció por el gesto que tuvo ante el mandatario.",
-        "url": "https://www.clarin.com/fama/reaccion-lali-esposito-luego-pedro-rosemblat-defendiera-frente-javier-milei_0_FeM22qo0qg.html",
-        "fecha": "2026-12-23T22:17:28-03:00"
+        "titulo": "Navidad 2026: cuánto se cobra por trabajar el 25 de diciembre",
+        "resumen": "Cómo se calcula el monto a cobrar quienes trabajen en Navidad, de acuerdo con la Ley de Contrato de Trabajo. Los empleados mensualizados y quienes cobran por hora tienen distintas formas de liquidación.",
+        "url": "https://www.clarin.com/informacion-general/navidad-2026-cobra-trabajar-25-diciembre_0_fU3fgTJVqy.html",
+        "fecha": "2026-12-24T07:00:07-03:00"
       },
       {
-        "titulo": "El \"operativo empatía\" de Milei y el incómodo final que no supo manejar Rosemblat",
-        "resumen": "Cuáles fueron las estrategias del Presidente y del dueño de Gelatina bajo la lente electoral. Por qué el libertario se mostró complaciente como nunca, en la primera entrevista concedida a alguien opositor.",
-        "url": "https://www.clarin.com/opinion/operativo-empatia-milei-incomodo-final-supo-manejar-rosemblat_0_o4fUflragM.html",
-        "fecha": "2026-12-23T22:08:11-03:00"
+        "titulo": "Grieta, batalla cultural y lenguaje violento: cómo Juan Manuel de Rosas construyó su poder, según Marcela Ternavasio",
+        "resumen": "Personaje de enorme riqueza, Juan Manuel de Rosas es el protagonista de esta retrato del siglo XIX magistralmente abordado por la historiadora Marcela Ternavasio.",
+        "url": "https://www.clarin.com/revista-n/grieta-batalla-cultural-lenguaje-violento-juan-manuel-rosas-construyo-poder-marcela-ternavasio_0_HPMmy9Redo.html",
+        "fecha": "2026-12-24T06:32:07-03:00"
       },
       {
-        "titulo": "Horóscopo de hoy, jueves 24 de diciembre: las predicciones para la salud, el amor y el dinero",
-        "resumen": "Conocé qué dice el horóscopo hoy para los signos del zodiaco en este día de la semana.",
-        "url": "https://www.clarin.com/astrologia/horoscopo-hoy-jueves-24-diciembre-predicciones-salud-amor-dinero_0_49CprRDDuz.html",
-        "fecha": "2026-12-23T22:05:14-03:00"
+        "titulo": "Lao-Tsé, filósofo chino, sobre la fortaleza interior: \"Quien conoce a los demás es sabio; quien se conoce a sí mismo es iluminado\"",
+        "resumen": "El capítulo 33 del Dao De Jing plantea que comprender a los demás es una forma de sabiduría, pero que el verdadero conocimiento comienza al mirar hacia el interior. También propone una reflexión sobre el poder, la satisfacción personal y la perseverancia.",
+        "url": "https://www.clarin.com/internacional/lao-tse-filosofo-chino-fortaleza-interior-conoce-sabio-conoce-mismo-iluminado_0_8cSbzqEQwY.html",
+        "fecha": "2026-12-24T06:30:07-03:00"
       },
       {
-        "titulo": "Navidad 2026: qué ritual hacer según tu signo del zodiaco para cerrar el año y atraer nuevas energías",
-        "resumen": "Doce rituales sencillos para hacer durante la Nochebuena. Cómo despedir el 2026 y prepararse para el año que comienza.",
-        "url": "https://www.clarin.com/astrologia/navidad-2026-ritual-hacer-signo-zodiaco-cerrar-ano-atraer-nuevas-energias_0_godkHBJhVg.html",
-        "fecha": "2026-12-23T22:01:58-03:00"
+        "titulo": "El escándalo de Madeleine Smith: un romance prohibido, cartas de amor comprometedoras y un juicio que pudo costarle la vida",
+        "resumen": "Madeleine Smith fue chantajeada por su amante tras comprometerse con otro hombre. La muerte de él por envenenamiento desató un escandaloso juicio en la Escocia victoriana.",
+        "url": "https://www.clarin.com/internacional/escandalo-madeleine-smith-romance-prohibido-cartas-amor-comprometedoras-juicio-pudo-costarle-vida_0_7L2Faf5kfh.html",
+        "fecha": "2026-12-24T06:16:07-03:00"
       },
       {
-        "titulo": "Horóscopo Piscis de hoy, 24 de diciembre de 2026: las predicciones para la salud, el amor y el dinero",
-        "resumen": "Enterate qué dice el horóscopo de hoy para los nacidos entre el 20 de febrero y el 20 de marzo en este día de la semana.",
-        "url": "https://www.clarin.com/astrologia/horoscopo-piscis-hoy-24-diciembre-2026-predicciones-salud-amor-dinero_0_Sulp1GuH3A.html",
-        "fecha": "2026-12-23T22:00:07-03:00"
+        "titulo": "Comenzaron a criar gallinas ante el aumento del precio de los huevos y encontraron una nueva fuente de ingresos: la historia de una familia que apostó su emprendimiento",
+        "resumen": "Lo que nació como un gesto familiar se convirtió en Las Tres Flores, un pequeño negocio en el condado de Santa Bárbara que produce hasta 85 huevos diarios.",
+        "url": "https://www.clarin.com/estados-unidos/comenzaron-criar-gallinas-aumento-precio-huevos-encontraron-nueva-fuente-ingresos-historia-familia-aposto-emprendimiento_0_ihDDbaCxog.html",
+        "fecha": "2026-12-24T06:14:07-03:00"
       },
       {
-        "titulo": "Horóscopo Capricornio de hoy, 24 de diciembre de 2026: las predicciones para la salud, el amor y el dinero",
-        "resumen": "Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de diciembre y el 20 de enero en este día de la semana.",
-        "url": "https://www.clarin.com/astrologia/horoscopo-capricornio-hoy-24-diciembre-2026-predicciones-salud-amor-dinero_0_GzlmmWvgPE.html",
-        "fecha": "2026-12-23T22:00:06-03:00"
+        "titulo": "Clarín recorrió la magnífica Colección Gelman en España: 18 obras de Frida Kahlo y otros grandes maestros",
+        "resumen": "Frida Kahlo, Diego Rivera y María Izquierdo son algunas de las figuras centrales de la Colección Gelman. Las 160 obras que reunieron Natasha y Jacques Gelman se exhiben en el Faro Santander. El préstamo generó polémica en ese país y obligó a intervenir a la presidenta Claudia Sheinbaum.",
+        "url": "https://www.clarin.com/cultura/clarin-recorrio-magnifica-coleccion-gelman-espana-18-obras-frida-kahlo-grandes-maestros_0_L761N8OgmM.html",
+        "fecha": "2026-12-24T06:10:07-03:00"
       },
       {
-        "titulo": "Horóscopo Acuario de hoy, 24 de diciembre de 2026: las predicciones para la salud, el amor y el dinero",
-        "resumen": "Enterate qué dice el horóscopo de hoy para los nacidos entre el 21 de enero y el 19 de febrero en este día de la semana.",
-        "url": "https://www.clarin.com/astrologia/horoscopo-acuario-hoy-24-diciembre-2026-predicciones-salud-amor-dinero_0_3eC1s1QPON.html",
-        "fecha": "2026-12-23T22:00:06-03:00"
+        "titulo": "Charles Dickens, el escritor que convirtió la Navidad en una celebración de la solidaridad",
+        "resumen": "La historia de Ebenezer Scrooge es apenas una parte del universo navideño de Charles Dickens, uno de los escritores fundamentales de la literatura inglesa. Entre 1843 y 1848 publicó cinco libros que cuestionan la avaricia, la indiferencia social y la pobreza, y reivindican la empatía y los vínculos humanos. Con ediciones para todos los gustos y pre",
+        "url": "https://www.clarin.com/cultura/charles-dickens-escritor-convirtio-navidad-celebracion-solidaridad_0_K9gGNpirDM.html",
+        "fecha": "2026-12-24T06:10:06-03:00"
       },
       {
-        "titulo": "Horóscopo Escorpio de hoy, 24 de diciembre de 2026: las predicciones para la salud, el amor y el dinero",
-        "resumen": "Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de octubre y el 22 de noviembre en este día de la semana.",
-        "url": "https://www.clarin.com/astrologia/horoscopo-escorpio-hoy-24-diciembre-2026-predicciones-salud-amor-dinero_0_qcjNwit2hp.html",
-        "fecha": "2026-12-23T22:00:05-03:00"
+        "titulo": "\"Habitação\": la palabra del año en Portugal, elegida en medio de la crisis de la vivienda",
+        "resumen": "La palabra «Habitação» obtuvo el 33,5% de los votos en una convocatoria organizada por la editorial Porto Editora. La elección se produjo en un año atravesado por las protestas contra el encarecimiento de las casas y los alquileres.",
+        "url": "https://www.clarin.com/cultura/habitacao-palabra-ano-portugal-elegida-medio-crisis-vivienda_0_peM6DweCTl.html",
+        "fecha": "2026-12-24T06:06:06-03:00"
       },
       {
-        "titulo": "Horóscopo Sagitario de hoy, 24 de diciembre de 2026: las predicciones para la salud, el amor y el dinero",
-        "resumen": "Enterate qué dice el horóscopo de hoy para los nacidos entre el 23 de noviembre y el 22 de diciembre en este día de la semana.",
-        "url": "https://www.clarin.com/astrologia/horoscopo-sagitario-hoy-24-diciembre-2026-predicciones-salud-amor-dinero_0_kTAFW6OE9H.html",
-        "fecha": "2026-12-23T22:00:05-03:00"
+        "titulo": "Tienen que estar felices",
+        "resumen": "",
+        "url": "https://www.clarin.com/opinion/felices_0_F3X6sGxqh5.html",
+        "fecha": "2026-12-24T06:04:06-03:00"
       },
       {
-        "titulo": "Horóscopo Libra de hoy, 24 de diciembre de 2026: las predicciones para la salud, el amor y el dinero",
-        "resumen": "Enterate qué dice el horóscopo de hoy para los nacidos entre el 24 de septiembre y el 23 de octubre en este día de la semana.",
-        "url": "https://www.clarin.com/astrologia/horoscopo-libra-hoy-24-diciembre-2026-predicciones-salud-amor-dinero_0_mXrfBr7Xpu.html",
-        "fecha": "2026-12-23T22:00:04-03:00"
+        "titulo": "Con \"El Javo\", \"La jefa\" y \"Toto\": lanzaron un videojuego donde los políticos deben resolver la grieta con sus superpoderes",
+        "resumen": "Argentina Stream Fighter se llama el videojuego donde 24 políticos argentinos fueron personificados como luchadores. Desde los superpoderes de los personajes hasta la música y los escenarios, todo está inspirado en los memes y la cultura popular argentina.",
+        "url": "https://www.clarin.com/politica/javo-jefa-toto-lanzaron-videojuego-politicos-deben-resolver-grieta-superpoderes_0_qRWNsto4Fs.html",
+        "fecha": "2026-12-24T06:04:06-03:00"
       }
     ],
     "eldestape": [
       {
-        "titulo": "\"Me interioricé\": el argumento de Milei para defender su cambio de discurso sobre Malvinas",
-        "resumen": "\"Me interioricé\": el argumento de Milei para defender su cambio de discurso sobre Malvinas El Destape",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRnJ6dFdNOHpTRWE1bUJ5TlZGUkNWY0sxalhJTXdWT2VydUNqakRnSlhhaFBEUWNNZGpkSmxuT3k3Z2FwRm1BRVRkdFJZU05mYS1McWVCQzlKR0JSQ255UXJDTEl4S2g3eUJ6WDFoaVBpYm56c2xNdFVEazhYVXpGUUg0VUlRNE1KaVJSUzdtRG1qaHItal9nSkFvVklDSTBWLUUydkw0TWRUREpPVXVXcjAtMmc2ZUsx0gHMAUFVX3lxTE42cXNvY2hHbHRXMGgyQUZ2REV0Mlc1UTZ5OEdRUUc3eXVfYmdkTEFmOWVhQm9vTEJHeWt5bVREMEhrNVRVSHQ4cl9PRUs5RVpTSlRlaXBVaDdlamk0Q3ZpckRoVjNoY0ZzT0FTdmMwVWJVa2tuMnltNjhnU29xaGpmSFFacjBNbkhnZVAzeTJIWVl6QzhtZzQwRHZuUDBhTXJCMmN1YU9naVBXbXh4TlZ2MmgwM1F5cGRrYy00ZVRXLU1fN2xoM0Ffc0M0ag?oc=5",
-        "fecha": "2026-12-23T21:53:45-03:00"
+        "titulo": "\"Peróndor\", el pueblo que Milei armó con inteligencia artificial",
+        "resumen": "\"Peróndor\", el pueblo que Milei armó con inteligencia artificial El Destape",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa2FQTEZ5bTZqZ3UyMS1PU3VFbHl5ZUZfXy1CWWt2RTNNamczRWRlZzhDX1p6cFl2QU1GVEc0dkRpSTJQWjAxa3pLU0VjeklhamZmVVptUEU1dmRabDA2em9GcTJybTdwZnZCdDRURldTem5RN1c3YzBJVTFER1ltaXV6UjM1ZkJ0ckV2NmlFSV9iUVNxYmthaVdDZkYycjlUYW5XQm55aXJtRFY3b1dUcF9kZ1Q?oc=5",
+        "fecha": "2026-12-24T02:30:14-03:00"
       },
       {
-        "titulo": "Cuánta gente vio la entrevista de Javier Milei con Pedro Rosemblat en vivo",
-        "resumen": "Cuánta gente vio la entrevista de Javier Milei con Pedro Rosemblat en vivo El Destape",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR2dDdnNvNjYwdEtZNmcxZEYtRVI0UmJDTGd2WXlvY2JEWFdmUGRrY0tObm13TXcwWGhJcHZwRFJ6b05DZFdTRGVpT3ZmeDJnaGxONE94TU56bWZmVWRGTThpTUVsaWlaU1c0b1ZMV3dxZGpGN2Q5LXZRbW44Z1dFajRLNms2VEI1c0RUXzVnSFp5WmppRUMtTzFIR3JmdTJjN3BYTVRIMDBzT0RJVG9aYVAzd2PSAcgBQVVfeXFMT2RyUHZhUlJMV2dEaG5vdzNseDhVYjBIc2tIUlhHVzJOaEwtYktJNWNHMGZ6ZWduVUF0RExXa0ptbEctdWxLZC1aalZSWVV6Y3IwOUVEMFp3RDIxRzdPSkxXcGNENEVGYl9CY0hzLW1HTkVwZmRCZWZUQzhPcEFVRWdjQ0NnTlVPRFIxMUZCQ1BIOVEydTZJeWZjR0FrSjFuMUNSWjZRbGc0ZEZyaHNoTDNRSnJEUmF3LWdkMXRlM0pOdTBZUkIxMFo?oc=5",
-        "fecha": "2026-12-23T21:53:45-03:00"
-      },
-      {
-        "titulo": "Caputo y Bausili bajo la lupa: el BCRA vuelve a violar la Carta Orgánica y le compra deuda primaria al Gobierno",
-        "resumen": "Caputo y Bausili bajo la lupa: el BCRA vuelve a violar la Carta Orgánica y le compra deuda primaria al Gobierno El Destape",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWWVyR1lLMGxBOEkyMjI2d3Z6UVFGdFI0ZzI1em1VWFREelNtRmwtam5iNncyTTJrSkh3WFM1SlB5TmhzYWk0VDFLci1tTnYxR2lpa0JwZm5OamhyR211SEdEaHZ3cjRfb3AtbUJSRU0zR0JpSml4Z25jVzJvY2tfbXM4WndxR0ptb3pyalk4ME5uT016cE12UDlWRjJqV1ZySTdiWUlseEV3emZfQ1ZFdDRDNHZsc0ZPSGdHOEFYNDYtZ2w5VU80clk1NFdjRXN5RVQ3SXdfONIB6wFBVV95cUxNcUxwQVZEeXJNMkNWSGRHcVpEdGs3aWxkQXl0NGdBUVFzVER1ZXAwUDd2eU9YaU1tc1o5LXp6NG9udUJmSHFBcUJNdXdOVGlGSHM2NVdkaU4zWjdTYTBqSW1IU3J4UlVOa0I2WFVYc09ta3BhQTlRRlpjV1A3Z0dDenlwUVlKOFl5WHNnZjRvVnZUUTluQnNUMEY2MUV2UEY3dGREblJHUjRlbFJib2ZMUWlEWU85NjlUa0tsMFRsMW9sYTc1WVgxa1RCVXJBbHNvdzBxa0J3VDY3UC1vc2RxZ1dPWlJiOXFlYjQ4?oc=5",
-        "fecha": "2026-12-23T21:07:21-03:00"
-      },
-      {
-        "titulo": "Clima en Nochebuena: qué dice el pronóstico del tiempo sobre las zonas con alerta por tormentas",
-        "resumen": "Clima en Nochebuena: qué dice el pronóstico del tiempo sobre las zonas con alerta por tormentas El Destape",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPazJSYTFXa2hzU0pDaHVPNmlTX3BWbl9pZFRXYTF2dV9MbDZ6QjN6cEp0Qjc1cGo0ak9KZ1B2RG9SRzVTYjdRNXlZNE9pa1dVWHZ0dXpFUXE1XzNUMXlQXzlQeEpQUnExTFZLVXJ4VHhBNG56d3Zral93WVltSTdZUWNMbGRzMkR4MUpCcjdVd19lNWV1OV9zbFF6RmZxUDR2eHNkWW90cUdQZ2F6Qkpja2xnRE1qUdIBygFBVV95cUxQV1lEU0lybDRSTE1nTlByLXdyZHJPenlLZ1VCcmQ1V05XZV9Bek5pR0RUVURGV3FZcGlVU0Y3UVoyQ1dyZUhfQUsyallQeC12bjBiZVBiLXVYU21MN2ZzVTZ6dWVkazMzdHpuZnBERmdYM0F4MFVyNU05VmlBdWNjUVczQjhzdGtuU0RoWnJtR2NTVG1aaE9WcVJUdjNObUUzdEtnQXUzWi1rSlJydEFjRkFuSFVBMTMyVk5VdWFJNDRvNElrVlM5MG93?oc=5",
-        "fecha": "2026-12-23T21:05:58-03:00"
-      },
-      {
-        "titulo": "El detrás del \"vale cuatro\" de Bullrich: cómo jugó el truco en redes, la interna libertaria y su proyección 2027",
-        "resumen": "El detrás del \"vale cuatro\" de Bullrich: cómo jugó el truco en redes, la interna libertaria y su proyección 2027 El Destape",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQjdad1I1UEhLYVl5azROYklKVmFCZHJ4NEtMb3FsTnVabjdXdmM2OUxFOC11dHM4eng5RzF1UEl0a19YZ0Y3MUpVSmIyNlZTU2oycmhkWHp4MGhqX0pYTzRiZGI3dXlhbXZTTWhERjV5VjB0c0xVNjhabzlPbnhEeWI0YjI2cld0dXVzZ0NnZkFONHNIU3JTZ1ZOUWtaMzZNQm95Q2JwS05waDZXVFFfN0ZGQzdkbk9NWHBSanBNckZZdjVTSDhZbmxYaDHSAeABQVVfeXFMTWY1VGdhcVZxXy1lVTVKelMyMzVaLVNSTGhSLUEzcFZHQUM1UWFrZlp5ZHFHQndHblh5aTNhblNRaElhRXhIckZPalFSbVM0OEdFQ3NRUklleDJ6Ukh2bVZkSlYtRUdhZ0hlRVJmdTJzcGdPcjZla1dEdHJsbnB6Z1hPellJelJreV9pX091SkQyeGk1dlFLVFM1UVU5QjdxaVpxelA5NWg4ZUlZbWdRN01WYWtORlhaekdUOU04Q200NjFLM3I2OHVLV1hSS3VoWnZ3dy1XejdQZFZucWh3bUw?oc=5",
-        "fecha": "2026-12-23T21:02:01-03:00"
-      },
-      {
-        "titulo": "Movimiento en el Turismo Carretera: Nicolás Trosset confirmó su desvinculación del equipo Savino Sport",
-        "resumen": "Movimiento en el Turismo Carretera: Nicolás Trosset confirmó su desvinculación del equipo Savino Sport El Destape",
-        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTTVEckhxSXdHZVFUUm5BNlZiVDROblc3aENTZ1g0THprZ3RMQ2hLZzRqQ0FZeFlJTG0zYXFwUEFUcldkZnBUSzNxTi01QUdzdm9yVTFLcHh2QjlPRnh1WHpFTDNNeTJ5eTFQYW95UWlINUpNOVB0R2x5SHdfUFliZDZPZFdTWHB2akc0ZHBjVk5xdm00RXRHbGNBaGt1X2FidXFueFVGa0xHeGV3R0tlQXVrNE9qdmZUNEl4YkxqYmw1RzlwTDNXRUU5Qnc5QUFHTEF0ZjJrVy1RYXVRMzVKQjBqNXHSAfgBQVVfeXFMTW95dkJWd2ZvcC1jU0JIUXpLN1prWi1UVEI0UUotUXU1cU01V3hTYldiOVN6Uzd5NTJCa2pQM18zYmxYeHNxODVjYWNudC1hb25DZE5wV2gzT3EzV0tkMFJMUVZPa19ZZkI0RmgtZkx6SEl5NUVTakZkdDZuOThYX01PZmF1ZEdpY3JYUzVxa29RSnJsRHZ2bVhJbkJJLVhzOVVtbVlpOElhbXFObzA2Um9LdlFuc2hZdEtWZnhtY0xXTG5DaVd6Z0k1U1dnWWVHaW9wRzF3Vm44T3o3OWtCYjZZNG9JU3lrWmxTZjVrbl8wT0JUaE1FSk8?oc=5",
-        "fecha": "2026-12-23T20:59:32-03:00"
-      },
-      {
-        "titulo": "Uñas para Año Nuevo 2027: azul hielo, cereza oscuro y efecto nácar para empezar el verano con color",
-        "resumen": "Uñas para Año Nuevo 2027: azul hielo, cereza oscuro y efecto nácar para empezar el verano con color El Destape",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS1N6ZjAzQ3cwQnhCTlZ5TXNDRFc2MmpqOXVnSkhDLUJjY3hkUUo5VVNNVXA1SlNxQ2JtYVJhelNZbFV1NUN5SFZTbnNwQUlTX2VqWHY1M0gtQ3hhWWpxcDlqeC03MEpqZUU0V2F1a3BaRFRZY2VZLWl0NXdNelhBNDJ3RFZDY0lPTVJfTlF3bS1VczV4TTZuMUlabWE0bmgwNE5BMVZmcHRIMmNrOE5lRTlLSnNlREpHRURId3Z30gHSAUFVX3lxTE15MENDWW8ySkNZeWxwT0VUNWhoVU9PRGFxVGZpRF9ydXRLRlFWeG02dDQ3Zmg5cGg4cVByT1c2WnZhZjNJbkJDLXdqUTdUWUduQmpxaW5vOExvWFU2M2l1aVVzOHoteXVmNmhLaXB1cnJOdEU2VUwyS01SWElfS3M3bWd6cHg1Z05FYjJrMUxUSnJtM1NaLUF5WWhCQmNWdk1MYmFCalMwTUxkUEcxeTViWnRwX2VmZ2dfOWhUTUcxdEJxYzhsa3pRb3Z6cUhoWkpudw?oc=5",
-        "fecha": "2026-12-23T20:59:32-03:00"
-      },
-      {
-        "titulo": "Presión máxima en la Fórmula 1: los pilotos que necesitan resultados en 2027 para asegurar su renovación en 2028",
-        "resumen": "Presión máxima en la Fórmula 1: los pilotos que necesitan resultados en 2027 para asegurar su renovación en 2028 El Destape",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUTVNYlZ4WG1qYWxsdDl4SVhqS194bG02Yk9GUnJMRkNEN3FxbTNwRE1YVWZ2eTBZOXo0bnBZSFM2VkpZNDdmdTI1X2hCYWs2Wjdyd09ERFpqTzM3LVNYNThCMTR3Sl81X1N4bFVoZGxIZFp2SG5HS2hzUkFJMkJXZlkwMXk4THZ5ZUtkMjBJQTdXT1VzOTlhc3pYdnE1SVRsSGY4WE5TT1BBZFN1WHpwcG15bFJQdTM0SDBsZEV5dU5rRUdaeFFkamt1aEc1c3hhei1JT3lObnRVU3lmVXfSAfIBQVVfeXFMT21IcUgybV9sUVFrVWQyVEx5UVJxdWpGeUVRQzlQd2Z0aG1Eclo4UVJrb1ItOW1IQXlnTEY5M3hEbW9Lb0Z5YWV3MF9CbkMyQy04T3JBcGlsVGNId3o0NnYtNmJmM1o3TmF5dTFPeVhpbC0yWUFpQVo0N0Q3d1RHOTAtdjc4UHVJeGdqV3M3elB5eXhMbFVtQURxSmpjM09KRjc4MzZIZzI0bFpGQkZzVzZqOUFnTVZWMVItTG11Y3hfQy01ZG9ibk16bnM2cW1tSW5xWXlmQzNadHIxczR6bm9KYjZjQVlVNWpSc05ERVMtZmc?oc=5",
-        "fecha": "2026-12-23T20:59:32-03:00"
-      },
-      {
-        "titulo": "Rosemblat habló con El Destape, tras su entrevista con Milei: qué dijo",
-        "resumen": "Rosemblat habló con El Destape, tras su entrevista con Milei: qué dijo El Destape",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYzJxTUZEdmVUS2hpLU5ybXdIallhcERhWVh5TFRIelRLTnk2eHlQUFhLaTZteGtqTTBkVEhqSkJ5N3dKZVVYRHlHN3lRSTF1YTVUZjFqaHctTWdWb0UwSmtDdUxta25ib0RhQlJoemplY1NVWnJtTjlYNkt3R2JvLWNyZGh2SFZNcEhwZjdScWk5N2VWVG84eTZCUnEwa0HSAbMBQVVfeXFMUFV2bnczYkoyQW5MSk5HTjZ2bm5lZ1QydTN0T0JXMzN6OXdJaFptQ2dXUnlqdjhJMjl1TllmR3ZCQ2l4MjlrU2RUMmh1c0JURnUwMVV0RlE2NWN5eU94LUJsaG9UR3ZCbXpVcTVvaWtYUkY0VDdwVUdnOGFFVG5EdnNKUnFVRXVtaG1PY3c4aWlzaUg5MVdKanVrT3pTR1lNQzV3dXBnS0lUM1dsbWRuT09Ganc?oc=5",
-        "fecha": "2026-12-23T20:35:31-03:00"
-      },
-      {
-        "titulo": "Huawei presentó celulares y relojes inteligentes en Buenos Aires",
-        "resumen": "Huawei presentó celulares y relojes inteligentes en Buenos Aires El Destape",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORzMwM1gtNERTak1QRkV4OVpaSldoc1hmZVJ3WWo4ekl0MFZOcHlSQktEYmxZMEZoYnJtelZITUlPT2sxZlZBUE16ZnZwOUNHREdqUjZ5WjNBVkF1MXM1bTNodlhGVmt3dWc4bTM0dWdza3hWR0M1cnlBOUIxampjZzdUX3U0T3hqVHllSGxiNkNVaTA1WHdhZC11bHdYbDZ2STlSNVhGLUNqOXlmSjBWQ0JvX2U?oc=5",
-        "fecha": "2026-12-23T20:15:24-03:00"
-      },
-      {
-        "titulo": "Navidad gasolera: pollo, huevos y recetas económicas para la mesa familiar",
-        "resumen": "Navidad gasolera: pollo, huevos y recetas económicas para la mesa familiar El Destape",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSDNvNFl0LWhiOGxET2tja3ZzT01kN3J6R1JEYUVzRktTbzM3OEh5WTFURmplcEhoeEF4SkxKMnd5MXlNN1pPZFNObDNrTHdHVUtBRVM2VmxlWnc2MFpnMWtwTzNLUHNyR194d1RGRU0xR3FNUkoxNk50aWVDdEVkTE9qTDc0akpDMUR1Zk5xMmNBY21xaTZqVXlpZGlOa2FnOUJZMlo3bUF3YUh3Y0piazRDTngzQdIBygFBVV95cUxNSGhKMmNpQ21McFROc3Y4OUxxVEVTWE1zQmx0b0JxblBIX0hiSnIzTGxVYkhUbkFUaHdwVjc3NUt4dFFQNXR4TURjOUNpcEFrNmxjZmdmMUliUDJ5MEJxZzBIb1pSZ0FwZTJtdTc1ajZYc3FaczhqWWxyU1lvV1l2V2RYUEo5emFfVmZXOUdiRVNhWnN0Z2c0UGxTWmVDSVJoak1JUGFtR1NUcmdPTlpmOF9HZmJBVThZZFVjeFZ2cTJ1d2otLUQzQzhB?oc=5",
-        "fecha": "2026-12-23T20:04:54-03:00"
-      },
-      {
-        "titulo": "A Milei le preguntaron por la Patria y respondió con Estados Unidos y una canción de timba",
-        "resumen": "A Milei le preguntaron por la Patria y respondió con Estados Unidos y una canción de timba El Destape",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaDZ4MGZFV1pfbnQzVU1GWEVHVjhmeXpwVEtMcGhDMVZDcGVHTnZleEdhVXFHQlVVYnR2aF84a01SMVJHaW9rVE5iM214aXd1MmI1REZ4TC1yUkpGT1E4Ri02dGloaTgzT2s0NG56N0JVaDM3MWxqVHoyU0tiUkVUTWxpcEJyR2FjcGR2aXNFMEpkSGllRlZJbVh2VXgtV1F10gG0AUFVX3lxTE14a214S2xMdkIyT05qVzM0U3JZdXV2QTlrcUN6V0F3SjFONl84NjRKazduUHNYWXQtMzhQRmxXcjdDWWtnbF9lLVdXSklWYkxzRmMwczBNbnRZeHJySk80cXZSSENOcmhxck5KRkZudnFJelZXV0xveVVLQlZpTXNDM3BCNVlNWkNnUkU4ZjBwZ1RUVG40ZlBfdmZOdWQycnhKdmJZZ05YWmtNZlh4VTlYVjJjSw?oc=5",
-        "fecha": "2026-12-23T19:52:51-03:00"
-      },
-      {
-        "titulo": "¿Qué dejó el mano a mano de Milei con Rosemblat entre cifras falsas, $LIBRA y tensión final?",
-        "resumen": "¿Qué dejó el mano a mano de Milei con Rosemblat entre cifras falsas, $LIBRA y tensión final? El Destape",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcGdPREJpaUE2V200OC1SWnpYR0JRTmRTdUFvcEpRN1BtazZFTTVXT3FsT1FGT0V3R09MLVRtWkUwWEh1NHpUaTRrOEVjcjVZYjMxekIwSHdjTjJIR091VjV0MlZMTHpxSDY5UlFodmZCRUdmNnBhMmpYY2RCTWVhVnBjUVFUdE5pTWlTVm93UmwtdThGUnQ5aWRPcGxad0xJa3AwcTB6S0d0SVZFOFZTSjYyeVMzVloy0gHMAUFVX3lxTE9rd0p6MGR1bFpMbFRHVVlydG1GZEdNdFg3TGVWYnItVE1aR09jM2tJWnRVeWFtYVEwdXhFRFJLUXhyczlTdzJCR0Z4aFZ1b3R6eDA3S2tYREFiVVhRYlNZazNYdWVpdm5UbkdxazlFczB3MTNmcHNvaURBcTZZb1p6VG44MmJtdU13cHVEVzF3ZUppclVvYi1zNXpSSDFZNllELW9zRTBsMWxZa0REUDdVWDRWOW9XN1locThKdEdpWV96RW1fTlBtM2pGLQ?oc=5",
-        "fecha": "2026-12-23T19:50:08-03:00"
-      },
-      {
-        "titulo": "Reforma laboral de Milei: se perdieron 70.400 empleos y cerraron 8.425 empresas desde marzo",
-        "resumen": "Reforma laboral de Milei: se perdieron 70.400 empleos y cerraron 8.425 empresas desde marzo El Destape",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRDRpVlZqSWhKWWtpaXhma2MxS2MzRVRqNDQ0VFo1Y0luZ2xRaWtwZHJ0V3phV3JRYzVNMEdQa2laXzhlZy1fX2hnblN5QUozalRQOFg3X2F2R3R5RU4wb3RlY0k0TVUzLTJQcllaOEo1a3pfTUtlY0RKUnkyNFk0VzVWSWJ5dTFkc2FveUwxbWVRT0ZtY2Jqd0JHZ3ZHRjlzYjlLdnRBZ0xSUTRvYmJVVmVmUl9oUUh4TGfSAc4BQVVfeXFMTWJmQ1NON3FBS0ZGNlYwTy1qRjBwX2pvazh0YjJaWXFFemtMckhNSThwODMwQVdRN1dxak50bXgwdmYxRWtVcVhMZUFpYkdKNlJZYTVPdVdEOWtlajNJbEtjdUZPb1p1VmQyck1HQUp6N0NEcWJTWjViOHpfamluR295cjdDQ25oWE1OXzF1ZWtfaktraG1RR2FsVGlEazFHTkNXRzZRMHhveXlEb052bUptN284aXZ3Q3d6eVUxeHg1YkhMUE82QW5PTGZ0RWc?oc=5",
-        "fecha": "2026-12-23T19:44:50-03:00"
-      },
-      {
-        "titulo": "Quién es la nueva secretaria de la ONU Catherine Pollard",
-        "resumen": "Quién es la nueva secretaria de la ONU Catherine Pollard El Destape",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd1UzdXFNa3VDc19hUV8tNGRZRmZsaDZQMVp2NkFNQ2F0OXhFQlJudFc3dlRCQkEyZG0tUHVvWERkZTJTdEQ0NFhEUmRWYnJ4YkJSQWp2V1hlcWNfeDNWZWtJRzBuNndpTTRNTXBpUkN3WXlDcDZNN2VHekpLcTRMYmhKcEFvVVRtalVralFpQWZHekluakVaOTdUb3QySW1DcDF1cm9ndnZxcXlCdFdETF9hONIBxwFBVV95cUxQTzVxUjlTWVBiYjlCdDlZaVdIS1ZZdTBxY2I4WjNvYUtEZ1lac21FNko0NnpnRy0zTkxzcVZ4YktVRzVlT05wcHl5emlGd28xakdVRWVrdGxTVHRhMGFFLVYzSmd5bDI5Q1hHT1FSMTUwNG03SVBWdUowYkxoa2FyYS1McXZqRm9mbVNNZEJ4WGUtWWJ4UWRQenpDQUpqR0ozM0dmVzhGb2dmZmNRbDFnMWZOV3Jzc3FKSzNqOXZ3VjB6eUhXQ0hB?oc=5",
-        "fecha": "2026-12-23T19:41:15-03:00"
-      },
-      {
-        "titulo": "Marko Silva prepara su nueva etapa musical: las canciones con las que comenzará 2027",
-        "resumen": "Marko Silva prepara su nueva etapa musical: las canciones con las que comenzará 2027 El Destape",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMnlJUks4SE1jeGg1SHZmUmt0ZUVzQlhuYWJtSjdTUXg4bzNoSE1hbVVvTTZYUTU3VHl4MF93Z2pCZWlGWXBNQ3hrZHdzcmVYMDhkdl9xOUNyRW05bmlMcnZGei0xWHNvVXNWb0R6QWt6V0Y4b0h0UlZOWGJ4QnA1aDlhYVhLOHNCYlR2QXQyOXJHanB6ZlR4WXlOUTl1S0lSYkdPUEpmbVB6Qlc2R1RuT2ZHWFVzODg?oc=5",
-        "fecha": "2026-12-23T19:37:06-03:00"
-      },
-      {
-        "titulo": "El informe que expone el balance de Milei: qué advirtió Amnistía Internacional sobre los últimos tres años en la Argentina",
-        "resumen": "El informe que expone el balance de Milei: qué advirtió Amnistía Internacional sobre los últimos tres años en la Argentina El Destape",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRmRxeEl1Z09GWm5RMzV1cURZSUVVMC1jR3oxN1Boa0ItQ29mektmUUs2cE53blJqeURyUWVOYk03dWdJWXpCRGZtUW5IWUZ5TGF1SjlpWUUxY3dRTzZhRGd2V1M2VlBibFNDTTNQU2JoQ1JpSHdWQXVCTWF4bmlMVmZ3Wk9lTTZka245VXFaaUdocmU0WlltTjVkcDgycVE0RDBra0t0UUZUbk5CVEpRZ2FKd0hKSzdMZG9pdlRsTEdlQnRnbW43czQwengwQ3lZakE4ZE5oN3rSAewBQVVfeXFMT0dVU3ZNX1hDeHNmRFNxYUhnWklqX1MtdWRMdWdjbjBYM0oxLTFIWk00WWNTbUltRDFLWWcxaWpsdEYyLWZ6WVVEekNMOVphYmwyejVWNzk5YWNRTGt1RW1NTEdJZDdVQUl1N1lTbk9kNk0yc3U0eG00XzNzU3pZT1pJLU5XYklzWlU4UnQ2MS1makpISHh0TklFLVFTSnFQMll3SGNXb2N3QVNGamQ4ZlJwWmtyYjd1VVFUNUk5blFCUUVybzBvRVNOX0ZBdFR6ZDIzUVFCZnpPM3RPYjlVYzNuMU5hdDBHNm02Sy0?oc=5",
-        "fecha": "2026-12-23T19:23:12-03:00"
-      },
-      {
-        "titulo": "Descuentos y cuotas sin interés: las ofertas de Lenovo para renovar dispositivos en Navidad",
-        "resumen": "Descuentos y cuotas sin interés: las ofertas de Lenovo para renovar dispositivos en Navidad El Destape",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVWtLSVYzdWJPZU5vQXl3ejN3X1VDVU50cVU1NUtrSkdPOC1meGkzeThxQUtzNHhhNHFrVnJJUWVPX1JDVGNPSXB3VEN2eVBEWU02emJsNmQyWFJqTGN3Y2cwTjdmQUViNXpBYmxKanJOU2pIZm5YQXdEQWtWRUlHSVp4cDl6QVdaZEYzbGVVNWFnZHlpZlNFWUZMVlN0clYzODRQZXBZOTNrUDhBdnViQjJaaW80SDB6SElXSEFOZ1hrUdIB1gFBVV95cUxPVmFHcFF5U1NhcTFfakZiQzBUR0p0RmNXakJEN05pRGlKVHBhaFI1NUJ0WlpTaVJpT3pEeUdsNEF2LS1PWE1GelYzcDJVUkxrdGExcFpSYlVXcUxKYlZ5eGNRVlNaY2Y0ZXJTZHJrMEZRZDA1eURPMnF2LWR4dTQ3VVUwWE9DTVNGQWJFWG1zU24zUEFGTXBLWHU5Ql94aUtmMGQwM21SQnpGaVFMWk5uaVhjTEs0MGtWd205aWJXcWJGQlB2Z1p4VllNWDk0cW9iX3ZXdWN3?oc=5",
-        "fecha": "2026-12-23T19:23:12-03:00"
-      },
-      {
-        "titulo": "El Congreso baja la persiana: el cierre tenso que dejó proyectos clave en el aire",
-        "resumen": "El Congreso baja la persiana: el cierre tenso que dejó proyectos clave en el aire El Destape",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVHZxcER1QmoyWXYzY2puVDBRdXoyanFHUG1sY0NnSGRmU2loeUV2cWUtTjhtV2RkNGNtdW9CNHI4T2g3Sm5tcFRpTlpCWXVyZ3JWQWpUOG5ndkFjUjhnMjZUMWNUYzYzMnZNcFoxVVZESDFCUy1nS3RVeDl5VzBVbVdmWWpaa2M5dDBPLUdDRDZWWWhBRkNLTUVrUWktN0llSEJPNnNxZU9id3VLMFNRY1lSS03SAcgBQVVfeXFMTnNjVnRXNDg4am10QmZIZzNjR19xWWpadnoxcEc2Z3F3NEZJWW91ekxQM0lDdTVGV3BLQWhXQzlfZGZtSHgwV3kyYk5rdWFMY3BmUTNoeF9PSmZwT0xvMHdJV0tmbjNBSjJOYnZjVENGb09kVjVlenBUNnVLUk1yTjY3aWVGZzM3MGYzTzRNM1NGaVZwUzhMZWRXOVdzZW5rSkxOUi1LVUNvUFl1azlPNXA4S2lCWnlKQW5VaWxlNHBlTFJCSFEtalQ?oc=5",
-        "fecha": "2026-12-23T19:20:52-03:00"
-      },
-      {
-        "titulo": "Filtraron cuánto dinero gastó la China Suárez en regalos de Navidad: la cifra que reveló Naiara Vecchio",
-        "resumen": "Filtraron cuánto dinero gastó la China Suárez en regalos de Navidad: la cifra que reveló Naiara Vecchio El Destape",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdGdzR1g0MWpzZGh1YzNTNk4xWnhTNzVidmRnWTNDZVN5R2Z3Vm5GblZMRV9Ia1d2dWRFZ0FvX3lVdjk2T04xRzBCMDJEbXpxRWttanBrWVE0eUFrcmdJOVFYb00tYnZFQmpNQldGaTVSVmVVNzVsY2NnRlhoMWcwdERpSzI4RzVQYzNCRURyRGpiMUdfVGZWcTB6aWdQdVltanFLdXk0RUxkUmFUZUpWV3NjUlc5UVBReFBkT0lmLVRIN2pjb2tTZXRUNE56N05zdjhtSDNIaWgzNlHSAe8BQVVfeXFMTUxFZF93TmhvRWhMNlRsS1RJeXhpVGZYM0tHQlJjNkNScUVXU2FQWWdfTVItSUljSEdpZnpFUjBYY3R3Z1JCdmFVbmUtcDhFSGxIWnRJVzVma2o1OWRQckNieWJMNFF5NVE0MG16RzR5bzF1LTVNS1lCMGJITTJsVllQVk1DclViVFRJakdQR1o4dmZmcEp6YjUwZWZsWHZMQ3c1R1JFcjFvWjRxaVlPcUR5dnhyY1JHd1BrR0FFd2djVE5KM1VSY0FTTWRxTnNkaGFjam5ZODBfZHZZbXpsNk9JX0lvdkh6TVI0Y1lrZ1k?oc=5",
-        "fecha": "2026-12-23T19:04:18-03:00"
-      },
-      {
-        "titulo": "Milei defendió la invasión de Israel en Gaza y acusó a palestinos de ser \"neonazis\"",
-        "resumen": "Milei defendió la invasión de Israel en Gaza y acusó a palestinos de ser \"neonazis\" El Destape",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSU5jbHdqSzFiYmUwbUVTTzhiblBMRDMwWExVMzJRS3ZRVlNPRWVXZm45QVM2aU5aRm5sWmZQU1VtUTdYTjd6clNDOTNMTEE3S21zZUdZY2VwT0JRNWJiVnV2cF9pSlE4RlFoamJYSFdXVFNCeVBmc2lLUU15Sk5jdG91ZlZaU3owUXBjMklXU19INHZ2Mkh3a0JpRXpuT1gwLTFKTFg0UkRKRGI3TFFmTFJ3b2ZJejI3bGfSAc4BQVVfeXFMTVU1WURpWVZ3bFVxN0w3aUZTc1p4a3ZsYVpKdmJrRWpseEpGSjhtREVoQkRGdXk2TkxyMlJhTHlpQlpUX2Jvc3p5YkEyLXVwLURxWVJYb1pxTGp6UVI0azNRaG9uVkZWWVBKMzZSSDZLX2ZlVTl1UVlyRUdURW53RU10SXdiLVBnd2hsd0htZ3VFQnBKbzdhSTExZkxuLWFoODJ4M3JTa0QxWkFESFhCMzFrazZnc1RQSFlGeGNhNUNLbzJhN0xrdXFEUUlJaVE?oc=5",
-        "fecha": "2026-12-23T18:58:12-03:00"
-      },
-      {
-        "titulo": "El cambio que WhatsApp prueba para repetir videos cortos sin tocarlos",
-        "resumen": "El cambio que WhatsApp prueba para repetir videos cortos sin tocarlos El Destape",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMVJzc0o5MUhObUJTZ2FsNDRHWk9WLUkwREJwQWpETHFYQlhfeVB0U2FqZWhMS2FaZ2x6cElxSWp6OGRJWnFFMkFTVUlkUjVKd2VyM1l6TDJFX3FvYTdTVXNTN0o4RjJXcXkyY0tjeWtWOG5EanZ2dVpRa0hLbEtlMHduX29ackFOTlk2SEVaVU14VTIxQktBMFVsS3U3QWduZkMyX1JrZEM5cnVp0gHAAUFVX3lxTE5NX0g3SUcxd1FpRmlfNXdsMXhfdkhGQzg3ejFzMzVyQVgtYTJSbUVldkQ1c1VCbmxqdUIwUEhsUVNrLUVHa0xxZTlWUXFhRl9YdDJOTmlNNUFzV0hZcEZSQ2ZHaV9UTTFJbFc4UG9VVXg3clVmd09MWlIwN1lxcjBKb0xaYkdRdGFIbVBMWE12cE5STTZzaU1GYWtTb0NsZVFUc3RGREJnby1Vc2RlZXlFNUM3MmlXUmlaWHk5ckNjWA?oc=5",
-        "fecha": "2026-12-23T18:33:12-03:00"
-      },
-      {
-        "titulo": "Milei reconoció que fue un \"error\" haber publicado el tuit sobre $Libra",
-        "resumen": "Milei reconoció que fue un \"error\" haber publicado el tuit sobre $Libra El Destape",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb2pPYkdTaDBkRzJhMEFPQ19FVlVqWnI4TnFHZlkxTFJZTXdtY2pEZWJZMGdscUE2RktpWW1qS0dpUVFmQ3R5QnBFZ21xWThzZEtLbWFuZ3ROeFpwWnEtTFZhaG9GOWdRYm5Tb2x1ME1sUFItZ0pHd1E3MGtMTnlnTXRKQ25iZmtCazhrRV9KUXdBOHFyOGJtLUplaFp5Zk54YnFvVzhHdDnSAbwBQVVfeXFMTUNGNDc5Z3BOZVl0OXJnb054S05XNE91cFFJeGY0RzJFM3Z4S3VreGJqaWFzbGtDcDBBRHdKOUFXeUJqTGNiTVA1SjZfQkx0NmdPTkxEQWwzcXdiV0N1bVNoM2tPdXpRVWU5VVdQUEtPUUtyVGlxMUNxOWM3NGtXMHBrMmtLbjJBd2NPanhQV2o5RDNoc3JXNHh6NVFZckVfUXRFbWxndGt5QUlXQ2VPaTJFX1FxcTZFVzY0dXU?oc=5",
-        "fecha": "2026-12-23T18:28:12-03:00"
-      },
-      {
-        "titulo": "Qué cocinar si hace mucho calor en Navidad y Año Nuevo: 4 recetas fáciles sin horno",
-        "resumen": "Qué cocinar si hace mucho calor en Navidad y Año Nuevo: 4 recetas fáciles sin horno El Destape",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcE5RRFNEai1Qc2wtYWNWbmtfaVd2OGhuVHNDd0hpaUV3OHNVN3N5ZFFONzNpLXE3dnpFMmlqczZRQl9kU3BzSGVnZjZUQ1BZZUh2cy1MZG9TTFNJd3R5dnZteERNQzFiVDBXT1ZrSnUzcXh5YklqZVdBRllJZ0xNWHd4VTJfcGJMajRSSkljblFuT3gzSTFKYW1PbGNJbzJpNTRyOUNLZXJRbEVPbUZQb0ZhWTJhcFVudnpMVGFqd9IB0wFBVV95cUxNbzNmQkhjTTZsa1dMTlJaNEl1VTJrOG81N0wyYnhLSl9jbHAxWWRnbVRZMmcxLU81bDdXa1BKc2FES2pqTWpYRjBpQmRsNjZMMlZaNzkxOTJaeElwZGE5RW5FdEY0RGdVdlkxZ0UyY1pXV2hPRkYzZUdKNWJFN3NWdy1lTkxhVHlSMUZtc0N6SlNnWmtXcnlJSEZ6NUgxcmp1SHFhVXBGQnNUdUdzdTczbmpXd01iX3B2YlFtVEdPME95Rl9jNEotQ1ZHOXdCZHFaOFNF?oc=5",
-        "fecha": "2026-12-23T18:23:18-03:00"
+        "titulo": "La carta de Milei a Papá Noel 🎄",
+        "resumen": "La carta de Milei a Papá Noel 🎄 El Destape",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcHp5WjFaRHc1dmFubU5XVVFheE12WmR4WThjUDBmNFQyLWcxSnR6aFhWRjV1V1pHd3RDN3BXOHoxekRiMmhBQWZFT3R1d3UzQ1ZzMXZrZks2a1BFRWlRUzdpczM1NnBHN2VLcXVRTWxvZng0Tk1EQW9wNUFEUTlTWjBaajZHUjZ6?oc=5",
+        "fecha": "2026-12-24T00:30:38-03:00"
       }
     ]
   },
