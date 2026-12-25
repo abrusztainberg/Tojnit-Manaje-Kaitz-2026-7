@@ -1,54 +1,230 @@
 {
   "fecha": "2026-12-25",
-  "actualizado": "2026-12-25T00:12:46.332423-03:00",
+  "actualizado": "2026-12-25T07:47:53.796250-03:00",
   "fuentes": {
     "lanacion": [
+      {
+        "titulo": "Compran aviones abandonados y los transforman en hoteles: uno por uno, los casos que sorprenden por su creatividad",
+        "resumen": "Los proyectos están ubicados en lugares como Suecia, Bali, Costa Rica y Alaska",
+        "url": "https://www.lanacion.com.ar/propiedades/construccion-y-diseno/compran-aviones-abandonados-y-los-transforman-en-hoteles-uno-por-uno-los-casos-que-sorprenden-por-su-nid25122026/",
+        "fecha": "2026-12-25T07:08:00-03:00"
+      },
+      {
+        "titulo": "Oro rojo: el tesoro que una familia cultiva en una tierra de petróleo y minería",
+        "resumen": "En Caleta Olivia, Santa Cruz, una familia logró adaptar el cultivo de azafrán a las condiciones climáticas de la región; en tres años pasó de 40 a 900 flores",
+        "url": "https://www.lanacion.com.ar/economia/campo/oro-rojo-el-tesoro-que-una-familia-cultiva-en-una-tierra-de-petroleo-y-mineria-nid25122026/",
+        "fecha": "2026-12-25T07:00:00-03:00"
+      },
+      {
+        "titulo": "Estos son los efectos en el cuerpo si tuviste una Nochebuena con excesos en el brindis",
+        "resumen": "En LN+, Jorge Tartaglione, cardiólogo, advirtió cómo procesa el organismo el consumo de bebidas; recomendaciones para evitar intoxicaciones graves",
+        "url": "https://www.lanacion.com.ar/sociedad/brindis-que-le-pasa-al-cuerpo-con-el-alcohol-y-cuales-son-los-principales-riesgos-de-excederse-nid23122026/",
+        "fecha": "2026-12-25T07:00:00-03:00"
+      },
+      {
+        "titulo": "“Ella camina libremente”: sin protocolos ni seguridad ostentosa, Villa La Angostura fraterniza con Máxima y la familia real",
+        "resumen": "Como casi todos los años, eligieron pasar las Fiestas y descansar en la cordillera neuquina; los habitantes del pueblo afirman que pasan desapercibidos y que la reina “es una más”",
+        "url": "https://www.lanacion.com.ar/sociedad/ella-camina-libremente-sin-protocolos-ni-seguridad-ostentosa-villa-la-angostura-convive-con-maxima-y-nid25122026/",
+        "fecha": "2026-12-25T07:00:00-03:00"
+      },
+      {
+        "titulo": "Javier Milei y sus medidas, en vivo: “El realineamiento con EE.UU. va a provocar que recuperemos las Malvinas”, dijo el Presidente",
+        "resumen": "El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios",
+        "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-realineamiento-con-eeuu-va-a-provocar-que-recuperemos-las-nid25122026/",
+        "fecha": "2026-12-25T06:56:26-03:00"
+      },
+      {
+        "titulo": "La medida de la CBP en vigor hasta el 17 de enero sobre un paso fronterizo en Texas",
+        "resumen": "La CBP adelanta a las 7 hs la apertura de los carriles hacia México del puente Colombia-Solidaridad, en Laredo, hasta el 17 de enero de 2027.",
+        "url": "https://www.lanacion.com.ar/estados-unidos/texas/la-medida-de-la-cbp-en-vigor-hasta-el-17-de-enero-sobre-el-horario-acotado-para-un-paso-fronterizo-nid24122026/",
+        "fecha": "2026-12-25T06:50:00-03:00"
+      },
+      {
+        "titulo": "De Montecristo al primer Spider-Man, las perlitas e historias desconocidas detrás de las series más recordadas",
+        "resumen": "Superhéroes y venganzas, como también mujeres poderosas y aventuras en clave “camp”, fueron algunos de los protagonistas de este 2026",
+        "url": "https://www.lanacion.com.ar/espectaculos/series-de-tv/de-montecristo-al-primer-spider-man-las-perlitas-e-historias-desconocidas-detras-de-las-series-mas-nid25122026/",
+        "fecha": "2026-12-25T06:01:00-03:00"
+      },
+      {
+        "titulo": "Harry Potter: quiénes son los actores que interpretan a los personajes de la serie de HBO",
+        "resumen": "La adaptación de las exitosas novelas comienza hoy, con la emisión de sus dos primeros episodios",
+        "url": "https://www.lanacion.com.ar/espectaculos/series-de-tv/harry-potter-quienes-son-los-actores-que-interpretan-a-los-personajes-de-la-serie-de-hbo-nid25122026/",
+        "fecha": "2026-12-25T06:00:00-03:00"
+      },
+      {
+        "titulo": "El Gobierno llega a 2027 con más aire y las mismas dudas",
+        "resumen": "Tras algunas buenas noticias, los mercados descomprimieron semanas de tensión, pero el año próximo no pareciera mostrar demasiadas señales de que la economía vaya a ser muy distinta de la actual",
+        "url": "https://www.lanacion.com.ar/economia/el-gobierno-llega-a-2027-con-mas-aire-y-mismas-dudas-nid25122026/",
+        "fecha": "2026-12-25T06:00:00-03:00"
+      },
+      {
+        "titulo": "Por qué se celebra la Navidad cada 25 de diciembre: la explicación histórica",
+        "resumen": "A lo largo de los años, esta celebración conservó su sentido religioso y adquirió expresiones culturales y familiares diversas",
+        "url": "https://www.lanacion.com.ar/sociedad/por-que-se-celebra-la-navidad-cada-25-de-diciembre-la-explicacion-historica-nid25122026/",
+        "fecha": "2026-12-25T05:22:00-03:00"
+      },
+      {
+        "titulo": "La ley que ya se aplica en Texas y cambia los taxes para los dueños de casas en la frontera con México",
+        "resumen": "La HB 247 exime del impuesto a la propiedad el valor que suma un muro, una cerca u otra infraestructura fronteriza a terrenos en condados limítrofes con México.",
+        "url": "https://www.lanacion.com.ar/estados-unidos/texas/la-ley-que-ya-se-aplica-en-texas-y-cambia-los-taxes-para-los-duenos-de-casas-en-la-frontera-con-nid24122026/",
+        "fecha": "2026-12-25T04:43:00-03:00"
+      },
+      {
+        "titulo": "Pronóstico: el 2027 llegará con lluvias superiores a los 100 milímetros en algunas regiones y temperaturas de 40 grados",
+        "resumen": "La Bolsa de Cereales de Buenos Aires dio a conocer un pronóstico hasta el 6 de enero próximo",
+        "url": "https://www.lanacion.com.ar/economia/campo/pronostico-el-2027-llegara-con-lluvias-superiores-a-los-100-milimetros-en-algunas-regiones-y-nid24122026/",
+        "fecha": "2026-12-25T04:00:59-03:00"
+      },
+      {
+        "titulo": "Cambian los beneficios para los trabajadores de Amazon a partir del 1° de enero de 2027",
+        "resumen": "Conoce cómo Amazon ampliará la cobertura médica desde enero de 2027, cuánto pagará por hora y qué beneficios ofrecerá a sus empleados de temporada.",
+        "url": "https://www.lanacion.com.ar/estados-unidos/washington/cambian-los-beneficios-para-los-trabajadores-de-amazon-a-partir-del-1-de-enero-de-2027-nid24122026/",
+        "fecha": "2026-12-25T03:43:00-03:00"
+      },
+      {
+        "titulo": "En la Pequeña Habana de Miami pocos cubanos quieren hablar del pulso con EE.UU.: “Cuba está imposible”",
+        "resumen": "Entre el temor por sus familiares y el desencanto con la retórica política, vecinos de Miami piden cautela mientras Washington aumenta la presión sobre Cuba.",
+        "url": "https://www.lanacion.com.ar/estados-unidos/florida/en-la-pequena-habana-de-miami-pocos-cubanos-quieren-hablar-del-pulso-con-eeuu-cuba-esta-imposible-nid23122026/",
+        "fecha": "2026-12-25T03:00:00-03:00"
+      },
+      {
+        "titulo": "Mel Robbins reflexiona sobre la resistencia de los adultos a buscar ayuda: “Tus padres no han ido a terapia, ni quieren”",
+        "resumen": "La especialista advirtió sobre la intención de muchos hijos de modificar a los progenitores; sugiere que la aceptación es el camino hacia vínculos más sanos",
+        "url": "https://www.lanacion.com.ar/sociedad/mel-robbins-reflexiona-sobre-la-resistencia-de-los-adultos-a-buscar-ayuda-tus-padres-no-han-ido-a-nid25122026/",
+        "fecha": "2026-12-25T03:00:00-03:00"
+      },
+      {
+        "titulo": "Enamoró a varias generaciones. Su ombligo generó discusiones, atravesó la muerte de su hijo por sobredosis y a los 95 quiere seguir actuando",
+        "resumen": "Barbara Eden, la actriz de “Mi bella genio”, es una estrella que sigue brillando",
+        "url": "https://www.lanacion.com.ar/revista-hola/enamoro-a-varias-generaciones-su-ombligo-genero-discusiones-atraveso-la-muerte-de-su-hijo-por-nid24122026/",
+        "fecha": "2026-12-25T03:00:00-03:00"
+      },
+      {
+        "titulo": "Por primera vez en California: decenas de serpientes coloridas criadas en cautiverio vuelven a su hábitat natural",
+        "resumen": "El programa liberó 62 ejemplares jóvenes en el condado de San Mateo y prepara otra tanda de más de 130 para 2027 como parte de un plan para recuperar la especie.",
+        "url": "https://www.lanacion.com.ar/estados-unidos/california/por-primera-vez-en-california-decenas-de-serpientes-criadas-en-cautiverio-vuelven-a-su-habitat-nid24122026/",
+        "fecha": "2026-12-25T02:42:00-03:00"
+      },
+      {
+        "titulo": "Impactante show de drones en Hong Kong y Emiratos Árabes: así se celebró la Navidad en el mundo",
+        "resumen": "Los festejos comenzaron en Oceanía, se extendieron a Europa y siguieron en Sudamérica",
+        "url": "https://www.lanacion.com.ar/el-mundo/impactante-show-de-drones-en-hong-kong-y-emiratos-arabes-asi-celebra-la-navidad-en-el-mundo-nid24122026/",
+        "fecha": "2026-12-25T02:29:10-03:00"
+      },
+      {
+        "titulo": "Gabriel Rolón pone el foco en los mandatos inconscientes que pueden orientar nuestras decisiones",
+        "resumen": "En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales",
+        "url": "https://www.lanacion.com.ar/sociedad/gabriel-rolon-pone-el-foco-en-los-mandatos-inconscientes-que-pueden-orientar-nuestras-decisiones-nid25122026/",
+        "fecha": "2026-12-25T02:00:00-03:00"
+      },
+      {
+        "titulo": "La sorprendente historia del árbol de Navidad y cómo nació la tradición",
+        "resumen": "Antes de convertirse en protagonista de las fiestas, los árboles de hojas perennes representaban la esperanza y la renovación. Un recorrido por la historia de una tradición que atravesó culturas y siglos",
+        "url": "https://www.lanacion.com.ar/revista-jardin/la-sorprendente-historia-del-arbol-de-navidad-y-como-nacio-la-tradicion-nid25122026/",
+        "fecha": "2026-12-25T01:00:00-03:00"
+      },
+      {
+        "titulo": "La conoció en San Juan, se enamoró por carta y le quedó una lección de vida: “La suerte de vivir un gran amor”",
+        "resumen": "Él era de Banfield, ella de Pacheco y se conocieron en San Juan...",
+        "url": "https://www.lanacion.com.ar/lifestyle/la-conocio-en-san-juan-se-enamoro-por-carta-y-le-quedo-una-leccion-de-vida-la-suerte-de-vivir-un-nid25122026/",
+        "fecha": "2026-12-25T01:00:00-03:00"
+      },
+      {
+        "titulo": "Hay alerta roja y naranja por calor extremo y tormentas para este viernes 25 de diciembre: las provincias afectadas",
+        "resumen": "El Servicio Meteorológico Nacional advirtió por condiciones adversas en distintas regiones; en la Ciudad, la máxima será de 28°C",
+        "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-roja-y-naranja-por-calor-extremo-y-tormentas-para-este-viernes-25-de-diciembre-las-nid25122026/",
+        "fecha": "2026-12-25T00:10:00-03:00"
+      },
+      {
+        "titulo": "Más luces, menos ruido",
+        "resumen": "Es necesario tomar conciencia de los daños que puede producir la pirotecnia sonora en muchas personas y animales",
+        "url": "https://www.lanacion.com.ar/editoriales/mas-luces-menos-ruido-nid25122026/",
+        "fecha": "2026-12-25T00:10:00-03:00"
+      },
       {
         "titulo": "Las otras apuestas en el fútbol: los artistas del potrero que se ganan la vida en torneos barriales de penales por plata",
         "resumen": "Son una raza especial dentro del universo del fútbol por plata que se juega en los barrios; con jornadas de más de 14 horas y leyendas de duelos por millones de pesos",
         "url": "https://www.lanacion.com.ar/deportes/futbol/las-otras-apuestas-en-el-futbol-los-artistas-del-potrero-que-se-ganan-la-vida-en-torneos-barriales-nid25122026/",
         "fecha": "2026-12-25T00:06:50-03:00"
-      },
-      {
-        "titulo": "¿Cruzar territorio comanche?",
-        "resumen": "Entrevistar al adversario político no significa atravesar una zona peligrosa, sino simplemente abrir un espacio para preguntar, cuestionar, coincidir y criticar.",
-        "url": "https://www.lanacion.com.ar/opinion/cruzar-territorio-comanche-nid25122026/",
-        "fecha": "2026-12-25T00:05:00-03:00"
-      },
-      {
-        "titulo": "El ballotaje desvela a Milei, pero más a Kicillof",
-        "resumen": "La incertidumbre por el resultado en la segunda vuelta promueve movimientos subterráneos y no tanto en el oficialismo y la oposición. El peronismo bonaerense opone resistencia a la candidatura presidencial del gobernador",
-        "url": "https://www.lanacion.com.ar/opinion/el-ballotaje-desvela-a-milei-pero-mas-a-kicillof-nid25122026/",
-        "fecha": "2026-12-25T00:05:00-03:00"
-      },
-      {
-        "titulo": "La agenda de la TV del viernes: la maratón “extra large” de Lavecchia y toda la acción de la NBA",
-        "resumen": "La actividad deportiva en el día de la Navidad, disponible a través de las pantallas",
-        "url": "https://www.lanacion.com.ar/deportes/basquetbol/la-agenda-de-la-tv-del-viernes-la-maraton-extra-large-de-lavecchia-y-toda-la-accion-de-la-nba-nid24122026/",
-        "fecha": "2026-12-25T00:01:00-03:00"
-      },
-      {
-        "titulo": "El café centenario donde nació uno de los tangos más populares",
-        "resumen": "Refugio de la bohemia de principios del siglo XX, aún se debate si abrió en 1914 o 1927; a través de las décadas cambió de manos hasta convertirse en un ícono porteño",
-        "url": "https://www.lanacion.com.ar/sabado/el-cafe-centenario-donde-nacio-uno-de-los-tangos-mas-populares-nid25122026/",
-        "fecha": "2026-12-25T00:01:00-03:00"
-      },
-      {
-        "titulo": "Una colección de muebles de autor marcó el rumbo de la reforma de un departamento en Brasil",
-        "resumen": "El estudio Stemmer Rodrigues transformó este departamento en Porto Alegre en un hogar pensado alrededor del diseño.",
-        "url": "https://www.lanacion.com.ar/lifestyle/una-coleccion-de-muebles-de-autor-marco-el-rumbo-de-la-reforma-de-un-departamento-en-brasil-nid25122026/",
-        "fecha": "2026-12-25T00:00:00-03:00"
       }
     ],
     "pagina12": [],
-    "clarin": [],
-    "eldestape": []
+    "clarin": [
+      {
+        "titulo": "Zenón de Citio, filósofo griego del siglo IV a. C. y fundador del estoicismo: \"El bien se produce poco a poco, mas no es cosa pequeña\"",
+        "resumen": "El fundador del estoicismo dejó una reflexión sobre el valor de los avances pequeños y constantes. La frase, conservada por Diógenes Laercio, resume una idea central de esta corriente filosófica: construir una buena vida requiere tiempo, práctica y perseverancia.",
+        "url": "https://www.clarin.com/internacional/zenon-citio-filosofo-griego-siglo-iv-c-fundador-estoicismo-bien-produce-cosa-pequena_0_6dD9CTM7zC.html",
+        "fecha": "2026-12-25T06:34:21-03:00"
+      },
+      {
+        "titulo": "Selva Almada, Emmanuel Carrère, Martín Kohan, Siri Hustvedt: Quiénes son y qué piensan los autores de los mejores libros de 2026",
+        "resumen": "Selva Almada, Emmanuel Carrère y Alan Pauls figuran entre los autores que marcaron el año literario. También Betina González, Julián López, Martín Kohan, Siri Hustvedt y Patricio Pron. Sus libros aparecieron entre las preferencias de lectores y críticos, y ocuparon un lugar destacado en los rankings de ventas. Clarín conversó con todos ellos durant",
+        "url": "https://www.clarin.com/cultura/selva-almada-emmanuel-carrere-martin-kohan-siri-hustvedt-piensan-autores-mejores-libros-2026_0_MVTzRL0TBn.html",
+        "fecha": "2026-12-25T06:16:21-03:00"
+      },
+      {
+        "titulo": "Hervé Mazurel, autor francés: “Las emociones están entrelazadas con lo social y lo biológico”",
+        "resumen": "El historiador francés presenta Historia de las sensibilidades, un libro escrito junto a Alain Corbin que explora cómo cambian las emociones a través del tiempo. En diálogo con Clarín , analiza la relación entre biología, cultura y sentimientos. También explica qué transformaciones dejaron la pandemia, el movimiento Me Too y las nuevas formas de pr",
+        "url": "https://www.clarin.com/cultura/herve-mazurel-autor-frances-emociones-entrelazadas-social-biologico_0_VCW3ogIUgh.html",
+        "fecha": "2026-12-25T06:12:21-03:00"
+      },
+      {
+        "titulo": "La reina Camila del Reino Unido alertó sobre la pérdida del hábito de la lectura entre los chicos",
+        "resumen": "En una carta abierta, la esposa del rey Carlos III advirtió que muchos chicos se están perdiendo el placer de leer y las oportunidades que ofrece la literatura. Un estudio reveló que uno de cada once niños y jóvenes del Reino Unido no tiene un libro propio en su casa.",
+        "url": "https://www.clarin.com/cultura/reina-camila-reino-unido-alerto-perdida-habito-lectura-chicos_0_240o2XVJZ5.html",
+        "fecha": "2026-12-25T06:10:21-03:00"
+      },
+      {
+        "titulo": "Es surfista, comenzó a recoger plástico de las playas y desarrolló un emprendimiento para fabricar muebles con los residuos del mar",
+        "resumen": "La historia de un hombre que ideó una tendencia en Instagram que derivó en un programa de conservación a los mares y océanos. La iniciativa incorporó un taller en Miami donde los residuos plásticos recolectados en las costas se procesan para fabricar bancos y sillas.",
+        "url": "https://www.clarin.com/estados-unidos/surfista-comenzo-recoger-plastico-playas-desarrollo-emprendimiento-fabricar-muebles-residuos-mar_0_OKlcUPjV4U.html",
+        "fecha": "2026-12-25T06:08:21-03:00"
+      },
+      {
+        "titulo": "“Nos hizo felices”: el periodista Luciano Wernicke revela las historias que hicieron de Messi una leyenda",
+        "resumen": "Desde sus comienzos en Rosario hasta la consagración en el Mundial de Qatar 2022, el libro recorre la carrera de Lionel Messi. Su autor reúne estadísticas, récords, anécdotas y momentos decisivos de su trayectoria. En diálogo con Clarín , explicó por qué considera que el capitán argentino es un prócer y un héroe humano.",
+        "url": "https://www.clarin.com/cultura/hizo-felices-periodista-luciano-wernicke-revela-historias-hicieron-messi-leyenda_0_JSz6Olm1Tu.html",
+        "fecha": "2026-12-25T06:04:20-03:00"
+      },
+      {
+        "titulo": "Consumo masivo: la \"sintonía fina\" que preparan las empresas para recuperar rentabilidad en 2027, sin boom de ventas",
+        "resumen": "Hoy esa cifra se mueve entre 3% y 5% y pretenden estar lo más cerca posible de un 10%. Los movimientos que harán para mejorar el rendimiento, sin achicar personal.",
+        "url": "https://www.clarin.com/economia/consumo-masivo-sintonia-fina-preparan-empresas-recuperar-rentabilidad-2027-boom-ventas_0_DRzPvyY3go.html",
+        "fecha": "2026-12-25T06:00:24-03:00"
+      },
+      {
+        "titulo": "El tráiler de \"Bridgerton\" ya da que hablar: cuándo se estrena la nueva temporada",
+        "resumen": "",
+        "url": "https://www.clarin.com/espectaculos/trailer-bridgerton-da-hablar-estrena-nueva-temporada_0_n681Cq4tpm.html",
+        "fecha": "2026-12-25T06:00:24-03:00"
+      },
+      {
+        "titulo": "Panorama Internacional: Lula da Silva, el gran equilibrista",
+        "resumen": "El mandatario relevó la cúpula diplomática entregando la cancillería al núcleo duro ideológico del PT, una mudanza que busca atemperar un giro clave en su cuarto gobierno que, por primera vez, designa a un ministro de Hacienda que no proviene del partido, sino del núcleo más selecto del mercado y con herramientas de ajuste que ya provocan enojos en",
+        "url": "https://www.clarin.com/mundo/panorama-internacional-lula-da-silva-gran-equilibrista_0_8N9YzxPvfs.html",
+        "fecha": "2026-12-25T06:00:24-03:00"
+      },
+      {
+        "titulo": "Antes de fin de año, el BCRA reforzó la intervención en el dólar futuro y la cobertura cambiaria alcanzó un récord en casi tres años",
+        "resumen": "El organismo reforzó ventas en este mercado el mes pasado, en medio de la disparada del riesgo país y un salto de 5% del dólar. Entre contratos de dólar futuro y bonos atados al tipo de cambio, hay en manos del mercado más de US$ 17.000 millones.",
+        "url": "https://www.clarin.com/economia/fin-ano-bcra-reforzo-intervencion-dolar-futuro-cobertura-cambiaria-alcanzo-record-anos_0_H0XSIV6pdC.html",
+        "fecha": "2026-12-25T06:00:23-03:00"
+      }
+    ],
+    "eldestape": [
+      {
+        "titulo": "Fechas de cobro ANSES: quiénes cobran hoy jubilaciones, pensiones y AUH este viernes 25 de diciembre",
+        "resumen": "Fechas de cobro ANSES: quiénes cobran hoy jubilaciones, pensiones y AUH este viernes 25 de diciembre El Destape",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQmRtdm9WV196cTlLcmFzMnMtRTBpVm1lVXdEWlE1MC1iZkFjb09hbnpvT2g1czY5MndZZzVUbm1pY0dnanNDRDRybjZSa3c0MXRTdUNkTDB3U2h1SWo4N0hqVmN2Ykd0Zl9YWkx3WnR5cDlFVzl1QjVpUlVBQVJXcUhqMXpyT1R0MFRNdjBkcTlzTElBZ2VHeUl6SENiYVlYRkVUdDNsU0VUT090S0tQTGRhOE95Mk5ZYWUwVVRFVzJrbzF0dDV5ak9EQi02MllFSEhWWEp2S2pIUmxsdlZPZlNNd9IB9wFBVV95cUxNZi0tSVFCa3FqMG5aOGZ6S1p5enNsTzJFVVNmTHNiQmdib2NuZ0lRZzhOQmNXdzVQU3EtMlgwWnhOQk9uWURJOG81MFIwVkxYYTloSjA5Unlnak5wZ0NJaVhHcGdWYlBwZWlEVlFYUmV3dXNtamV5dmlNSG5lWm1DTktBeDc5YkNybkZzeWFDVGFIak5tV3VNRmJDRF95bXlHRThKeFl6MHBybThuRkpLNHdzZVlYSzNuQzNOWk1oelBJdEdISk5GZ3RWQ21ZbE9vYl9BTDZhb2RfUWtuUXBPTG9nQnF2LUlQTFNxNUJueXhmMUFMOHFj?oc=5",
+        "fecha": "2026-12-25T07:30:52-03:00"
+      }
+    ]
   },
   "estado": {
     "lanacion": "ok",
     "pagina12": "sin_noticias_confirmadas_hoy",
-    "clarin": "sin_noticias_confirmadas_hoy",
-    "eldestape": "sin_noticias_confirmadas_hoy"
+    "clarin": "ok",
+    "eldestape": "ok"
   },
   "aviso": "Titulares y fragmentos publicados por cada fuente; no son portadas impresas."
 }
