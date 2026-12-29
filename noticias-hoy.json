@@ -1,131 +1,222 @@
 {
   "fecha": "2026-12-29",
-  "actualizado": "2026-12-29T00:46:21.518213-03:00",
+  "actualizado": "2026-12-29T09:46:20.012072-03:00",
   "fuentes": {
     "lanacion": [
       {
-        "titulo": "Ataque de Estados Unidos a Cuba: de Sheinbaum a Lula, qué dijeron los presidentes de la región",
-        "resumen": "El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes y videos",
-        "url": "https://www.lanacion.com.ar/el-mundo/estados-unidos-ataco-a-cuba-en-vivo-trump-ordeno-una-avanzada-contra-objetivos-militares-en-la-nid28122026/",
-        "fecha": "2026-12-29T00:35:09-03:00"
+        "titulo": "Condenaron a Felicitas Alvite a diez años de prisión: por qué “La Toretto” seguirá en prisión domiciliaria",
+        "resumen": "Las razones de por qué la joven no irá a la cárcel; la víctima, Walter Rubén Armand, tenía 36 años",
+        "url": "https://www.lanacion.com.ar/seguridad/condenaron-a-felicitas-alvite-a-diez-anos-de-prision-por-que-la-toretto-seguira-en-prision-nid29122026/",
+        "fecha": "2026-12-29T09:40:08-03:00"
+      },
+      {
+        "titulo": "SUAF de Anses: el monto de las asignaciones familiares en enero de 2027",
+        "resumen": "Los titulares de esta prestación tienen un aumento del 1,52%; cuál es la cifra que se acredita en el primer mes del año",
+        "url": "https://www.lanacion.com.ar/economia/suaf-de-anses-el-monto-de-las-asignaciones-familiares-en-enero-de-2027-nid29122026/",
+        "fecha": "2026-12-29T09:39:38-03:00"
+      },
+      {
+        "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este martes 29 de diciembre",
+        "resumen": "La divisa oficial opera a $1655 en el Banco Nación, mientras que el dólar blue se ubica en los $1720 para la misma operación",
+        "url": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid29122026/",
+        "fecha": "2026-12-29T09:35:14-03:00"
+      },
+      {
+        "titulo": "Santa Fe y Neuquén suman tres casos de hantavirus con contagio entre personas",
+        "resumen": "El Boletín Epidemiológico Nacional informó 11 contactos aislados; la temporada 2026-2027 acumula 20 diagnósticos confirmados y siete muertes por esta cepa transmisible entre humanos",
+        "url": "https://www.lanacion.com.ar/sociedad/santa-fe-y-neuquen-suman-tres-casos-de-hantavirus-con-contagio-entre-personas-nid29122026/",
+        "fecha": "2026-12-29T09:33:26-03:00"
+      },
+      {
+        "titulo": "Murió Ana Gabriela, la esposa de Julián Quiñones, el delantero mexicano que hizo el primer gol del Mundial 2026",
+        "resumen": "La noticia fue confirmada el lunes por el Al Qadsiah de Arabia Saudita; la mujer era influencer y llevaba siete años de relación con el futbolista",
+        "url": "https://www.lanacion.com.ar/deportes/murio-ana-gabriela-la-esposa-de-julian-quinones-el-delantero-mexicano-que-hizo-el-primer-gol-del-nid29122026/",
+        "fecha": "2026-12-29T09:31:24-03:00"
+      },
+      {
+        "titulo": "En fotos. Todos los invitados a la concurrida fiesta que dio inicio a la temporada en La Huella",
+        "resumen": "En José Ignacio, con la inauguración de un hotel se llevó a cabo la primera gran fiesta de la temporada",
+        "url": "https://www.lanacion.com.ar/lifestyle/en-fotos-todos-los-invitados-a-la-concurrida-fiesta-que-dio-inicio-a-la-temporada-en-la-huella-nid29122026/",
+        "fecha": "2026-12-29T09:30:12-03:00"
+      },
+      {
+        "titulo": "Estados Unidos atacó a Cuba, EN VIVO: El Consejo de Seguridad de las Naciones Unidas convocó a una reunión de emergencia",
+        "resumen": "El minuto a minuto de la intervención militar estadounidense en la isla; declaraciones de funcionarios, imágenes, videos y las últimas noticias",
+        "url": "https://www.lanacion.com.ar/el-mundo/estados-unidos-ataco-a-cuba-en-vivo-la-habana-rompio-relaciones-con-washington-y-trump-no-descarto-nid29122026/",
+        "fecha": "2026-12-29T09:30:00-03:00"
+      },
+      {
+        "titulo": "Córdoba: hallaron a un abogado ejecutado en el baúl de un Audi",
+        "resumen": "La víctima fue identificada como Diego Britos; los investigadores intentan reconstruir sus últimas horas",
+        "url": "https://www.lanacion.com.ar/seguridad/cordoba-hallaron-a-un-abogado-ejecutado-en-el-baul-de-un-audi-nid29122026/",
+        "fecha": "2026-12-29T09:28:56-03:00"
+      },
+      {
+        "titulo": "Donald Trump anticipa una nueva causa contra Nicolás Maduro en Florida: “También será acusado en Miami”",
+        "resumen": "Una fiscalía investiga desde hace meses un posible lavado de dinero y una jueza de Nueva York debe resolver si el venezolano tiene inmunidad",
+        "url": "https://www.lanacion.com.ar/estados-unidos/florida/donald-trump-anticipa-una-nueva-causa-contra-nicolas-maduro-en-florida-tambien-sera-acusado-en-miami-nid29122026/",
+        "fecha": "2026-12-29T09:24:53-03:00"
+      },
+      {
+        "titulo": "Bernabé, albañil mexicano deportado por el ICE a Campeche y su relato de cómo el consulado prometió ayuda y no llegó",
+        "resumen": "El migrante sostiene que en El Paso le dijeron que habría un apoyo para los deportados y que, al llegar, no recibió nada.",
+        "url": "https://www.lanacion.com.ar/estados-unidos/migraciones/bernabe-albanil-mexicano-deportado-por-el-ice-a-campeche-y-su-relato-de-como-el-consulado-prometio-nid28122026/",
+        "fecha": "2026-12-29T09:22:00-03:00"
+      },
+      {
+        "titulo": "Una frase de El Principito para repensar el amor propio y cómo manejamos las emociones en nuestros vínculos",
+        "resumen": "La reconocida obra, que mezcla fábulas, filosofía y reflexiones profundas, revela frases resonantes que pueden influir en la vida cotidiana de los seres humanos",
+        "url": "https://www.lanacion.com.ar/sociedad/una-frase-de-el-principito-para-repensar-el-amor-propio-y-como-manejamos-las-emociones-en-nuestros-nid28122026/",
+        "fecha": "2026-12-29T09:19:42-03:00"
       },
       {
         "titulo": "MasterChef Celebrity: de una inesperada eliminación, al lapidario comentario de Edith Hermida sobre Karina Mazzocco",
         "resumen": "Una nueva gala de eliminación significó el inesperado adiós a un participante",
         "url": "https://www.lanacion.com.ar/espectaculos/television/masterchef-celebrity-de-una-inesperada-eliminacion-al-lapidario-comentario-de-edith-hermida-sobre-nid29122026/",
-        "fecha": "2026-12-29T00:34:53-03:00"
+        "fecha": "2026-12-29T09:19:22-03:00"
       },
       {
-        "titulo": "Rating: cuánto midió la última gala de eliminación del año de Masterchef Celebrity",
-        "resumen": "El reality de cocina de Telefe fue seguido por más de 890.000 televidentes, en AMBA, según la medidora Ibope",
-        "url": "https://www.lanacion.com.ar/espectaculos/television/rating-cuanto-midio-la-ultima-gala-de-eliminacion-del-ano-de-masterchef-celebrity-nid29122026/",
-        "fecha": "2026-12-29T00:33:43-03:00"
-      },
-      {
-        "titulo": "La cantina de barrio que recupera las recetas de una abuela siciliana y sirve platos para compartir",
-        "resumen": "Un cuaderno manuscrito que atravesó generaciones inspiró la cocina de Pietro, un restaurante que recupera los sabores de los inmigrantes italianos, con pastas caseras, porciones abundantes y espíritu familiar.",
-        "url": "https://www.lanacion.com.ar/revista-lugares/la-cantina-de-barrio-que-recupera-las-recetas-de-una-abuela-siciliana-y-sirve-platos-para-compartir-nid29122026/",
-        "fecha": "2026-12-29T00:15:00-03:00"
-      },
-      {
-        "titulo": "La agenda de la TV del martes: juega Manchester City en la Premier League, el Championship y la Liga Nacional de basquet",
-        "resumen": "La actividad deportiva en la continuidad de la semana, disponible a través de las pantallas",
-        "url": "https://www.lanacion.com.ar/deportes/futbol/la-agenda-de-la-tv-del-martes-juega-manchester-city-en-la-premier-league-el-championship-y-la-liga-nid28122026/",
-        "fecha": "2026-12-29T00:15:00-03:00"
-      },
-      {
-        "titulo": "Miserias y prodigios del año que se va",
-        "resumen": "Transitorios como somos, en esta época hacemos recuento de lo que ha ocurrido y de lo que nos ha ocurrido, porque vivimos de la persistencia de la memoria",
-        "url": "https://www.lanacion.com.ar/opinion/miserias-y-prodigios-del-ano-que-se-va-nid29122026/",
-        "fecha": "2026-12-29T00:14:00-03:00"
-      },
-      {
-        "titulo": "Donald Trump y Emmanuel Macron se cruzaron en redes sociales tras el ataque de Estados Unidos a Cuba",
-        "resumen": "El presidente francés cuestionó el accionar militar: “Viola el derecho internacional”; Trump reaccionó con dureza; dijo que Macron pronto será “expresidente” y que “no tiene nada que ver” con Cuba",
-        "url": "https://www.lanacion.com.ar/el-mundo/donald-trump-y-emmanuel-macron-se-cruzaron-en-redes-sociales-tras-el-ataque-de-estados-unidos-a-cuba-nid28122026/",
-        "fecha": "2026-12-29T00:13:34-03:00"
+        "titulo": "La foto que se repite 60 años después en Cuba: de Fidel Castro y el “Che” Guevara a Miguel Díaz-Canel",
+        "resumen": "En 1960, una explosión conmocionó a la isla y la Revolución acusó a Estados Unidos",
+        "url": "https://www.lanacion.com.ar/el-mundo/la-foto-que-se-repite-60-anos-despues-en-cuba-de-fidel-castro-y-el-che-guevara-a-miguel-diaz-canel-nid29122026/",
+        "fecha": "2026-12-29T09:18:11-03:00"
       },
       {
         "titulo": "Qué pasó en Cuba hoy: las últimas noticias tras el ataque de Estados Unidos y el mensaje de Donald Trump",
-        "resumen": "Donald Trump dijo que Cuba servía de “base” para “potencias extranjeras”; advirtió que EE.UU. “podría ir hasta el final” respecto a ese país centroamericano",
+        "resumen": "Donald Trump dijo que Cuba servía de “base” para “potencias extranjeras”; advirtió que EE.UU. “podría ir hasta el final” respecto a ese país centroamericano; en respuesta, la dictadura rompió relaciones diplomáticas y dijo que “jamás renunciará a su legítima defensa”",
         "url": "https://www.lanacion.com.ar/el-mundo/que-paso-en-cuba-hoy-las-ultimas-noticias-tras-el-ataque-de-estados-unidos-y-el-mensaje-de-donald-nid28122026/",
-        "fecha": "2026-12-29T00:13:31-03:00"
+        "fecha": "2026-12-29T09:16:59-03:00"
       },
       {
-        "titulo": "“Cuba constituye una de las demostraciones empíricas más contundentes del fracaso del socialismo”, sostuvo Javier Milei",
-        "resumen": "El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios",
-        "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-mandatario-se-refirio-al-gobierno-de-cuba-como-delincuentes-nid28122026/",
-        "fecha": "2026-12-29T00:10:32-03:00"
+        "titulo": "Jorge Martínez tiene nuevo amor: quién es la extenista con la que el actor se acaba de comprometer",
+        "resumen": "El galán de recordadas telenovelas confirmó su relación con Débora Garat, una mujer a la que conoció 25 años atrás y con la que se reencontró recientemente",
+        "url": "https://www.lanacion.com.ar/espectaculos/personajes/jorge-martinez-tiene-nuevo-amor-quien-es-la-extenista-con-la-que-se-acaba-de-comprometer-nid28122026/",
+        "fecha": "2026-12-29T09:08:08-03:00"
       },
       {
-        "titulo": "Cambios positivos en el régimen de biocombustibles",
-        "resumen": "La nueva ley tiene un espíritu desregulador que mejorará la eficiencia y la competitividad de una actividad clave",
-        "url": "https://www.lanacion.com.ar/editoriales/cambios-positivos-en-el-regimen-de-biocombustibles-nid29122026/",
-        "fecha": "2026-12-29T00:10:00-03:00"
+        "titulo": "Milei inició otro viaje exprés a Estados Unidos para alinearse con Trump tras el ataque a Cuba",
+        "resumen": "El Presidente hace su vigésima primera visita a su par estadounidense; irá acompañado solo por el canciller Quirno a participar del trumpista Escudo de las Américas; regresará el miércoles",
+        "url": "https://www.lanacion.com.ar/politica/con-comitiva-reducida-milei-inicia-hoy-otro-viaje-expres-a-estados-unidos-para-apoyar-a-trump-los-nid28122026/",
+        "fecha": "2026-12-29T09:04:42-03:00"
       },
       {
-        "titulo": "Cristiano Ronaldo pidió por la paz mundial tras recibir el premio a mejor futbolista de la historia: “Paren las guerras”",
-        "resumen": "El delantero portugués fue condecorado en la ceremonia de los Globe Soccer Awards, realizada en Dubái, y dejó un mensaje para los líderes del mundo",
-        "url": "https://www.lanacion.com.ar/deportes/futbol/cristiano-ronaldo-pidio-por-la-paz-mundial-tras-recibir-el-premio-a-mejor-futbolista-de-la-historia-nid28122026/",
-        "fecha": "2026-12-29T00:08:21-03:00"
+        "titulo": "Javier Milei y sus medidas, EN VIVO: crece la expectativa por el encuentro entre el Presidente y Trump en Estados Unidos",
+        "resumen": "El minuto a minuto de las decisiones del jefe de Estados, las reacciones de la oposición y las declaraciones de los funcionarios",
+        "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-crece-la-expectativa-por-el-encuentro-entre-el-mandatario-y-trump-nid29122026/",
+        "fecha": "2026-12-29T08:57:00-03:00"
       },
       {
-        "titulo": "Recorremos un departamento lleno de guiños locales y detalles a medida en el exclusivo barrio de Salamanca",
-        "resumen": "La disposición del edificio sobre la esquina se convirtió en el punto de partida para el diseño interior de esta vivienda familiar",
-        "url": "https://www.lanacion.com.ar/revista-living/recorremos-un-departamento-lleno-guinos-locales-y-detalles-a-medida-en-el-exclusivo-barrio-de-nid29122026/",
-        "fecha": "2026-12-29T00:08:00-03:00"
+        "titulo": "Arthur Brooks replantea las prioridades en la segunda mitad de la vida con un consejo: “Pasar de sumar a restar”",
+        "resumen": "El profesor explica en su libro From Strength to Strength por qué el éxito no garantiza buenas relaciones y cómo ser más feliz con los años",
+        "url": "https://www.lanacion.com.ar/sociedad/arthur-brooks-replantea-las-prioridades-en-la-segunda-mitad-de-la-vida-con-un-consejo-pasar-de-sumar-nid27122026/",
+        "fecha": "2026-12-29T08:51:01-03:00"
       },
       {
-        "titulo": "La constante confusión entre institución y persona",
-        "resumen": "Aquietadas las aguas tras el escándalo por el previsto homenaje a Santucho en la UBA, suspendido en noviembre pasado, cabe tener siempre presente que quienes ejercen la función pública no deben desde el mero capricho imponer convicciones y sentimientos personales, soslayando las leyes que rigen los organismos a los que deben servir.",
-        "url": "https://www.lanacion.com.ar/opinion/la-constante-confusion-entre-institucion-y-persona-nid29122026/",
-        "fecha": "2026-12-29T00:05:00-03:00"
+        "titulo": "“Veíamos destellos azules cuando cerrábamos los ojos”: el recuerdo de Christina Koch, astronauta de Artemis II, sobre su viaje alrededor de la Luna",
+        "resumen": "Tras completar con éxito el histórico sobrevuelo lunar, se conoció una frase que la astronauta de la NASA pronunció mientras realizaba la misión Artemis II",
+        "url": "https://www.lanacion.com.ar/el-mundo/veiamos-destellos-azules-cuando-cerrabamos-los-ojos-el-recuerdo-de-christina-koch-astronauta-de-nid26122026/",
+        "fecha": "2026-12-29T08:49:07-03:00"
       },
       {
-        "titulo": "Una errónea reforma educativa",
-        "resumen": "El secundario bonaerense lleva ya dos ciclos lectivos sin contemplar la repitencia tradicional de año completo, por lo cual aquellas materias que no se aprobaron no se vuelven a cursar . Bajo el dudoso argumento de intentar reducir el abandono escolar, se pasó así a un laxo sistema de aprobación que flexibiliza evaluaciones y aumenta el número de i",
-        "url": "https://www.lanacion.com.ar/editoriales/maquillaje-educativo-bonaerense-nid29122026/",
-        "fecha": "2026-12-29T00:05:00-03:00"
+        "titulo": "Ley de Ajuste Cubano y la regla migratoria que podría aplicar EE.UU. en caso de un cambio de gobierno en La Habana",
+        "resumen": "Ley de Ajuste Cubano: su derogación exige que el presidente certifique un gobierno democrático en Cuba. Qué pasa con los trámites de residencia pendientes.",
+        "url": "https://www.lanacion.com.ar/estados-unidos/migraciones/ley-de-ajuste-cubano-y-la-regla-migratoria-que-podria-aplicar-eeuu-en-caso-de-un-cambio-de-gobierno-nid28122026/",
+        "fecha": "2026-12-29T08:47:22-03:00"
       },
       {
-        "titulo": "Cartas de lectores. Trump y Cuba, aprender a respetar, modelos",
-        "resumen": "EE.UU. y Cuba Obviamente los argumentos dados por el presidente de los EE.UU., Donald Trump, para atacar a Cuba son muy pobres y creo que no convencen a nadie. Estoy en total desacuerdo por esta acción. Ahora, llama poderosamente la atención la amnesia que sufren ciertos líderes, atacando el intervencionismo de EE.UU. en los asuntos internos de otr",
-        "url": "https://www.lanacion.com.ar/opinion/carta-de-lectores/cartas-de-lectores-trump-y-cuba-aprender-a-respetar-modelos-nid29122026/",
-        "fecha": "2026-12-29T00:05:00-03:00"
+        "titulo": "Pompeyo Audivert: la obra secreta que lo obsesiona, su rechazo a la TV y una crítica feroz al poder",
+        "resumen": "Luego del éxito de Habitación Macbeth, que ya va por su séptima temporada, el prestigioso y galardonado actor repone Trastorno, una relectura que debió interrumpir en la pandemia; en diálogo con LA NACION, se refirió a las características “oscuras” de su personaje y a la aprobación de la polémica Ley Hojarasca",
+        "url": "https://www.lanacion.com.ar/espectaculos/teatro/pompeyo-audivert-la-obra-secreta-que-lo-obsesiona-su-rechazo-a-la-tv-y-una-critica-feroz-al-poder-nid29122026/",
+        "fecha": "2026-12-29T08:37:39-03:00"
       },
       {
-        "titulo": "Hay alerta amarilla por tormentas y vientos fuertes para este martes 29 de diciembre: las provincias afectadas",
-        "resumen": "El Servicio Meteorológico Nacional advirtió por condiciones adversas en distintas regiones; en la ciudad de Buenos Aires la máxima será de 30°C",
-        "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-amarilla-por-tormentas-y-vientos-fuertes-para-este-martes-29-de-diciembre-las-provincias-nid29122026/",
-        "fecha": "2026-12-29T00:01:00-03:00"
+        "titulo": "Javier Milei viaja a EEUU por el Escudo de las Américas; el Gobierno se reúne con la CGT",
+        "resumen": "Además, las ventas en los supermercados mostraron una leve mejora en octubre; American Airlines anunció la suspensión de sus vuelos a Cuba hasta el 1ro de enero; Novak Djokovic volvió y le ganó al número 1. Estas son las noticias de la mañana del martes 28 de diciembre de 2026",
+        "url": "https://www.lanacion.com.ar/sociedad/javier-milei-viaja-a-eeuu-por-el-escudo-de-las-americas-el-gobierno-se-reune-con-la-cgt-nid29122026/",
+        "fecha": "2026-12-29T08:27:52-03:00"
       },
       {
-        "titulo": "Alberto-Cristina, el espejo impensado ​​​​​​​en el que se miran Milei y Bullrich",
-        "resumen": "Ante la incertidumbre creciente a nivel local e internacional, el oficialismo se enfoca en emular la lógica electoral del kirchnerismo en 2019: ganar con más del 45% de los votos",
-        "url": "https://www.lanacion.com.ar/politica/milei-y-bullrich-con-la-primera-vuelta-en-la-mira-de-los-canones-electorales-nid29122026/",
-        "fecha": "2026-12-29T00:01:00-03:00"
+        "titulo": "El tren Mitre vuelve a suspender uno de sus ramales durante 37 días: qué obras se harán y cuáles son las alternativas de viaje",
+        "resumen": "El servicio Retiro-Tigre estará interrumpido entre el 4 de enero y el 9 de febrero por trabajos en sectores críticos de la infraestructura ferroviaria; el corredor transporta habitualmente a 39.000 pasajeros por día",
+        "url": "https://www.lanacion.com.ar/sociedad/el-tren-mitre-vuelve-a-suspender-uno-de-sus-ramales-durante-37-dias-que-obras-se-haran-y-cuales-son-nid29122026/",
+        "fecha": "2026-12-29T08:23:21-03:00"
       },
       {
-        "titulo": "Milei retroalimenta la lógica populista",
-        "resumen": "El nuevo proyecto consistió en copiar los métodos kirchneristas para hacer lo contrario, en una suerte de plagio en espejo en el que el enemigo se mimetiza y usa sus mismas herramientas",
-        "url": "https://www.lanacion.com.ar/opinion/milei-retroalimenta-la-logica-populista-nid29122026/",
-        "fecha": "2026-12-29T00:00:00-03:00"
-      },
-      {
-        "titulo": "Antonio Vizintín: el fotógrafo de la tragedia de los Andes que se cambió de asiento en el avión y hoy cuenta su historia",
-        "resumen": ":root{--nd-box-15: calc(var(--nd-unit) * 1.5);--nd-box-30: calc(var(--nd-unit) * 3);--nd-box-45: calc(var(--nd-unit) * 4.5);--nd-box-60: calc(var(--nd-unit) * 6);--nd-box-75: calc(var(--nd-unit) * 7.5);--nd-box-90: calc(var(--nd-unit) * 9);--nd-box-105: calc(var(--nd-unit) * 10.5);--nd-box-120: calc(var(--nd-unit) * 12);--nd-box-135: calc(var(--nd-",
-        "url": "https://www.lanacion.com.ar/conversaciones-de-domingo/antonio-vizintin-el-fotografo-de-la-tragedia-de-los-andes-que-se-cambio-de-asiento-en-el-avion-y-hoy-nid29122026/",
-        "fecha": "2026-12-29T00:00:00-03:00"
+        "titulo": "El emotivo posteo con el que la hija menor de Clint Eastwood homenajeó al actor: “Lo voy a extrañar todos los días”",
+        "resumen": "Tras la muerte del legendario actor y cineasta, Morgan Eastwood compartió una serie de fotos y un texto de despedida en el que recordó algunas de las experiencias que marcaron su infancia",
+        "url": "https://www.lanacion.com.ar/espectaculos/personajes/el-emotivo-posteo-con-el-que-la-hija-menor-de-clint-eastwood-homenajeo-al-actor-lo-voy-a-extranar-nid29122026/",
+        "fecha": "2026-12-29T08:23:13-03:00"
       }
     ],
     "pagina12": [],
-    "clarin": [],
+    "clarin": [
+      {
+        "titulo": "Tras los ataques estadounidenses, los cubanos temen lo que vendrá después",
+        "resumen": "Algunos quedaron consternados y otros emocionados por la acción militar de EE.UU. Pero después, fueron las preocupaciones cotidianas las que ocuparon la mente de la gente en La Habana.",
+        "url": "https://www.clarin.com/new-york-times-international-weekly/ataques-estadounidenses-cubanos-temen-vendra-despues_0_yswyky7Poy.html",
+        "fecha": "2026-12-29T08:52:04-03:00"
+      },
+      {
+        "titulo": "Súper Niño en Argentina, EN VIVO: alerta meteorológica en zonas inundadas del Litoral y llegan tormentas a Buenos Aires",
+        "resumen": "El Servicio Meteorológico Nacional mantiene vigente la advertencia de nivel amarillo por tormentas fuertes, con lluvias que complicarían aún más a las zonas ya inundadas. El mal tiempo también avanza sobre el interior y la costa atlántica.",
+        "url": "https://www.clarin.com/sociedad/super-nino-argentina-vivo-alerta-meteorologica-zonas-inundadas-litoral-llegan-tormentas-buenos-aires_0_adGKW3DFlV.html",
+        "fecha": "2026-12-29T08:44:13-03:00"
+      },
+      {
+        "titulo": "Javier Milei en Estados Unidos, EN VIVO: el Presidente participa de la cena con Donald Trump en Mar-a-Lago tras el ataque a Cuba",
+        "resumen": "El jefe de Estado se reunirá esta noche con líderes de la región en Estados Unidos, en el marco de un encuentro del Escudo de las Américas en Florida. En Buenos Aires, Sandra Pettovello recibe a la CGT.",
+        "url": "https://www.clarin.com/politica/javier-milei-estados-unidos-vivo-presidente-participa-cena-donald-trump-mar-a-lago-ataque-cuba_0_d9UG7mVDYl.html",
+        "fecha": "2026-12-29T08:39:47-03:00"
+      },
+      {
+        "titulo": "Horóscopo 2027: las predicciones para todos los signos del zodíaco en el nuevo año",
+        "resumen": "Qué energía marcará el 2027 y cuáles son los tránsitos clave. Qué le espera a cada signo, según la astróloga Lourdes Ferro.",
+        "url": "https://www.clarin.com/astrologia/horoscopo-2027-predicciones-signos-zodiaco-nuevo-ano_0_EKZx91ko2r.html",
+        "fecha": "2026-12-29T08:34:37-03:00"
+      },
+      {
+        "titulo": "Editoriales de The Times: El último ataque militar ilegal e indisciplinado de Trump",
+        "resumen": "",
+        "url": "https://www.clarin.com/new-york-times-international-weekly/editoriales-the-times-ultimo-ataque-militar-ilegal-indisciplinado-trump_0_EF7MI7Vx9L.html",
+        "fecha": "2026-12-29T08:34:15-03:00"
+      },
+      {
+        "titulo": "Quiniela de la Provincia: resultado del sorteo de la Primera de hoy, martes 29 de diciembre",
+        "resumen": "Conocé qué números salieron hoy a la cabeza y todo lo que necesitás saber. A cruzar los dedos.",
+        "url": "https://www.clarin.com/loterias-y-quinielas/quiniela-provincia-resultado-sorteo-primera-hoy-martes-29-diciembre_0_cBGYcOAkgj.html",
+        "fecha": "2026-12-29T08:30:00-03:00"
+      },
+      {
+        "titulo": "Enseñar, aprender y transformar: el reconocimiento a quienes construyen el futuro de la ingeniería argentina",
+        "resumen": "El Grupo Techint y la Academia Nacional de Ingeniería distinguieron a 64 jóvenes profesionales de todo el país y a Rossana Di Domenicantonio, docente de la Universidad Nacional de La Plata que impulsa una innovadora manera de enseñar matemática. Dos iniciativas que promueven la excelencia académica y fortalecen el vínculo entre la educación y la in",
+        "url": "https://www.clarin.com/brandstudio/ensenar-aprender-transformar-reconocimiento-construyen-futuro-ingenieria-argentina_0_ezhQ3At25h.html",
+        "fecha": "2026-12-29T08:29:15-03:00"
+      },
+      {
+        "titulo": "Horóscopo 2027 para Libra: predicciones para el nuevo año",
+        "resumen": "Para los librianos, el 2027 será un año para salir de la zona de confort. Cómo le irá al signo de Libra, según la astróloga Lourdes Ferro.",
+        "url": "https://www.clarin.com/astrologia/horoscopo-2027-libra-predicciones-nuevo-ano_0_6Gjcdq8amq.html",
+        "fecha": "2026-12-29T08:28:04-03:00"
+      },
+      {
+        "titulo": "Sika y Klaukol apuestan a la capacitación y a una construcción más eficiente",
+        "resumen": "La Copa Construcción convocó a aplicadores, contratistas y distribuidores en una jornada que unió formación técnica, resolución de casos reales y trabajo práctico.",
+        "url": "https://www.clarin.com/arq/arquitectura/sika-klaukol-apuestan-capacitacion-construccion-eficiente_0_LQUVlgui6B.html",
+        "fecha": "2026-12-29T08:27:47-03:00"
+      },
+      {
+        "titulo": "Horóscopo 2027 para Piscis: predicciones para el nuevo año",
+        "resumen": "El 2027 será un año de nuevas oportunidades laborales y desafíos económicos para los piscianos. Predicciones para Piscis, según Lourdes Ferro.",
+        "url": "https://www.clarin.com/astrologia/horoscopo-2027-piscis-predicciones-nuevo-ano_0_4UqnnNuxjg.html",
+        "fecha": "2026-12-29T08:27:32-03:00"
+      }
+    ],
     "eldestape": []
   },
   "estado": {
     "lanacion": "ok",
     "pagina12": "sin_noticias_confirmadas_hoy",
-    "clarin": "sin_noticias_confirmadas_hoy",
+    "clarin": "ok",
     "eldestape": "sin_noticias_confirmadas_hoy"
   },
   "aviso": "Titulares y fragmentos publicados por cada fuente; no son portadas impresas."
